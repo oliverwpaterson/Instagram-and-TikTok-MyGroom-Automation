@@ -1,0 +1,71 @@
+{
+ "tag": "christmas cat safety",
+ "voice": "bf_emma",
+ "scenes": [
+  [
+   3.0,
+   "photohook",
+   [
+    "POV: the cat's",
+    "found the",
+    "Christmas",
+    "plants."
+   ],
+   {
+    "photo": "catface.jpg",
+    "focus": 0.5,
+    "label": "Christmas cat safety",
+    "vo": "When the cat's found the Christmas plants...",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "phototip",
+   [
+    1,
+    2,
+    "Holly, ivy, mistletoe, poinsettia.",
+    "They can all make pets poorly. Keep them out of reach."
+   ],
+   {
+    "photo": "cat-bench.jpg",
+    "focus": 0.6,
+    "source": "Advice: PDSA",
+    "vo": "Holly, ivy, mistletoe and poinsettia can all make pets poorly. Keep them well out of reach.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "phototip",
+   [
+    2,
+    2,
+    "Something's been chewed?",
+    "Call your vet for advice."
+   ],
+   {
+    "photo": "cats-window.jpg",
+    "focus": 0.6,
+    "source": "Advice: PDSA",
+    "vo": "Something's been chewed? Give your vet a ring for advice.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.5,
+   "cta",
+   [
+    "Your turn:",
+    "Has your cat ever eaten a plant?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "Has your cat ever eaten a plant? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

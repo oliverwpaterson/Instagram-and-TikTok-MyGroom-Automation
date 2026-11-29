@@ -1,0 +1,8 @@
+{"tag": "winter hoof care", "voice": "bf_isabella", "scenes": [
+ [3.0, "photohook", ["Be honest.", "When did you", "last pick out", "his feet?"], {"photo": "farrier2.jpg", "focus": 0.5, "label": "Winter hoof care", "vo": "Be honest... when did you last pick out his feet?", "speed": 1.0}],
+ [4.2, "phototip", [1, 3, "At least once a day.", "Pick feet out daily. It helps prevent thrush, too."], {"photo": "horses-yard.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "The BHS says at least once a day. It helps keep thrush away, too.", "speed": 1.0}],
+ [4.2, "phototip", [2, 3, "Snowballs in the hooves?", "Petroleum jelly or hoof oil on the sole and inside the shoe can help, for a short while."], {"photo": "horses-snow.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "Snowballs in the hooves? A bit of petroleum jelly or hoof oil on the sole can help, but only for a while.", "speed": 1.0}],
+ [4.2, "phototip", [3, 3, "Worried? Ask your farrier.", "Hoof boots, snow pads or taking shoes off are worth a chat."], {"photo": "farrier1.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "Worried? Have a chat with your farrier about boots, snow pads, or taking shoes off.", "speed": 1.0}],
+ [4.0, "screen", ["Farrier date?", "Next due, at a glance", "health-care"], {"vo": "And MyGroom keeps the farrier's next due date in one place.", "speed": 1.0}],
+ [5.5, "cta", ["Your turn:", "How often do you pick out feet?", "Tell us in the", "comments below"], {"vo": "How often do you pick out feet? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

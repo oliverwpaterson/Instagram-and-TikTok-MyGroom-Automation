@@ -1,0 +1,88 @@
+{
+ "tag": "christmas dog safety",
+ "voice": "bm_lewis",
+ "scenes": [
+  [
+   3.0,
+   "photohook",
+   [
+    "Advent",
+    "calendars go",
+    "up this week.",
+    "Dog-proof it."
+   ],
+   {
+    "photo": "dogface.jpg",
+    "focus": 0.5,
+    "label": "Christmas dog safety",
+    "vo": "Advent calendars go up this week. Here's how to dog-proof yours.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "phototip",
+   [
+    1,
+    3,
+    "Chocolate is toxic to dogs.",
+    "Keep advent calendars up high, well out of paws' reach."
+   ],
+   {
+    "photo": "dogface.jpg",
+    "focus": 0.5,
+    "source": "Advice: PDSA",
+    "vo": "One. Chocolate's toxic to dogs, so keep the advent calendar up high, out of paws' reach.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "phototip",
+   [
+    2,
+    3,
+    "No chocolate on the tree.",
+    "Leave chocolate decorations off the tree altogether."
+   ],
+   {
+    "photo": "648f9c36-b812-4e23-83e9-6cc899f32479.jpg",
+    "focus": 0.5,
+    "source": "Advice: PDSA",
+    "vo": "Two. Leave chocolate decorations off the tree altogether.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "phototip",
+   [
+    3,
+    3,
+    "Think they've had some?",
+    "Call your vet straight away, even if they seem fine."
+   ],
+   {
+    "photo": "dogw.jpg",
+    "focus": 0.5,
+    "source": "Advice: PDSA",
+    "vo": "Three. Think they've had some? Call your vet straight away, even if they seem fine.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.5,
+   "cta",
+   [
+    "Your turn:",
+    "Does your dog have an advent calendar?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "Does your dog get their own advent calendar? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
