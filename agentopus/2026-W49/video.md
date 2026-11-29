@@ -2,7 +2,8 @@
 
 - Slot: Sun 6 Dec 2026, 19:00 (Instagram reel + TikTok). Reel C is suggested for Saturday evening so they don't clash.
 - Recipe (owner-approved standing recipe, 15 Nov 2026): story mode, style "Handcrafted Miniature", voice "Emma" (English_captivating_female1), 9:16, target 35 s, captions on, default image and transition models (resolved: dola-seedream-5-0-pro-260628 / viduq3-pro-startend).
-- Project id: 11290757-dk0. Estimated credits: 50. Credits before: 522 (recurring).
+- Project id: 11290757-dk0. Credits used: 50 (522 → 472 recurring remaining).
+- Result: completed (~16 min). **Not downloaded or frame-checked**: this environment's proxy blocks both prod-ao-ext.cdn.opus.pro and static.metricool.com (HTTP 403). So it went into Metricool as a **DRAFT** for Sun 6 Dec 19:00 (IG + TikTok) using the AgentOpus result URL, which Metricool re-hosted. The owner needs to watch it once (check: healthy animals, no garbled text, no logos, no invented app screens) and then switch it from draft to scheduled. Planner: https://app.metricool.com/planner/calendar?blogId=7648163&openWithPostUuid=-3350909440389068743
 - Tone: relatable story ("week in the life") · ties together reel A (hot horse, rug), reel B (dog at Christmas dinner) and the weekly handover carousel, without repeating reel lines.
 
 ## Script (89 words)
