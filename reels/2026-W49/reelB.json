@@ -1,0 +1,6 @@
+{"tag": "dog life", "voice": "bf_isabella", "scenes": [
+ [2.8, "hook", ["Me, carving", "the turkey.", "The dog: never", "been fed. Ever."], {"img": "pleading", "vo": "Me, carving the turkey... and the dog, acting like he's never been fed in his life.", "speed": 1.0}],
+ [3.4, "hook", ["Stuffing, gravy,", "mince pies,", "bones...", "all a no."], {"img": "dog", "vo": "But stuffing, gravy, mince pies and bones are all a no for dogs, says the PDSA.", "speed": 1.0}],
+ [3.0, "hook", ["A bit of plain", "white turkey?", "Small bit.", "Fine."], {"img": "turkey", "vo": "A small bit of plain white turkey, no bones? That's fine. That's his lot.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "What does your dog get at Christmas?", "Tell us in the", "comments below"], {"vo": "So, what does your dog get at Christmas? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

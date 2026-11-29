@@ -1,0 +1,9 @@
+{"stories": [
+ {"type": "app", "screen": "rug-advisor", "title": "Does he run hot or cold?", "body": "The Rug Advisor gives a day and night rug from your local forecast, plus a 7-day outlook."},
+ {"type": "question", "photo": "cat-winter/d5366f0a-34c1-406a-86a1-8d5b4ff6e196.jpg", "focus": 0.5, "focus_x": 0.5, "kicker": "Settle this", "question": "Christmas tree: up yet, or too early?", "sticker": "poll", "tiktok_prompt": "Comment: Up, or Too early"},
+ {"type": "tip", "photo": "dog-winter/d62a519d-8655-4ca0-8bda-7de30ae076c2.jpg", "focus": 0.4, "focus_x": 0.5, "label": "Christmas dinner", "title": "Plain turkey only", "body": "Keep stuffing, gravy, mince pies and bones away from the dog, and save your vet's out-of-hours number."},
+ {"type": "question", "photo": "horse-winter/6636f908-8826-4f06-97de-4651e3792444.jpg", "focus": 0.3, "focus_x": 0.5, "kicker": "Rate yourself", "question": "How ready is your yard for a cold snap?", "sticker": "slider", "tiktok_prompt": "Score your yard out of 10 in the comments"},
+ {"type": "tip", "photo": "horse-rug/rug-I_1odt9Ej_Y.jpg", "focus": 0.3, "focus_x": 0.5, "label": "From today's post", "title": "Leave a rug plan", "body": "Which rug at which temperature, and where each one lives, so whoever's helping isn't guessing."},
+ {"type": "question", "photo": "puppy/138cdeaa-bd47-4984-a59f-b88eedb009f1.jpg", "focus": 0.3, "focus_x": 0.5, "kicker": "Share your wisdom", "question": "Best tip for a calm dog at Christmas?", "sticker": "question", "tiktok_prompt": "Drop your best tip in the comments"},
+ {"type": "app", "screen": "recall-training", "title": "Selective hearing on walks?", "body": "A week of short recall sessions for your dog, from the name game to calling away from distractions."}
+]}

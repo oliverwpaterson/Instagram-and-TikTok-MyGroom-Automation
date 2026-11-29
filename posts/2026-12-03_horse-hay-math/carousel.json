@@ -1,0 +1,59 @@
+{
+ "label": "Horse Math",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "horse-hay/52467619-9b51-4691-abad-cd0416978b0c.jpg",
+   "focus": 0.4,
+   "title": "How much hay?",
+   "sub": "The winter Horse Math, per day, for a 500 kg horse"
+  },
+  {
+   "type": "point",
+   "photo": "horse-field/5210b744-ab2a-4202-b837-721acfeb454e.jpg",
+   "focus": 0.4,
+   "title": "2 to 2.5% a day",
+   "body": "The BHS says a horse needs about 2 to 2.5% of its bodyweight in forage every 24 hours."
+  },
+  {
+   "type": "point",
+   "photo": "horse-field/5a026897-8e6a-451b-b7ab-200e4a02733c.jpg",
+   "focus": 0.5,
+   "title": "10 to 12.5 kg a day",
+   "body": "For a 500 kg horse, that's roughly 10 to 12.5 kg of forage a day, grass included."
+  },
+  {
+   "type": "point",
+   "photo": "horse-field/caa34827-01fe-4695-b78e-2bd4d71f8a47.jpg",
+   "focus": 0.6,
+   "title": "Never under 1.5%",
+   "body": "BHS: don't go below 1.5% (7.5 kg for 500 kg) unless your vet tells you to."
+  },
+  {
+   "type": "point",
+   "photo": "horse-stable/4a5217b2-2964-447a-89b6-dcc28dc8a629.jpg",
+   "focus": 0.5,
+   "title": "About 300 kg a month",
+   "body": "At 10 kg a day, that's around 70 kg a week, or 300 kg a month."
+  },
+  {
+   "type": "point",
+   "photo": "horse-field/5c31a093-3580-4e37-b844-b6a8c1067634.jpg",
+   "focus": 0.6,
+   "title": "Less grass, more hay",
+   "body": "Winter grass is thin, so more of that total comes from your hay or haylage."
+  },
+  {
+   "type": "point",
+   "photo": "horse-field/61c2443c-67a6-4ddb-86d4-7126d57d1547.jpg",
+   "focus": 0.55,
+   "title": "Weigh a haynet once",
+   "body": "Guessing is how 10 kg turns into 6. Weigh one full net so you know."
+  },
+  {
+   "type": "end",
+   "title": "Save this for your next hay order",
+   "question": "How many haynets a day at yours?"
+  }
+ ]
+}

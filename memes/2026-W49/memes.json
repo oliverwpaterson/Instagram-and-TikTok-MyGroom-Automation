@@ -1,0 +1,11 @@
+{"memes": [
+ {"name": "london-show-pony", "photo": "horse-winter/6636f908-8826-4f06-97de-4651e3792444.jpg", "focus": 0.3, "focus_x": 0.5,
+  "top": "Me watching the London Horse Show:", "bottom": "'We could do that.' He spooks at buckets.",
+  "sticker": "Face with tears of joy", "sticker_pos": "right", "sticker_y": 0.62},
+ {"name": "yard-chat-wheelbarrow", "photo": "horse-stable/4c0f5587-cd29-4004-b98b-0994767b6a83.jpg", "focus": 0.45, "focus_x": 0.5,
+  "top": "Yard group chat at six in the morning:", "bottom": "'Who's moved my wheelbarrow?'",
+  "sticker": "Eyes", "sticker_pos": "left", "sticker_y": 0.62},
+ {"name": "cat-christmas-tree", "photo": "cat/a350fca7-4405-402b-9e51-fbf2b86a10ce.jpg", "focus": 0.3, "focus_x": 0.5,
+  "top": "Me: the Christmas tree's finally up", "bottom": "The cat: oh, a new climbing frame",
+  "sticker": "Christmas tree", "sticker_pos": "left", "sticker_y": 0.62}
+]}

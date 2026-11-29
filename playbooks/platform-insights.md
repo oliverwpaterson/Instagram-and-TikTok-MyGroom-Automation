@@ -11,7 +11,8 @@ Built 25 Nov 2026 from the last 30 days of posts (26 Oct – 25 Nov 2026) at the
 | Feed posts (carousels and single images) | 15 | 31 | Reach is tiny compared with reels, but memes get the comments (GTA meme: 4 comments on 39 views) |
 
 Rules for Instagram:
-1. **Reels carry the reach.** Every Instagram reel is first-person and relatable: a "me / my / when you're…" line readable on frame one, the app shown as part of the owner's own routine. No numbered tip lists in Instagram reels.
+1. **Reels carry the reach.** Every Instagram reel is first-person and relatable: a "me / my / POV:" line readable on frame one, the app shown as part of the owner's own routine. No numbered tip lists in Instagram reels. **Updated 29 Nov 2026: no "Be honest…" question openers** (flea reel 32 views at 80% skip; "Be honest" trials 14 and 10 views at 80–86%), while one-line first-person "before work… / POV:" reels got a median 130 views at 44% skip (22–28 Nov).
+1b. **Trial Reels are not a reach channel for us yet (29 Nov 2026):** 11 trials in 22–28 Nov got a median 10 views and 80% skip. Main content goes out as normal reels; trials are for cheap tests only (photo + advice beat kinetic text inside trials: median 19.5 vs 7 views).
 2. **Feed posts are for followers, not reach.** Keep posting carousels and memes to the feed (they build the profile and earn saves and comments), but write the caption for people who already follow: save prompt plus comment question.
 3. **Best times:** 10:00 is Instagram's strongest hour every weekday, 18:00 second (Metricool best-time scores for this account).
 4. Caption: hook line first, 5 hashtags (Instagram's cap), first comment repeats the question.
@@ -29,8 +30,16 @@ Rules for TikTok:
 2. **Tip and advice content works on TikTok**, unlike Instagram, so numbered tips and seasonal advice go to TikTok (as a photo carousel or a TikTok-only video).
 3. **Memes as photo posts** (JPEG) for shares.
 4. **Test an app-routine video again**: real screenshots of one animal's routine in sequence, like the "Bo" post.
-5. Photo-post title 90 characters max; put the longer copy and 3–5 TikTok hashtags (#horsetok #equestrian plus topic tags) in the description. Best times: 10:00 and 18:00.
+5. Photo-post title 90 characters max; put the longer copy and 3–5 TikTok hashtags in the description (see Hashtags below). Best times: 10:00 and 18:00.
+6. **Count or list on every TikTok photo cover (29 Nov 2026):** the week's top 3 were all numbered lists ("6 things…" 565, "what's new" 558, "winter yard edition" 447); photo median 380 vs video 222 (22–28 Nov). Never paste the Instagram caption into TikTok (the winter yard carousel went out with #horsesofinstagram on TikTok).
+
+## Hashtags (owner's standing rule, 27 Nov 2026; replaces the old A/B/C sets and older notes)
+Broad first, then UK, then topic. Evidence: on TikTok, 18 Oct–26 Nov, the 4 posts tagged #horsetok had a median of 2,675 views vs 283 for the account; fixed 10-tag brand/feature blocks got 258–297.
+- **Instagram (exactly 5):** horses #horsesofinstagram #equestrian #equestrianuk + 1 topic + #mygroom; dogs #dogsofinstagram #doglife #dogsofuk + topic + #mygroom; cats #catsofinstagram #catlife #catsofuk + topic + #mygroom.
+- **TikTok (3–5):** horses #horsetok #equestrian #equestrianuk (+ topic, + #mygroom if room); dogs #dogtok #dogsoftiktok #dogsofuk (+ topic); cats #cattok #catsoftiktok #catsofuk (+ topic). The TikTok title always carries #horsetok (or #dogtok / #cattok).
+- A real trend tag may replace the topic tag on a trend post only. Never: #mygroompro, #rugadvisor, #sharedaccess, #petcaretracker, #medicationreminder, #weighttracking, #whichrugtoday, #nextdue, #rugweight, #lifestyle. Search words in the caption and on screen matter more than tags.
+- First read (29 Nov): TikTok broad-led posts since 27 Nov median 382 vs ~283 (5 posts, Unclear); Instagram not measurable yet (almost all broad-tagged reels were Trial Reels).
 
 ## Both
-- Comments are near zero on both. Questions must be easy to answer from the viewer's own life.
+- Comments are near zero on both (Metricool's comment counts include our own first comment). Questions must be easy to answer from the viewer's own life.
 - A second, lower-case "before work…" posting stream (#mygroom #whichrugtoday …) also runs on both accounts; it isn't from the Sunday task.

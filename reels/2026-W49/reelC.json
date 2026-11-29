@@ -1,0 +1,6 @@
+{"tag": "yard life", "voice": "bm_lewis", "scenes": [
+ [2.8, "hook", ["Everyone's", "Christmas list:", "perfume, PJs...", "Mine:"], {"img": "gift", "vo": "Everyone else's Christmas list... perfume, PJs, a nice candle. Mine?", "speed": 1.0}],
+ [3.4, "hook", ["A rug that fits.", "Hay that lasts.", "A farrier who", "texts back."], {"img": "horse", "vo": "A rug that actually fits. Hay that lasts. And a farrier who texts back.", "speed": 1.0}],
+ [2.8, "hook", ["And for once,", "a lie-in.", "(Joking.", "Yard at 7.)"], {"img": "tree", "vo": "And, for once, a lie-in. Joking. Yard at seven.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "What's on your yard Christmas list?", "Tell us in the", "comments below"], {"vo": "So, what's on your yard Christmas list? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

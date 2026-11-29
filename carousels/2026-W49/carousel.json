@@ -1,0 +1,59 @@
+{
+ "label": "Christmas cover",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "horse-rug/rug-N89g-ljbiPA.jpg",
+   "focus": 0.3,
+   "title": "Away for Christmas?",
+   "sub": "6 things to leave whoever's doing your horse"
+  },
+  {
+   "type": "point",
+   "photo": "horse-hay/5d81cc90-148a-4505-be6b-37912949ca95.jpg",
+   "focus": 0.4,
+   "title": "The feed chart",
+   "body": "What, how much and when, supplements included. Written down, not in your head."
+  },
+  {
+   "type": "point",
+   "photo": "horse-rug/rug-I_1odt9Ej_Y.jpg",
+   "focus": 0.3,
+   "title": "The rug plan",
+   "body": "Which rug at which temperature, and where each one lives in the tack room."
+  },
+  {
+   "type": "point",
+   "photo": "farrier/farrier-4VWoFIHnlLc.jpg",
+   "focus": 0.35,
+   "title": "Vet and farrier numbers",
+   "body": "Plus who can agree to treatment if the vet can't reach you."
+  },
+  {
+   "type": "point",
+   "photo": "horse-stable/e4602385-09be-4c59-ae7f-831a2f3fccee.jpg",
+   "focus": 0.3,
+   "title": "Passport and insurance",
+   "body": "Where the passport lives, and your insurer's number and policy details."
+  },
+  {
+   "type": "point",
+   "photo": "horse-field/5c31a093-3580-4e37-b844-b6a8c1067634.jpg",
+   "focus": 0.6,
+   "title": "Turnout and quirks",
+   "body": "Which field, who he goes out with, and the habits only you know about."
+  },
+  {
+   "type": "point",
+   "photo": "horse-field/47840dba-00c9-4c36-ae06-5fc60382737c.jpg",
+   "focus": 0.5,
+   "title": "How to reach you",
+   "body": "Your number, plus a backup contact who knows your horse, in case you've no signal."
+  },
+  {
+   "type": "end",
+   "title": "Save this for your Christmas handover",
+   "question": "Who looks after your horse when you're away?"
+  }
+ ]
+}

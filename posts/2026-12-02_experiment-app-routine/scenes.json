@@ -1,0 +1,9 @@
+{"tag": "Bo's routine", "voice": "bf_alice", "scenes": [
+ [2.8, "hook", ["Bo's whole", "winter routine,", "at a glance"], {"img": "horse", "vo": "This is Bo's whole winter care routine... all in one app.", "speed": 1.0}],
+ [3.6, "screen", ["Morning:", "Which rug today", "rug-advisor"], {"vo": "First thing, the Rug Advisor gives me his day and night rug from the forecast.", "speed": 1.0}],
+ [3.6, "screen", ["Hay:", "How much to leave", "hay-haylage"], {"vo": "Then the hay calculator works out how much he needs.", "speed": 1.0}],
+ [3.6, "screen", ["Feed room:", "Days left per tub", "supplements"], {"vo": "In the feed room, I can see how many days are left in every tub.", "speed": 1.0}],
+ [3.6, "screen", ["Care dates:", "What's due next", "health-care"], {"vo": "His farrier, physio, dentist and jab dates, with what's due next.", "speed": 1.0}],
+ [3.6, "screen", ["Weigh day:", "Weight history", "weight"], {"vo": "And his weight history, all in one place.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "What's on your morning checklist?", "Tell us in the", "comments below"], {"vo": "So, what's on your morning yard checklist? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

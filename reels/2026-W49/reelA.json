@@ -1,0 +1,6 @@
+{"tag": "rug talk", "voice": "bm_daniel", "scenes": [
+ [2.8, "hook", ["My horse", "runs hot.", "The yard:", "Heavyweight?"], {"img": "hot", "vo": "My horse runs hot... and the whole yard's like, heavyweight, surely?", "speed": 1.0}],
+ [3.2, "hook", ["Hand under", "his rug:", "warm and dry.", "He's fine."], {"img": "horse", "vo": "I've had my hand under his rug, right by the skin. Warm and dry. He's fine.", "speed": 1.0}],
+ [4.2, "screen", ["My morning check:", "Day and night rug", "rug-advisor"], {"vo": "I just check MyGroom's Rug Advisor. It gives me a day and night rug... and now I can tell it he runs hot.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "What's your horse wearing tonight?", "Tell us in the", "comments below"], {"vo": "So, what's your horse wearing tonight? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
