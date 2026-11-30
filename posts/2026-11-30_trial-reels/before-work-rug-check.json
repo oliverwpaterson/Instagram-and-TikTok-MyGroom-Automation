@@ -1,0 +1,5 @@
+{"tag": "winter rug check", "voice": "bf_alice", "scenes": [
+ [3.2, "photohook", ["before work,", "hand under", "his rug.", "warm and dry."], {"photo": "rug-blue.jpg", "focus": 0.45, "label": "Winter rug check", "speed": 1.0}],
+ [4.6, "phototip", [1, 1, "Feel under the rug, by the skin.", "Warm and dry is good. Sweaty means too much rug."], {"photo": "rug-black.jpg", "focus": 0.55, "source": "Advice: Blue Cross", "speed": 1.0}],
+ [5.6, "cta", ["Your turn:", "What's your horse wearing tonight?", "Tell us in the", "comments below"], {"speed": 1.0}]
+]}
