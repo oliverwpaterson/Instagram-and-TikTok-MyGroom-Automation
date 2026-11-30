@@ -3,8 +3,8 @@
 Tone: founder voice / thank you · Format: 5-slide photo carousel (IG + TikTok as two posts) · Not scheduled yet.
 
 ## Slides
-1. Cover: "50 downloads!" / "Thank you for trusting MyGroom with your animals" (puppy/648f9c36, corgi)
-2. "50 of you, already": "Horses, dogs and cats with their care dates, feed and rugs in one place. Thank you." (horse-portrait/28719819)
+1. Cover: "50 downloads!" / "Thank you for trusting MyGroom with your animals" (horse-portrait/28719819, chestnut pony)
+2. "50 of you, already": "Horses, dogs and cats with their care dates, feed and rugs in one place. Thank you." (puppy/648f9c36, corgi)
 3. "You asked, we built it": "The shopping list came from a user who always left something behind at the feed store." (horse-stable/4c0f5587, yard cat)
 4. "Free forever for one animal": "No catch. On iPhone and the web, with the link in our bio." (dog-walk/8da705b6)
 5. End: "Here's to the next 50" / "What should we build next?"

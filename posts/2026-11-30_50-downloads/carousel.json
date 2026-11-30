@@ -1,7 +1,38 @@
-{"label": "Thank you", "slides": [
- {"type": "cover", "photo": "puppy/648f9c36-b812-4e23-83e9-6cc899f32479.jpg", "focus": 0.3, "title": "50 downloads!", "sub": "Thank you for trusting MyGroom with your animals"},
- {"type": "point", "photo": "horse-portrait/28719819-5eb9-4c6e-be43-9598c2f7c445.jpg", "focus": 0.35, "title": "50 of you, already", "body": "Horses, dogs and cats with their care dates, feed and rugs in one place. Thank you."},
- {"type": "point", "photo": "horse-stable/4c0f5587-cd29-4004-b98b-0994767b6a83.jpg", "focus": 0.45, "title": "You asked, we built it", "body": "The shopping list came from a user who always left something behind at the feed store."},
- {"type": "point", "photo": "dog-walk/8da705b6-e419-48b7-8fe8-0fd872195728.jpg", "focus": 0.5, "title": "Free forever for one animal", "body": "No catch. On iPhone and the web, with the link in our bio."},
- {"type": "end", "title": "Here's to the next 50", "question": "What should we build next?"}
-]}
+{
+ "label": "Thank you",
+ "slides": [
+  {
+   "type": "cover",
+   "photo": "horse-portrait/28719819-5eb9-4c6e-be43-9598c2f7c445.jpg",
+   "focus": 0.35,
+   "title": "50 downloads!",
+   "sub": "Thank you for trusting MyGroom with your animals"
+  },
+  {
+   "type": "point",
+   "photo": "puppy/648f9c36-b812-4e23-83e9-6cc899f32479.jpg",
+   "focus": 0.3,
+   "title": "50 of you, already",
+   "body": "Horses, dogs and cats with their care dates, feed and rugs in one place. Thank you."
+  },
+  {
+   "type": "point",
+   "photo": "horse-stable/4c0f5587-cd29-4004-b98b-0994767b6a83.jpg",
+   "focus": 0.45,
+   "title": "You asked, we built it",
+   "body": "The shopping list came from a user who always left something behind at the feed store."
+  },
+  {
+   "type": "point",
+   "photo": "dog-walk/8da705b6-e419-48b7-8fe8-0fd872195728.jpg",
+   "focus": 0.5,
+   "title": "Free forever for one animal",
+   "body": "No catch. On iPhone and the web, with the link in our bio."
+  },
+  {
+   "type": "end",
+   "title": "Here's to the next 50",
+   "question": "What should we build next?"
+  }
+ ]
+}
