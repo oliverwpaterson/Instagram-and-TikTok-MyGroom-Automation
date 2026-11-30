@@ -12,3 +12,15 @@ dog-portrait | dog portrait | 8
 puppy | puppy | 6
 cat | cat portrait | 8
 cat-winter | cat window | 4
+breed-holsteiner | Holsteiner horse | 4
+breed-kwpn | KWPN horse | 4
+breed-bwp | Belgian warmblood horse | 4
+breed-selle-francais | Selle Francais horse | 4
+breed-oldenburg | Oldenburg horse | 4
+breed-hanoverian | Hanoverian horse | 4
+breed-westphalian | Westphalian horse | 4
+breed-irish-sport-horse | Irish sport horse | 4
+breed-zangersheide | Zangersheide horse | 4
+breed-swedish-warmblood | Swedish warmblood horse | 4
+breed-trakehner | Trakehner horse | 4
+breed-dutch-warmblood | Dutch warmblood | 4
