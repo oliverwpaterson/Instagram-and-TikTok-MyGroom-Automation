@@ -23,7 +23,7 @@ Ranking: WBFSH world ranking list, jumping studbooks, 30 Sep 2026 (FEI results 1
 
 📲 MyGroom is free on iPhone & web: tap the link in our bio
 
-#horsesofinstagram #equestrian #equestrianuk #showjumping #mygroom
+#horsesofinstagram #equestrian #equestrianuk #showjumping #horsebreeds
 
 ## Instagram first comment
 Which studbook is your horse? 👇
@@ -34,4 +34,4 @@ Top 10 showjumping studbooks of 2026 🏆 Which one is your horse? #horsetok #sh
 ## TikTok description
 The top 10 showjumping studbooks of 2026, from the official WBFSH world ranking 🏆 Selle Français is number one for the 4th year running. Which studbook is your horse?
 Source: WBFSH jumping studbook ranking, 30 Sep 2026. Photos for illustration only.
-#horsetok #equestrian #equestrianuk #showjumping #mygroom
+#horsetok #equestrian #equestrianuk #showjumping #horsebreeds

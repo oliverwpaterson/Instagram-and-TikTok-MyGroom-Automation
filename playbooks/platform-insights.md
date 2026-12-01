@@ -35,9 +35,10 @@ Rules for TikTok:
 
 ## Hashtags (owner's standing rule, 27 Nov 2026; replaces the old A/B/C sets and older notes)
 Broad first, then UK, then topic. Evidence: on TikTok, 18 Oct–26 Nov, the 4 posts tagged #horsetok had a median of 2,675 views vs 283 for the account; fixed 10-tag brand/feature blocks got 258–297.
-- **Instagram (exactly 5):** horses #horsesofinstagram #equestrian #equestrianuk + 1 topic + #mygroom; dogs #dogsofinstagram #doglife #dogsofuk + topic + #mygroom; cats #catsofinstagram #catlife #catsofuk + topic + #mygroom.
-- **TikTok (3–5):** horses #horsetok #equestrian #equestrianuk (+ topic, + #mygroom if room); dogs #dogtok #dogsoftiktok #dogsofuk (+ topic); cats #cattok #catsoftiktok #catsofuk (+ topic). The TikTok title always carries #horsetok (or #dogtok / #cattok).
-- A real trend tag may replace the topic tag on a trend post only. Never: #mygroompro, #rugadvisor, #sharedaccess, #petcaretracker, #medicationreminder, #weighttracking, #whichrugtoday, #nextdue, #rugweight, #lifestyle. Search words in the caption and on screen matter more than tags.
+- **NO #mygroom (owner, 1 Dec 2026: "don't use the MyGroom hashtag any more, it wastes one; use something else general or relevant").** This overrides the weekly task prompt's "+ #mygroom". Use a second topic or general tag in that slot (e.g. #horsecare, #horsebreeds, #showjumping, #horserugs, #horselife, #equestrianlife; dogs #dogcare / #doglover; cats #catcare / #catlover).
+- **Instagram (exactly 5):** horses #horsesofinstagram #equestrian #equestrianuk + 2 topic/general tags; dogs #dogsofinstagram #doglife #dogsofuk + 2; cats #catsofinstagram #catlife #catsofuk + 2.
+- **TikTok (3–5):** horses #horsetok #equestrian #equestrianuk (+ 1–2 topic tags); dogs #dogtok #dogsoftiktok #dogsofuk (+ topic); cats #cattok #catsoftiktok #catsofuk (+ topic). The TikTok title always carries #horsetok (or #dogtok / #cattok).
+- A real trend tag may replace the topic tag on a trend post only. Never: #mygroom, #mygroompro, #rugadvisor, #sharedaccess, #petcaretracker, #medicationreminder, #weighttracking, #whichrugtoday, #nextdue, #rugweight, #lifestyle. Search words in the caption and on screen matter more than tags.
 - First read (29 Nov): TikTok broad-led posts since 27 Nov median 382 vs ~283 (5 posts, Unclear); Instagram not measurable yet (almost all broad-tagged reels were Trial Reels).
 
 ## Both
