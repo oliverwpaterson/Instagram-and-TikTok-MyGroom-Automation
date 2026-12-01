@@ -1,0 +1,6 @@
+{"tag": "rug talk", "voice": "bm_daniel", "scenes": [
+ [3.0, "photohook", ["before work,", "defending my", "rug choice", "to the yard."], {"photo": "rug-black.jpg", "focus": 0.55, "label": "Rug talk", "vo": "before work... defending my rug choice to the whole yard.", "speed": 1.0}],
+ [4.2, "phototip", [1, 2, "Hand under his rug, by the skin.", "Warm and dry? He's fine. Hot and sweaty means too much rug."], {"photo": "rug-blue.jpg", "focus": 0.45, "source": "Advice: Blue Cross", "vo": "I've had my hand under his rug, right by the skin. Warm and dry. He's fine. Hot and sweaty would mean too much rug.", "speed": 1.0}],
+ [4.2, "screen", ["My morning check:", "Day and night rug", "rug-advisor"], {"vo": "I just check MyGroom's Rug Advisor. It gives me a day and night rug... and now I can tell it he runs hot.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "What's your horse wearing tonight?", "Tell us in the", "comments below"], {"vo": "So, what's your horse wearing tonight? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

@@ -1,0 +1,5 @@
+{"tag": "christmas dog safety", "voice": "bf_isabella", "scenes": [
+ [3.2, "photohook", ["me, hiding", "the advent", "calendar from", "the dog."], {"photo": "dogface.jpg", "focus": 0.5, "label": "Advent season", "speed": 1.0}],
+ [4.8, "phototip", [1, 1, "Chocolate is highly toxic to dogs.", "Keep it well out of paws' reach. Think they've had some? Call your vet."], {"photo": "puppy.jpg", "focus": 0.5, "source": "Advice: PDSA", "speed": 1.0}],
+ [5.6, "cta", ["Your turn:", "Where does your advent calendar live?", "Tell us in the", "comments below"], {"speed": 1.0}]
+]}
