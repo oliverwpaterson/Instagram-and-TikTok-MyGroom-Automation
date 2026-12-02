@@ -11,3 +11,17 @@ No trial reels were scheduled today, so this run added three, following Wednesda
 Photos (photos/library, approved): horse-rug/rug-I_1odt9Ej_Y, horse-rug/rug-N89g-ljbiPA; dog-face/dog-uKtvYMGe8ls, puppy/648f9c36, puppy/88ce7844; horse-hay/52467619, horse-hay/5d81cc90. Screen: hay-haylage (real; shows recommended daily amount and morning/evening haynet weights).
 Advice: PDSA Christmas dinner list as checked for reels/2026-W49 reel B. BHS "Feeding horses" (https://bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/feeding-horses, last reviewed 19 Oct 2026) as quoted and checked 29 Nov 2026 in posts/2026-12-03_horse-hay-math/carousel.md: "approximately 2% - 2.5% of their bodyweight per 24 hours… Do not drop to less than 1.5% without a vet's instruction". (Today's re-fetch of the BHS page wasn't permitted from this run, so the 29 Nov check stands.) Maths: 500 kg × 2-2.5% = 10-12.5 kg; × 1.5% = 7.5 kg.
 Note: tomorrow's main hay carousel uses the same BHS figures; the trial is a reel with a different hook and no carousel text reused word for word.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 450522334, 12:00 id 450522351, 20:30 id 450522366.
+
+## Quick look back (Metricool IGRE23 views / IGRE30 skip % / IGRE24 avg watch s, pulled Wed 2 Dec ~06:30)
+| Trial | Views | Skip % | Avg watch |
+|---|---|---|---|
+| 1 Dec 07:30 "before work, defending my rug choice to the yard" (reel A hook test, voice) | 13 | 84.6 | 3.1 |
+| 1 Dec 12:00 "me, hiding the advent calendar from the dog" (music only) | 1 | 100 | 0.5 |
+| 1 Dec 20:30 "POV: the cat's just spotted the tinsel" (voice) | 14 | 92.3 | 1.8 |
+| 30 Nov 07:30 "before work, hand under his rug" (update) | 17 | 76.5 | 1.7 |
+| 30 Nov 12:00 "POV: the only lightweight" (update) | 19 | 87.5 | 2.9 |
+| 30 Nov 20:30 "my cat, finding the one warm spot" (update) | 49 | 82.2 | 2.6 |
+Main reel A (1 Dec 18:10, "My horse runs hot. The whole yard: heavyweight, surely?"): 9 views, 100% skip so far, so both reel A hook tests (13, 19) are ahead of it for now.
+No breakout (threshold 500 or 3x median = 414). Cat at 20:30 still the best trial slot (49). Note: the published captions of the 1 Dec 12:00/20:30 trials and main reel A end in #dogcare / #catcare / #horsecare rather than #mygroom, so they were edited after scheduling or posted from a different caption; worth a look on Sunday.
