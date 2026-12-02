@@ -1,0 +1,4 @@
+{"tag": "rug talk", "voice": "bm_george", "scenes": [
+ [3.6, "photohook", ["my horse", "runs hot.", "the yard", "disagrees."], {"photo": "rug-b.jpg", "focus": 0.5, "label": "Rug talk", "speed": 1.0}],
+ [5.6, "cta", ["Your turn:", "Does your horse run hot or cold?", "Tell us in the", "comments below"], {"speed": 1.0}]
+]}

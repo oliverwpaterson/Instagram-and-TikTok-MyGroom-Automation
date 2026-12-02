@@ -1,0 +1,6 @@
+{"tag": "hay maths", "voice": "bm_george", "scenes": [
+ [3.2, "photohook", ["me, weighing", "a haynet", "at 8pm."], {"photo": "hay2.jpg", "focus": 0.5, "label": "Hay maths", "vo": "me... weighing a haynet at eight o'clock at night.", "speed": 1.0}],
+ [5.0, "phototip", [1, 2, "About 2 to 2.5% of bodyweight a day.", "In forage, every 24 hours. For a 500 kg horse, that's 10 to 12.5 kg."], {"photo": "hay1.jpg", "focus": 0.4, "source": "Advice: BHS", "vo": "The BHS says two to two and a half percent of bodyweight a day. For five hundred kilos, that's ten to twelve and a half.", "speed": 1.0}],
+ [4.4, "phototip", [2, 2, "Never under 1.5%", "unless your vet says so. That's 7.5 kg for a 500 kg horse."], {"photo": "rug-a.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "And never under one and a half percent, unless your vet says so.", "speed": 1.0}],
+ [4.4, "screen", ["My hay calculator:", "Morning + evening nets", "hay-haylage"], {"vo": "Or MyGroom's hay calculator splits it into a morning and an evening net.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "How much hay does yours get a day?", "Tell us in the", "comments below"], {"vo": "So, how much hay does yours get a day? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]]}
