@@ -12,7 +12,7 @@ Hashtags: broad-led (2 broad, 1 UK, 1 topic) with a 5th general tag instead of #
 Photos (photos/library, approved): horse-winter/6636f908 (cover), horse-stable/e4602385 (buckets); dog-face/dog-uKtvYMGe8ls, puppy/648f9c36, puppy/88ce7844; cat-face/cat-p1d17qncJI4, cat/a350fca7, cat-winter/d5366f0a.
 Advice: RSPCA horses in cold weather as checked 27 Nov ("frozen water is the main reason horses drink less"; break and remove ice) https://www.rspca.org.uk/adviceandwelfare/seasonal/winter/pets/horses ; PDSA Christmas dinner list as checked for reels/2026-W49 reel B; PDSA tree advice as checked 1 Dec (unsupervised around the tree, sturdy base, unbreakable ornaments, tinsel a choking hazard). Today's re-fetch of the PDSA page wasn't permitted from this run, so the 1 Dec check stands. No trend search this run (the plan row covered the day).
 
-Scheduled in Metricool (TRIAL_REEL, autoPublish): see ids below.
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 452071296, 12:00 id 452073370, 20:30 id 452073384.
 
 ## Quick look back (Metricool IGRE23 views / IGRE30 skip % / IGRE24 avg watch s, pulled Thu 3 Dec ~06:25)
 | Trial | Views | Skip % | Avg watch |
