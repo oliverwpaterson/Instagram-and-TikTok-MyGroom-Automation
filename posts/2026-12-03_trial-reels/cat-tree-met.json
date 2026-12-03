@@ -1,0 +1,6 @@
+{"tag": "christmas cat safety", "voice": "bf_lily", "scenes": [
+ [3.4, "photohook", ["my cat has", "met the", "christmas tree."], {"photo": "catface.jpg", "focus": 0.5, "label": "Christmas cat safety", "speed": 1.0}],
+ [4.6, "phototip", [1, 2, "Don't leave them alone with it.", "PDSA advises not leaving pets unsupervised around the Christmas tree."], {"photo": "savannah.jpg", "focus": 0.5, "source": "Advice: PDSA", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Sturdy base, unbreakable baubles.", "Secure the tree, and keep tinsel out of reach: it's a choking risk."], {"photo": "catwin.jpg", "focus": 0.6, "source": "Advice: PDSA", "speed": 1.0}],
+ [5.6, "cta", ["Your turn:", "Real tree or fake this year?", "Tell us in the", "comments below"], {"speed": 1.0}]
+]}
