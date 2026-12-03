@@ -1,0 +1,5 @@
+{"tag": "winter horse care", "voice": "bm_daniel", "scenes": [
+ [3.6, "photohook", ["before work,", "breaking ice", "with a", "hoof pick."], {"photo": "pony-snow.jpg", "focus": 0.45, "label": "Winter horse care", "speed": 1.0}],
+ [4.6, "phototip", [1, 1, "Break the ice. Then lift it out.", "Frozen water is the main reason horses drink less. Check buckets and troughs often."], {"photo": "stable-buckets.jpg", "focus": 0.5, "source": "Advice: RSPCA", "speed": 1.0}],
+ [5.6, "cta", ["Your turn:", "What do you break the ice with?", "Tell us in the", "comments below"], {"speed": 1.0}]
+]}
