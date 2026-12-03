@@ -35,3 +35,11 @@ What would make you pay £1.99 a month for a horse care app? 🤔 Tell us! #hors
 ## TikTok description
 MyGroom is free forever for one animal. Pro is £1.99 a month: unlimited animals, document storage, a 7-day rug forecast and shared access. What one feature would make it a no-brainer for you? Every answer gets read 👇
 #horsetok #equestrian #equestrianuk #horsecare #petcare
+
+## Scheduled
+- Carousel IG + TikTok Thu 3 Dec 18:25; question story Thu 18:40 (phone reminder, add question sticker).
+
+## Second post: "Finish the sentence" (Fri 4 Dec 10:00, IG + TikTok)
+pro-finish-sentence.jpg (make_meme.py, horse-portrait/28719819). Top "Finish the sentence:" / bottom "I'd go Pro if MyGroom could..." / sticker Thinking face.
+IG caption: Finish the sentence 👇 "I'd go Pro if MyGroom could..." / Pro is £1.99 a month (free forever for one animal). Yesterday we asked what would make it worth it; today, give us your one-liner. Best answers go straight on the list for the next update. / What would you add? / 📲 line / #horsesofinstagram #equestrian #equestrianuk #horsecare #horselife
+TikTok title: Finish the sentence: I'd go Pro if MyGroom could... 👇 #horsetok
