@@ -1,0 +1,83 @@
+{
+ "tag": "horse math",
+ "voice": "bm_george",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "horse math:",
+    "10 kg a day",
+    "x 30 days",
+    "= more hay."
+   ],
+   {
+    "photo": "hay-pony.jpg",
+    "focus": 0.5,
+    "label": "Horse Math",
+    "vo": "horse math. Ten kilos a day, times thirty... equals more hay.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.8,
+   "phototip",
+   [
+    1,
+    2,
+    "About 300 kg a month.",
+    "A 500 kg horse needs about 2 to 2.5% of bodyweight in forage a day. At 10 kg, that's 300 kg a month."
+   ],
+   {
+    "photo": "hay-eat.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "About two percent of bodyweight a day, says the BHS. That's three hundred kilos a month.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.4,
+   "phototip",
+   [
+    2,
+    2,
+    "Less grass, more hay.",
+    "Winter grass is thin, so more of that total comes out of your hay store."
+   ],
+   {
+    "photo": "muddy-yard.jpg",
+    "focus": 0.5,
+    "vo": "And winter grass is thin, so more comes from hay.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.4,
+   "screen",
+   [
+    "Hay calculator:",
+    "Counts the grazing too",
+    "hay-haylage"
+   ],
+   {
+    "vo": "MyGroom's hay calculator counts the grazing too.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "cta",
+   [
+    "Your turn:",
+    "How much hay do you get through a week?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, how much hay do you get through a week? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

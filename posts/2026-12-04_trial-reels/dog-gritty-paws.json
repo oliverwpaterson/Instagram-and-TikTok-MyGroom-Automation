@@ -1,0 +1,5 @@
+{"tag": "winter dog walks", "voice": "bf_alice", "scenes": [
+ [3.6, "photohook", ["me, washing", "four gritty", "paws at the", "back door."], {"photo": "dog-walk.jpg", "focus": 0.5, "label": "Winter dog walks", "speed": 1.0}],
+ [4.8, "phototip", [1, 2, "Wash paws in plain water.", "Grit and salt can get caught between pads, irritate skin, or upset tummies if licked."], {"photo": "dog-coat.jpg", "focus": 0.5, "source": "Advice: PDSA", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Then check the pads.", "Look for sores or cuts, and steer round gritted patches where you can."], {"photo": "dog-snow.jpg", "focus": 0.5, "source": "Advice: PDSA", "speed": 1.0}],
+ [5.6, "cta", ["Your turn:", "Towel, bowl or hose at yours?", "Tell us in the", "comments below"], {"speed": 1.0}]]}
