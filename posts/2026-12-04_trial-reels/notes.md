@@ -12,6 +12,8 @@ Hashtags: broad-led (2 broad, 1 UK, 1 topic) with a 5th general tag instead of #
 Photos (photos/library, approved): horse-hay/52467619 (cover), horse-hay/5d81cc90, horse-winter/e5b37dda; dog-walk/8da705b6 (cover), dog-winter/d62a519d, dog-winter/9696f929; horse-rug/rug-I_1odt9Ej_Y (cover), farrier/farrier-4VWoFIHnlLc, horse-portrait/28719819. Screen: hay-haylage (real; shows grazing input, recommended daily amount and morning/evening haynet weights).
 Advice: BHS feeding horses (2-2.5% bodyweight a day) as checked 29 Nov for the hay carousel; PDSA "Which de-icing substances are dangerous for pets?" checked today (grit and salt can get caught between pads, cause skin irritation or stomach upsets if licked; wash paws with plain water; check for sores or cuts; avoid gritted areas) https://pdsa.org.uk/what-we-do/blog/vet-qa-how-do-i-keep-my-pet-safe-from-de-icing-products . No trend search this run (the plan row covered the day).
 
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 453649783, 12:00 id 453649796, 20:30 id 453649803.
+
 Checks: cover, mid, screen and last frames viewed for all three (hook readable on frame one, cta question whole, "Free download: link in bio" on last frame). volumedetect max -1.0 dB on all; mean -16.4 (hay), -13.1 (dog), -21.6 (reel C).
 
 ## Quick look back (Metricool IGRE23 views / IGRE30 skip % / IGRE24 avg watch s, pulled Fri 4 Dec ~06:25)
