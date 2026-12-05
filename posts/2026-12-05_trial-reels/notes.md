@@ -23,3 +23,5 @@ Checks: cover, mid and last frames viewed for all three (hook readable on frame 
 | 3 Dec 07:30 hoof-pick (update) | 35 | 61.8 | 2.8 |
 | 3 Dec 20:30 cat + tree (update) | 4 | 100 | 4.0 |
 No breakout (threshold 500, or 3x median = 414). But the Horse Math trial is the best trial so far on every measure (103 views, 52.5% skip, 4.3 s avg watch, vs the same-facts "me, weighing a haynet" trial at 26 / 84%): Horse Math tone is a strong candidate to double down on for the Sunday plan. Dog trials keep getting 0-3 views.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 455097040, 12:00 id 455097049, 20:30 id 455097058.
