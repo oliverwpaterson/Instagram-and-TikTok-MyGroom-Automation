@@ -1,0 +1,6 @@
+{"tag": "christmas cat safety", "voice": "bf_isabella", "scenes": [
+ [3.4, "photohook", ["my cat,", "judging the", "christmas", "lights."], {"photo": "catface.jpg", "focus": 0.5, "label": "Christmas cat safety", "speed": 1.0}],
+ [4.6, "phototip", [1, 2, "Lights can give a shock.", "Keep them, and their cables, out of reach of curious paws and teeth."], {"photo": "cat-sill.jpg", "focus": 0.5, "source": "Advice: PDSA", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Out? Close the door.", "Keep pets out of rooms with decorations you can't make safe."], {"photo": "cat-window.jpg", "focus": 0.6, "source": "Advice: PDSA", "speed": 1.0}],
+ [5.6, "cta", ["Your turn:", "Warm white or multicoloured lights?", "Tell us in the", "comments below"], {"speed": 1.0}]
+]}

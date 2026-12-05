@@ -1,0 +1,5 @@
+{"tag": "christmas list", "voice": "bm_lewis", "scenes": [
+ [3.4, "photohook", ["POV: someone", "asks a horse girl", "what she wants", "for Christmas."], {"photo": "rug.jpg", "focus": 0.5, "label": "Christmas list", "vo": "P.O.V.: someone asks a horse girl what she wants for Christmas.", "speed": 1.0}],
+ [4.2, "photohook", ["A rug that fits.", "Hay that lasts.", "A farrier who", "texts back."], {"photo": "farrier.jpg", "focus": 0.5, "vo": "A rug that actually fits. Hay that lasts. And a farrier who texts back.", "speed": 1.0}],
+ [4.0, "photohook", ["And for once,", "a lie-in.", "(Joking.", "Yard at 7.)"], {"photo": "door.jpg", "focus": 0.5, "vo": "And, for once, a lie-in. Joking. Yard at seven.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "What's on your yard Christmas list?", "Tell us in the", "comments below"], {"vo": "So, what's on your yard Christmas list? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]]}

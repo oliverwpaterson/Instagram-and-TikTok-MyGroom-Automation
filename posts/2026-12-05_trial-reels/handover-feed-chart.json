@@ -1,0 +1,5 @@
+{"tag": "christmas handover", "voice": "bm_daniel", "scenes": [
+ [3.6, "photohook", ["before work,", "writing the", "feed chart for", "my sharer."], {"photo": "stable-buckets.jpg", "focus": 0.5, "label": "Christmas handover", "speed": 1.0}],
+ [4.8, "phototip", [1, 1, "Leave the numbers. And a name.", "Write down key contacts, and name someone who can act for you in an emergency if you can't be reached."], {"photo": "chestnut-field.jpg", "focus": 0.4, "source": "Advice: BHS", "speed": 1.0}],
+ [5.6, "cta", ["Your turn:", "Who does your horse when you're away?", "Tell us in the", "comments below"], {"speed": 1.0}]
+]}
