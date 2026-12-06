@@ -1,0 +1,83 @@
+{
+ "tag": "horse math",
+ "voice": "bm_george",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "horse math:",
+    "farrier every",
+    "4-6 weeks =",
+    "9 to 13 a year."
+   ],
+   {
+    "photo": "farrier-a.jpg",
+    "focus": 0.5,
+    "label": "Horse Math",
+    "vo": "horse math. Every four to six weeks... equals nine to thirteen farrier visits a year.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.8,
+   "phototip",
+   [
+    1,
+    2,
+    "Shod? Every 4 to 6 weeks.",
+    "The BHS says shod horses usually need the farrier every four to six weeks. Barefoot ones can sometimes go longer."
+   ],
+   {
+    "photo": "farrier-b.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "Shod horses usually need the farrier every four to six weeks, says the BHS.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.4,
+   "phototip",
+   [
+    2,
+    2,
+    "Give him a dry place to stand.",
+    "Wet winters soften hooves and make thrush more likely, so clean bedding or hardstanding helps."
+   ],
+   {
+    "photo": "stable-shavings.jpg",
+    "focus": 0.5,
+    "vo": "And wet weather softens hooves, so give him somewhere dry to stand.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.4,
+   "screen",
+   [
+    "Farrier dates:",
+    "Next due, at a glance",
+    "health-care"
+   ],
+   {
+    "vo": "MyGroom keeps the farrier's next date in one place.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "cta",
+   [
+    "Your turn:",
+    "How often does your farrier come?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, how often does your farrier come? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

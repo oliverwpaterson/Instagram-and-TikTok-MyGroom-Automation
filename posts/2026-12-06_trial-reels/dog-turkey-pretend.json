@@ -1,0 +1,5 @@
+{"tag": "christmas dinner", "voice": "bf_isabella", "scenes": [
+ [3.6, "photohook", ["me,", "pretending", "i didn't", "see that."], {"photo": "dog-face.jpg", "focus": 0.5, "label": "Christmas dinner", "speed": 1.0}],
+ [4.8, "phototip", [1, 1, "Plain white turkey. No bones.", "A little boneless white turkey is fine. Skip the bones, gravy, stuffing and anything with onion."], {"photo": "corgi-beg.jpg", "focus": 0.4, "source": "Advice: PDSA", "speed": 1.0}],
+ [5.6, "cta", ["Your turn:", "Does your dog get a Christmas plate?", "Tell us in the", "comments below"], {"speed": 1.0}]
+]}

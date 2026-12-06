@@ -1,0 +1,5 @@
+{"tag": "london horse show", "voice": "bf_alice", "scenes": [
+ [3.6, "photohook", ["me, judging", "the london", "horse show", "from the sofa."], {"photo": "pony-fringe.jpg", "focus": 0.5, "label": "London Horse Show", "speed": 1.0}],
+ [4.8, "phototip", [1, 1, "Going to ExCeL? Leave a plan.", "Write down feed, hay and rugs for whoever's on the yard, plus your number and a back-up contact."], {"photo": "pony-hay-snow.jpg", "focus": 0.5, "source": "Advice: BHS", "speed": 1.0}],
+ [5.6, "cta", ["Your turn:", "Going to London, or watching from home?", "Tell us in the", "comments below"], {"speed": 1.0}]
+]}
