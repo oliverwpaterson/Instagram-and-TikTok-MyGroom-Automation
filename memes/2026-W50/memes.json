@@ -1,0 +1,11 @@
+{"memes": [
+ {"name": "hickstead-clear-round", "photo": "horse-field/61c2443c-67a6-4ddb-86d4-7126d57d1547.jpg", "focus": 0.4, "focus_x": 0.5,
+  "top": "Hickstead's new series: a reported $300m", "bottom": "Me: saving up for a clear round entry",
+  "sticker": "Money with wings", "sticker_pos": "right", "sticker_y": 0.62},
+ {"name": "head-torch-poo-picking", "photo": "horse-rug/rug-I_1odt9Ej_Y.jpg", "focus": 0.35, "focus_x": 0.5,
+  "top": "Me at half three: loads of daylight left", "bottom": "Me at four: poo picking by head torch",
+  "sticker": "Flashlight", "sticker_pos": "right", "sticker_y": 0.62},
+ {"name": "dog-muddy-shake", "photo": "dog-face/dog-uKtvYMGe8ls.jpg", "focus": 0.4, "focus_x": 0.5,
+  "top": "The dog after a muddy walk: 'I'm clean'", "bottom": "Also the dog: shakes in the kitchen",
+  "sticker": "Droplet", "sticker_pos": "left", "sticker_y": 0.62}
+]}

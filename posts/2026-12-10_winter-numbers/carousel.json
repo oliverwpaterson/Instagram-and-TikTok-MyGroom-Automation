@@ -1,0 +1,13 @@
+{
+ "label": "Horse Math",
+ "slides": [
+  {"type": "cover", "photo": "horse-winter/f6a4c3d2-0916-4f58-a369-f984d0f9acd1.jpg", "focus": 0.5, "title": "Winter horse care: 6 numbers", "sub": "Every horse owner should know these (BHS and RSPCA)"},
+  {"type": "point", "photo": "horse-stable/e4602385-09be-4c59-ae7f-831a2f3fccee.jpg", "focus": 0.5, "title": "3 to 4 buckets a day", "body": "The BHS says to plan for about 3 to 4 buckets of water per horse, per day."},
+  {"type": "point", "photo": "horse-field/47840dba-00c9-4c36-ae06-5fc60382737c.jpg", "focus": 0.5, "title": "20 to 70 litres", "body": "RSPCA: an adult horse may need roughly 20 to 70 litres a day. Break the ice, often."},
+  {"type": "point", "photo": "horse-hay/52467619-9b51-4691-abad-cd0416978b0c.jpg", "focus": 0.5, "title": "Up to 18 hours", "body": "Horses can chew for up to 18 hours a day, so forage is the base of the diet (BHS)."},
+  {"type": "point", "photo": "horse-field/5c31a093-3580-4e37-b844-b6a8c1067634.jpg", "focus": 0.6, "title": "Every 2 weeks", "body": "Weigh tape and fat score every two weeks over winter, says the BHS."},
+  {"type": "point", "photo": "horse-field/5a026897-8e6a-451b-b7ab-200e4a02733c.jpg", "focus": 0.5, "title": "10 to 14 days", "body": "Change feed or routine gradually, over 10 to 14 days, to cut the risk of colic (BHS)."},
+  {"type": "point", "photo": "horse-rug/rug-I_1odt9Ej_Y.jpg", "focus": 0.4, "title": "Below 5°C", "body": "RSPCA: a waterproof rug only when it's below 5°C, especially if it's wet or windy."},
+  {"type": "end", "title": "Save this for the next frost", "question": "How many buckets does yours drink?"}
+ ]
+}

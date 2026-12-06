@@ -1,0 +1,64 @@
+{
+ "stories": [
+  {
+   "type": "app",
+   "screen": "health-care",
+   "title": "When's the dentist due?",
+   "body": "See farrier, physio, dentist and vaccination dates in one place, with the next due date for each."
+  },
+  {
+   "type": "question",
+   "photo": "dog-winter/d62a519d-8655-4ca0-8bda-7de30ae076c2.jpg",
+   "focus": 0.35,
+   "focus_x": 0.45,
+   "kicker": "Settle this",
+   "question": "Winter walks: coat on or coat off?",
+   "sticker": "poll",
+   "tiktok_prompt": "Comment: Coat on, or Coat off"
+  },
+  {
+   "type": "tip",
+   "photo": "cat-winter/6a3a0263-89e0-4eb6-827a-37d4c33c29c6.jpg",
+   "focus": 0.4,
+   "focus_x": 0.5,
+   "label": "Wrapping tip",
+   "title": "Ribbon away, please",
+   "body": "Cats Protection says ribbon can do serious harm if swallowed or caught round a leg. Tidy it away."
+  },
+  {
+   "type": "question",
+   "photo": "horse-winter/6636f908-8826-4f06-97de-4651e3792444.jpg",
+   "focus": 0.25,
+   "focus_x": 0.5,
+   "kicker": "Rate yourself",
+   "question": "How frozen was your yard this morning?",
+   "sticker": "slider",
+   "tiktok_prompt": "Score your yard's frost out of 10 in the comments"
+  },
+  {
+   "type": "tip",
+   "photo": "horse-portrait/28719819-5eb9-4c6e-be43-9598c2f7c445.jpg",
+   "focus": 0.3,
+   "focus_x": 0.5,
+   "label": "From today's post",
+   "title": "Brush, don't wash",
+   "body": "Let mud dry, then brush it off rather than washing legs, and check heels daily for scabs (RSPCA)."
+  },
+  {
+   "type": "question",
+   "photo": "puppy/648f9c36-b812-4e23-83e9-6cc899f32479.jpg",
+   "focus": 0.35,
+   "focus_x": 0.5,
+   "kicker": "Share your wisdom",
+   "question": "Best way to dry a muddy dog?",
+   "sticker": "question",
+   "tiktok_prompt": "Drop your best tip in the comments"
+  },
+  {
+   "type": "app",
+   "screen": "weight",
+   "title": "Lost track of his weight?",
+   "body": "Log each weigh-in and body condition score, and see his weight history as a chart."
+  }
+ ]
+}

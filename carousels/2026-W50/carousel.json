@@ -1,0 +1,12 @@
+{
+ "label": "Mud fever",
+ "slides": [
+  {"type": "cover", "photo": "horse-winter/e5b37dda-ee77-427f-9179-c8b3a906058f.jpg", "focus": 0.6, "title": "Mud fever season", "sub": "5 daily checks for wet, muddy legs"},
+  {"type": "point", "photo": "farrier/farrier-4FzW71bA4oY.jpg", "focus": 0.6, "title": "Check legs every day", "body": "Look at lower legs, heels and hooves for scabs, cracked skin, hair loss or swelling."},
+  {"type": "point", "photo": "horse-winter/6636f908-8826-4f06-97de-4651e3792444.jpg", "focus": 0.3, "title": "Brush, don't wash", "body": "Let the mud dry, then brush it off rather than washing it, so legs stay dry."},
+  {"type": "point", "photo": "horse-hay/5d81cc90-148a-4505-be6b-37912949ca95.jpg", "focus": 0.5, "title": "Keep feed spots dry", "body": "Move hay and water away from muddy patches, and rotate fields if you can."},
+  {"type": "point", "photo": "horse-stable/4a5217b2-2964-447a-89b6-dcc28dc8a629.jpg", "focus": 0.5, "title": "Give dry shelter", "body": "Somewhere out of the rain, snow and wind helps keep skin dry."},
+  {"type": "point", "photo": "horse-field/796fba4f-d553-4e36-b0a5-13a2540d7a01.jpg", "focus": 0.5, "title": "Call the vet early", "body": "Spotted scabs or swelling? Call your vet as soon as you suspect mud fever."},
+  {"type": "end", "title": "Save this for your next muddy week", "question": "Where's the muddiest spot at your yard?"}
+ ]
+}

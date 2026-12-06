@@ -1,0 +1,6 @@
+{"tag": "cat care", "voice": "bm_fable", "scenes": [
+ [3.0, "photohook", ["me, wrapping", "presents.", "the cat:", "helping."], {"photo": "cat-grumpy.jpg", "focus": 0.5, "label": "Cat care", "vo": "Me, wrapping presents... and the cat? Helping.", "speed": 1.0}],
+ [4.6, "phototip", [1, 2, "Tidy the ribbon away.", "Cats Protection says ribbon can cause serious harm if it's swallowed or caught round a neck or leg."], {"photo": "cat-savannah.jpg", "focus": 0.5, "source": "Advice: Cats Protection", "vo": "Cats Protection says ribbon can do real harm if it's swallowed, or caught round a neck or a leg. So tidy it away.", "speed": 1.0}],
+ [4.4, "phototip", [2, 2, "Their gifts: not under the tree.", "Keep the cat's own presents, especially catnip ones, away from the tree. Swallowed ribbon? Call your vet."], {"photo": "stable-cat.jpg", "focus": 0.5, "source": "Advice: Cats Protection", "vo": "Keep their own presents away from the tree, especially the catnip ones. And if they've swallowed ribbon, call your vet.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "What does your cat steal at Christmas?", "Tell us in the", "comments below"], {"vo": "So, what does your cat steal at Christmas? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

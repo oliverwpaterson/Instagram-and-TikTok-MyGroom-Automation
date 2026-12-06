@@ -1,0 +1,7 @@
+{"tag": "horse care", "voice": "bf_alice", "scenes": [
+ [3.2, "photohook", ["me, realising", "the dentist", "was due", "in october."], {"photo": "pony-stable.jpg", "focus": 0.5, "label": "Horse care", "vo": "Me, realising the horse dentist was due... in October.", "speed": 1.0}],
+ [4.6, "phototip", [1, 2, "Every 9 to 12 months.", "The BHS says horses should have their teeth checked every 9 to 12 months, by a vet or a qualified EDT."], {"photo": "hay-pony.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "The BHS says teeth should be checked every nine to twelve months, by a vet or a qualified dental technician.", "speed": 1.0}],
+ [4.0, "phototip", [2, 2, "Older horse? Ask.", "Older horses, or ones with dental problems, may need checks more often. Your vet or EDT will advise."], {"photo": "horse-barn.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "Older horses might need checking more often, so ask your vet.", "speed": 1.0}],
+ [4.4, "screen", ["All his dates:", "Dentist, farrier, jabs", "health-care"], {"vo": "Now MyGroom keeps all his care dates in one place... and it can remind me before anything's due.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "When did the dentist last come?", "Tell us in the", "comments below"], {"vo": "So, when did the dentist last come to yours? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

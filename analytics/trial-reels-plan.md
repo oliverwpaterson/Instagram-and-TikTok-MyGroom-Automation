@@ -1,38 +1,41 @@
-# Instagram Trial Reels plan: Mon 30 Nov – Sun 6 Dec 2026 (W49)
+# Instagram Trial Reels plan: Mon 7 – Sun 13 Dec 2026 (W50)
 
-Written by the Sunday run on 29 Nov 2026 for the daily "MyGroom daily trial reels" task (06:13 UK). Overwritten every Sunday.
+Written by the Sunday run on 6 Dec 2026 for the daily "MyGroom daily trial reels" task (06:13 UK). Overwritten every Sunday.
 
-## What last week taught us (from analytics/2026-W49.md)
-- 11 trials judged: median 10 views, 80% skip; none beat the reel median (138). Photo + advice beat kinetic text inside trials (19.5 vs 7 views); cat photo trials at **20:30** were best twice (30 and 21 views). No hook style won; "Be honest…" openers lost on both trials and main reels.
-- Normal reels with ONE lower-case first-person line over footage, music only, no voiceover (the "before work… / POV:" stream) got a median 130 views at 44% skip. That's the style to copy this week.
+## What last week taught us (from analytics/2026-W50.md)
+- 21 trials: median 22 views (up from 10), average skip 87%; none beat the reel median (138).
+- **Winner twice: horse + practical, number-led advice, voiced, at 07:30**: "Be honest… feet" 102 views (69% skip), "horse math: 10 kg a day x 30 days" 103 (52.5%, best skip rate yet); the Christmas handover (07:30) 58.
+- **Losers:** every dog trial (median 3), the 12:00 slot (median 5), Christmas joke trials (1–34). Music-only (median 17) a little behind voiced (23.5). Hook style mattered less than topic.
+- Main kinetic reels did worse than trials (8–15 views), so this week's main reels A and B are photo reels too (same format as trials).
 
 ## Rules for this week's trials
-- Keep the owner's 27 Nov format: real approved photos + practical advice (tools/build_photo_reel.py). NEW this week: the first frame carries ONE lower-case first-person line (e.g. "before work, hand under his rug…"), no "Be honest" openers, and at least one trial a day is music-only (no voiceover) to test the stream style.
-- Slots: 07:30, 12:00, 20:30 (20:30 was best; 18:00 is kept for the main reels on Tue/Thu).
-- Hashtags are NOT a variable: broad-led rule (2 broad + 1 UK + 1 topic + #mygroom).
-- Real advice only from BHS/RSPCA/PDSA/Blue Cross, checked that day; no invented features; no mocked app screens.
+- Format: real approved photos + practical advice (tools/build_photo_reel.py), voiced by default, 20–28 s. Each trial gives ONE checkable fact with a number, from BHS / RSPCA / Blue Cross / PDSA / Cats Protection, checked that day.
+- Slots: **07:30 (horse practical, the winner), 20:30 (horse or cat), and a third test**. Move the old 12:00 slot to **17:00** this week as a time-slot test (12:00 median 5); 18:00 stays free for main reels on Tue/Thu.
+- No dog trials this week except one deliberate re-test (Sat). No "Be honest" openers as the default (the 102-view one was carried by its topic).
+- Hashtags are NOT a variable: broad-led rule, no #mygroom (2 broad + 1 UK + 2 topic/general).
+- Real screenshots only (tools/screens); never mock a screen. No invented features.
 
 ## Day by day (3 a day)
-| Day | 07:30 | 12:00 | 20:30 |
+| Day | 07:30 | 17:00 (time-slot test) | 20:30 |
 |---|---|---|---|
-| Mon 30 Nov | **Style test (horse)**: lower-case "before work, hand under his rug, warm and dry" + 2 rug-check tips (feel at the skin, over-rugging makes horses sweaty; Blue Cross), music only, ~12 s | **Hook test of reel A** with option 2 "POV: the only lightweight on the whole yard" (photo + same advice, voiceover) | **Double-down (cat, 20:30 winner)**: photo + advice "my cat's moved onto the radiator again": warm bed, fresh unfrozen water (Blue Cross/Cats Protection), lower-case line, music only |
-| Tue 1 Dec | **Hook test of reel A** option 3 "before work, defending my rug choice to the yard" (lower-case) | Dog photo + advice: advent calendars are up, keep chocolate ones out of reach (PDSA), "me hiding the advent calendar from the dog", music only | Cat photo + advice: tinsel and baubles on the tree, keep them out of reach (PDSA pet-friendly Christmas), POV hook, 20:30 |
-| Wed 2 Dec | **Length test**: 8–10 s one-photo loop "my horse runs hot. the yard disagrees." music only, no advice text beyond one line | **Hook test of reel B** option 4 "Other people's dogs: calm. Mine: at the turkey." (photo + PDSA advice) | Horse photo + advice: hay maths (2–2.5% bodyweight a day, never under 1.5% without your vet; BHS) "me weighing a haynet at 8pm" lower-case |
-| Thu 3 Dec | Horse photo + advice: frozen water checks (RSPCA) with "before work, breaking ice with a hoof pick" lower-case line, music only | **Hook test of reel B** option 2 "POV: you're carving and the dog's moved in" | Cat double-down: "the cat found the Christmas tree" photo + 2 tips (no tinsel within reach, secure the tree; PDSA), 20:30 |
-| Fri 4 Dec | **Tone test**: Horse Math "the hay bill this winter" (numbers from the TikTok hay carousel), lower-case first-person | Dog photo + advice: wet winter walks, towel and check paws after gritted roads (PDSA), music only | **Hook test of reel C** option 4 "Me: I don't need anything. Also me: a new rug. For him." |
-| Sat 5 Dec | Horse photo + advice: Christmas handover ("leaving the feed chart for my sharer"), from the weekly carousel, lower-case | **Hook test of reel C** option 2 "POV: someone asks a horse girl what she wants for Christmas" | Cat double-down at 20:30: "my cat, judging the Christmas lights" + keep cables tidied away (PDSA), music only |
-| Sun 6 Dec | Dog photo + advice: Christmas dinner leftovers, plain white turkey only, no bones (PDSA), lower-case "me pretending I didn't see that" | **Best style of the week, re-run** with a different horse topic (whichever of Mon–Sat trials gets the most views by Sun morning) | Horse photo + advice: London Horse Show week is coming (ExCeL, 17–21 Dec), "me practising my show face for the sofa" fun line + one safety tip on leaving horses settled if you go (feed/hay plan) |
+| Mon 7 Dec | **Double-down (Horse Math, horse)**: "horse math: 3 to 4 buckets a day x every horse" (BHS: plan 3–4 buckets per horse per day; add warm water so buckets don't freeze overnight) | **Hook test of reel A** with option 2 "horse math: dentist every 9-12 months = …when was it?" (same BHS facts, health-care screen, bf_alice) | Cat photo + advice: cat in the wrapping paper, "my cat, inspecting every present." (Cats Protection: ribbon and gift ribbon are hazards if swallowed; keep the cat's own presents away from the tree), music only |
+| Tue 8 Dec | Horse practical: "before work, checking his heels for scabs." (RSPCA: check lower legs, heels, hooves daily for scabs, cracked skin, swelling; brush dried mud off rather than washing) | **Hook test of reel A** option 3 "POV: the yard asks when his teeth were last done" | Horse practical, 20:30: weigh tape every two weeks over winter (BHS), "me, measuring him with a weigh tape at 8pm." + weight screen |
+| Wed 9 Dec | **Double-down (number-led)**: "horse math: up to 18 hours of chewing a day" (BHS: forage is the base of the diet; extra hay piles, more piles than horses) + hay-haylage screen | Horse practical: frozen ground riding (BHS: keep work mostly in walk or use a softer surface; avoid slippery ground), lower-case "me, looking at the arena like it's an ice rink." | **Hook test of reel B** option 2 "POV: you've found the cat inside the wrapping paper" (same Cats Protection advice, bm_fable) |
+| Thu 10 Dec | Horse practical: "RSPCA: roughly 20 to 70 litres a day" (frozen water = horses drink less; break and remove ice) | **Length test**: a 12–14 s version of Mon 07:30's winner (one fact, one photo, cta) | **Hook test of reel B** option 3 "Other cats: asleep. Mine: guarding the ribbon." |
+| Fri 11 Dec | Horse practical: change feed over 10–14 days to cut colic risk (BHS) as winter feed goes up, "me, adding one more scoop. slowly." + supplements screen | **Hook test of reel C** option 3 (aesthetic) "Somewhere there's a woman who booked the day off to ride. It froze." (photo version, bf_emma) | Cat practical: a warm, draught-free bed and unfrozen water indoors (Blue Cross / Cats Protection), voiced (cat warm spot was the best cat trial, 49) |
+| Sat 12 Dec | **Best trial of Mon–Fri, re-run** with a new horse topic and the same structure | **Dog re-test (one only)**: practical number-led dog fact (PDSA, checked that day), voiced, to see if dogs fail because of topic or because of the joke hooks | **Hook test of reel C** option 4 "me, grooming for two hours because the ground's like concrete" |
+| Sun 13 Dec | Horse practical: London International Horse Show week (ExCeL, Thu 17 – Mon 21 Dec): leave a written yard plan with contacts if you go (BHS), "horse math: 5 days at ExCeL = 1 written yard plan" | Horse practical: rug below 5°C (RSPCA: waterproof rug only when below 5°C, especially wet or windy; avoid over-rugging) + rug-advisor screen | Cat or horse, whichever of Mon–Sat 20:30 trials did best, re-run with a new fact |
 
 ## Angles to avoid this week
-- Anything already in this week's main posts word for word (reel A hot-horse rug, reel B dog dinner, reel C Christmas list, handover carousel, hay carousel, memes), except the planned hook tests.
+- Word for word repeats of this week's main posts (reel A dentist, reel B cat and ribbon, reel C frozen weekend, mud fever carousel, winter numbers TikTok carousel, the "somewhere there's a woman" experiment, memes), except the planned hook tests.
 - The ended fortnight's angles until late December: flu jab and Pony Club, kennels booster, farrier "here in an hour", 6 things owners forget, last scoop, cat flea dates, horsebox MOT, winter yard edition, 5 rug brands, what's new in MyGroom.
-- Never-posted old reels as trials (kennels 2 views, rally day 3 views); "Be honest…" hooks; green kinetic-text style.
+- Christmas dog-food and advent calendar jokes (tested to death: 1–8 views); green kinetic text; never-posted old reels.
 
 ## UK dates and trends this week
-- Tue 1 Dec: advent calendars (chocolate and dogs, PDSA). December prize draw opens (main feed post Tue 10:00).
-- Christmas trees and decorations going up (cats + trees is a strong outlier pattern: @mooseyandmillie 28.1x, @itsmariahmeow 30.9x).
-- London International Horse Show, ExCeL, Thu 17 – Mon 21 Dec (build-up talk).
-- Press talk of a cold snap / possible snow (no Met Office dates confirmed this run; don't claim a forecast).
+- Cold snaps and frosty mornings are in the press, but no Met Office dates were confirmed this run: don't claim a forecast.
+- London International Horse Show, ExCeL London, Thu 17 – Mon 21 Dec (build-up).
+- Horse world talking points (Horse & Hound, 3 Dec): Hickstead's new jumping series (a reported $300m), the H&H Awards, the 2026 year in review.
+- Christmas presents being wrapped (pets + wrapping is a TikTok outlier pattern: @tjthefrenchie 62x, @itsmariahmeow 31.7x).
 
 ## How to judge (next Sunday)
-Views, skip rate, average watch time, likes/shares/saves vs the IG reel median (138, skip ~42%) and vs last week's trial median (10 views, 80% skip). Specifically: lower-case music-only trials vs voiceover trials; 20:30 vs 07:30/12:00; hook-test trials vs their main reels A/B (and reel C if posted).
+Views, skip rate, average watch time, likes/shares/saves vs the IG reel median (138, skip ~42%) and last week's trial median (22, skip 87%). Specifically: 17:00 vs 07:30/20:30; Horse Math number hooks vs lower-case "me" hooks on the same kind of fact; the length test vs its 25 s original; the one dog re-test vs last week's dog median (3); hook tests vs main reels A (Tue 8 Dec) and B (Thu 10 Dec).

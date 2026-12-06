@@ -1,0 +1,6 @@
+{"tag": "yard life", "voice": "bf_emma", "scenes": [
+ [3.0, "hook", ["Me: I'll ride", "at the weekend.", "The weekend:", "Frozen solid."], {"img": "snowflake", "vo": "Me... I'll ride at the weekend. The weekend? Frozen solid.", "speed": 1.0}],
+ [3.8, "hook", ["Arena: ice rink.", "Field: concrete.", "So we groomed.", "For two hours."], {"img": "horse", "vo": "The arena's an ice rink, the field's like concrete... so we groomed. For two hours.", "speed": 1.0}],
+ [3.8, "hook", ["Frozen ground?", "Mostly walk,", "or a softer", "surface."], {"img": "ice", "vo": "And if the ground's frozen, the BHS says keep it mostly to walk, or find a softer surface.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "What do you do when you can't ride?", "Tell us in the", "comments below"], {"vo": "So, what do you do when you can't ride? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

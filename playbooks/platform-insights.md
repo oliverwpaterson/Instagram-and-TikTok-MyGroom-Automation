@@ -13,6 +13,8 @@ Built 25 Nov 2026 from the last 30 days of posts (26 Oct – 25 Nov 2026) at the
 Rules for Instagram:
 1. **Reels carry the reach.** Every Instagram reel is first-person and relatable: a "me / my / POV:" line readable on frame one, the app shown as part of the owner's own routine. No numbered tip lists in Instagram reels. **Updated 29 Nov 2026: no "Be honest…" question openers** (flea reel 32 views at 80% skip; "Be honest" trials 14 and 10 views at 80–86%), while one-line first-person "before work… / POV:" reels got a median 130 views at 44% skip (22–28 Nov).
 1b. **Trial Reels are not a reach channel for us yet (29 Nov 2026):** 11 trials in 22–28 Nov got a median 10 views and 80% skip. Main content goes out as normal reels; trials are for cheap tests only (photo + advice beat kinetic text inside trials: median 19.5 vs 7 views).
+1c. **Main reels are real-photo reels, not green kinetic text (6 Dec 2026).** Kinetic voiceover main reels got 8–15 views at 86–100% skip (29 Nov – 5 Dec) while photo trials got a median 22 and the two number-led horse photo trials 102–103 at 52–69% skip. Reels A and B: tools/build_photo_reel.py, first-person line on frame one over a real photo, then ONE checkable fact with a number (BHS/RSPCA/PDSA/Cats Protection), the real app screen where it fits, then the cta. Kinetic style only for the hand-posted trending-sound reel C.
+1d. **Practical, number-led horse care is our best reel topic; dog reels and 12:00 are weakest (6 Dec 2026).** Won twice in trials (hoof pick 102, Horse Math hay 103, both 07:30, voiced); dog trials median 3; 12:00 slot median 5 vs 07:30 median 35.
 2. **Feed posts are for followers, not reach.** Keep posting carousels and memes to the feed (they build the profile and earn saves and comments), but write the caption for people who already follow: save prompt plus comment question.
 3. **Best times:** 10:00 is Instagram's strongest hour every weekday, 18:00 second (Metricool best-time scores for this account).
 4. Caption: hook line first, 5 hashtags (Instagram's cap), first comment repeats the question.
@@ -32,6 +34,9 @@ Rules for TikTok:
 4. **Test an app-routine video again**: real screenshots of one animal's routine in sequence, like the "Bo" post.
 5. Photo-post title 90 characters max; put the longer copy and 3–5 TikTok hashtags in the description (see Hashtags below). Best times: 10:00 and 18:00.
 6. **Count or list on every TikTok photo cover (29 Nov 2026):** the week's top 3 were all numbered lists ("6 things…" 565, "what's new" 558, "winter yard edition" 447); photo median 380 vs video 222 (22–28 Nov). Never paste the Instagram caption into TikTok (the winter yard carousel went out with #horsesofinstagram on TikTok).
+
+7. **Number on the cover or first line, and a TikTok-only description (6 Dec 2026).** Horse Math hay carousel 374 (top post again); announcements about us 207–230. Both W49 reels went to TikTok with the Instagram caption pasted as the description (Metricool uses the post text), with #horsesofinstagram and no #horsetok: post reels to TikTok as a separate TikTok-only Metricool post with its own short description.
+8. Week of 29 Nov – 5 Dec: photo median 240.5 vs video 232; views per post 240 (baseline ~283). Broad-led tags showed no lift this week.
 
 ## Hashtags (owner's standing rule, 27 Nov 2026; replaces the old A/B/C sets and older notes)
 Broad first, then UK, then topic. Evidence: on TikTok, 18 Oct–26 Nov, the 4 posts tagged #horsetok had a median of 2,675 views vs 283 for the account; fixed 10-tag brand/feature blocks got 258–297.
