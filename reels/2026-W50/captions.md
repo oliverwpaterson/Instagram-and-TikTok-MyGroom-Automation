@@ -136,3 +136,27 @@ What do you do when you can't ride?
 Me: I'll ride at the weekend. The weekend: frozen 🥶 What do you do when you can't ride? Free app: link in bio 📲 #horsetok #equestrian #equestrianuk #winterriding
 ### First comment
 What do you do when you can't ride? 👇
+
+---
+
+## Metricool schedule created by this run (brand 7648163, Europe/London)
+Reels and the AgentOpus video were created as an Instagram post plus a separate TikTok-only post (so TikTok gets its own description; see analytics/2026-W50.md).
+| When | What | Network | Mode | Metricool id |
+|---|---|---|---|---|
+| Mon 7 Dec 12:30 | Meme hickstead-clear-round | IG / TikTok | auto | 456155225 / 456155230 |
+| Tue 8 Dec 18:00 | Reel A dentist due | IG reel / TikTok | auto | 456154653 / 456154668 |
+| Tue 8 Dec 18:15 | Story 1 (app, health-care) | IG story | auto | 456155522 |
+| Wed 9 Dec 12:30 | Meme head-torch-poo-picking | IG / TikTok | auto | 456155239 / 456155246 |
+| Wed 9 Dec 18:00 | Experiment "Somewhere there's a woman…" | TikTok | auto | 456155009 |
+| Wed 9 Dec 19:00 | Story 2 (poll) | IG story | phone reminder | 456155528 |
+| Thu 10 Dec 10:00 | TikTok-only carousel: winter horse care in 6 numbers | TikTok | auto | 456155002 |
+| Thu 10 Dec 18:00 | Reel B cat and wrapping | IG reel / TikTok | auto | 456154687 / 456154708 |
+| Thu 10 Dec 18:15 | Story 3 (tip) | IG story | auto | 456155534 |
+| Fri 11 Dec 12:30 | Meme dog-muddy-shake | IG / TikTok | auto | 456155260 / 456155272 |
+| Fri 11 Dec 19:00 | Story 4 (slider) | IG story | phone reminder | 456155543 |
+| Sat 12 Dec 10:00 | Weekly carousel: mud fever season | IG / TikTok | auto | 456154983 / 456154988 |
+| Sat 12 Dec 10:15 | Story 5 (tip from the carousel) | IG story | auto | 456155555 |
+| Sun 13 Dec 18:00 | Story 6 (question box) | IG story | phone reminder | 456155562 |
+| Sun 13 Dec 19:00 | AgentOpus video | IG reel / TikTok | **DRAFT** (not frame-checked) | 456158383 / 456158393 |
+| Mon 14 Dec 19:00 | Story 7 (app, weight) | IG story | auto | 456155575 |
+Reel C is for posting by hand (suggested Sat 12 Dec about 19:00). Trial reels are added by the daily task.

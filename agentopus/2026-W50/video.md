@@ -35,4 +35,7 @@ What's the job you always forget in winter?
 What's the job you always forget in winter? 👇
 
 ## Status
-(filled in below once rendered)
+Completed in about 20 minutes. Credits used: 50 (472 → 422 recurring remaining).
+**Not downloaded or frame-checked:** this environment's proxy blocks prod-ao-ext.cdn.opus.pro and static.metricool.com (CONNECT 403), as last week. So it went into Metricool as two **DRAFTS** for Sun 13 Dec 19:00 (an Instagram reel and a separate TikTok post, each with its own caption), using the AgentOpus result URL, which Metricool re-hosted. The owner needs to watch it once (healthy animals, no unsafe handling, no garbled text, no logos, no invented app screens, the cat only sitting in paper, not eating ribbon) and then switch both from draft to scheduled.
+- Instagram draft: https://app.metricool.com/planner/calendar?blogId=7648163&openWithPostUuid=-5941049357287210950
+- TikTok draft: https://app.metricool.com/planner/calendar?blogId=7648163&openWithPostUuid=-4715448465877021580
