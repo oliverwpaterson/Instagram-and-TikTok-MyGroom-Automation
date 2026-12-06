@@ -23,3 +23,5 @@ Checks: cover, mid, screen (farrier, fully shown at 20 s) and last frames viewed
 | 4 Dec 07:30 Horse Math hay (update) | 103 | 52.5 | 4.3 |
 | 4 Dec 20:30 reel C hook 4 (update) | 34 | 93.9 | 1.6 |
 No breakout (threshold 500, or 3x median = 414). Horse Math is still the best trial, so today's 12:00 doubles down on it. Cat 20:30 trials have faded (4 and 7 views) after the strong late-November run. (Row order mapped by publish time; Metricool returns rows per post without titles.)
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 456103762, 12:00 id 456103771, 20:30 id 456103783.
