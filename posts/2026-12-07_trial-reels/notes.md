@@ -13,3 +13,17 @@ Photos (photos/library, approved): horse-stable/e4602385 (cover), horse-winter/6
 Advice: BHS winter care (3-4 buckets of water a day) and BHS dental checks (every 9-12 months; older horses more often), RSPCA cold weather (break and remove ice; frozen water means horses drink less), Cats Protection cats at Christmas (ribbon hazard). All as checked and recorded in reels/2026-W50/captions.md on 6 Dec; today's WebFetch re-checks were blocked (permission prompt with nobody to answer), so no new claims beyond those were added (the plan's "add warm water" line was left out as unverified).
 
 Checks: cover, mid, screen (dentist, health-care at 20.5 s), cta and last frames viewed for all three (hook whole on frame one, cta question whole, "Free download: link in bio" on the last frame). volumedetect max -1.0/-1.1 dB; mean -17.3 (buckets), -20.6 (dentist), -13.3 (cat).
+
+## Quick look back (Metricool IGRE23 views / IGRE30 skip % / IGRE24 avg watch s, pulled Mon 7 Dec ~06:30, matched by caption via IGRE02/IGRE03)
+| Trial | Views | Skip % | Avg watch |
+|---|---|---|---|
+| 6 Dec 07:30 "me, pretending i didn't see that." (dog, music only) | 46 | 100 | 1.1 |
+| 6 Dec 12:00 Horse Math farrier (horse, voiced) | 21 | 77.8 | 4.5 |
+| 6 Dec 20:30 "me, judging the london horse show from the sofa." (horse, music only) | 68 | 83.3 | 1.8 |
+| 5 Dec 07:30 handover (update) | 60 | 86.4 | 2.0 |
+| 5 Dec 12:00 reel C hook 2 (update) | 24 | 75.0 | 3.2 |
+| 5 Dec 20:30 cat lights (update) | 15 | 100 | 1.2 |
+| 4 Dec 07:30 Horse Math hay (update) | 103 | 52.5 | 4.3 |
+No breakout (threshold 500, or 3x median = 414). Notes for Sunday: the dog music-only trial (46) beat the dog median (3) by a lot; Horse Math farrier at 12:00 got 21 (the 12:00 slot again, so slot vs topic is still confounded; today's 17:00 test helps). Correction to the 6 Dec notes: its table mapped rows by order and had the dog and show numbers swapped; caption-matched figures above are right.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 457259618, 17:00 id 457259629, 20:30 id 457259639.
