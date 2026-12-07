@@ -24,6 +24,6 @@ Checks: cover, mid, screen (dentist, health-care at 20.5 s), cta and last frames
 | 5 Dec 12:00 reel C hook 2 (update) | 24 | 75.0 | 3.2 |
 | 5 Dec 20:30 cat lights (update) | 15 | 100 | 1.2 |
 | 4 Dec 07:30 Horse Math hay (update) | 103 | 52.5 | 4.3 |
-No breakout (threshold 500, or 3x median = 414). Notes for Sunday: the dog music-only trial (46) beat the dog median (3) by a lot; Horse Math farrier at 12:00 got 21 (the 12:00 slot again, so slot vs topic is still confounded; today's 17:00 test helps). Correction to the 6 Dec notes: its table mapped rows by order and had the dog and show numbers swapped; caption-matched figures above are right.
+No breakout (threshold 500, or 3x median = 414). Notes for Sunday: the dog music-only trial (46) beat the dog median (3) by a lot; Horse Math farrier at 12:00 got 21 (the 12:00 slot again, so slot vs topic is still confounded; today's 17:00 test helps). Metricool's IGRE02/IGRE03 (time, caption) identify each row, so future look-backs can match by caption instead of row order.
 
 Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 457259618, 17:00 id 457259629, 20:30 id 457259639.
