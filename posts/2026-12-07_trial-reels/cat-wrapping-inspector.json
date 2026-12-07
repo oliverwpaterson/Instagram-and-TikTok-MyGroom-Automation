@@ -1,0 +1,5 @@
+{"tag": "cat care", "voice": "bf_lily", "scenes": [
+ [3.6, "photohook", ["my cat,", "inspecting", "every", "present."], {"photo": "cat-grumpy.jpg", "focus": 0.5, "label": "Christmas wrapping", "speed": 1.0}],
+ [4.8, "phototip", [1, 1, "Tidy the ribbon away.", "Cats Protection says ribbon can cause serious harm if it's swallowed or caught round a neck or leg."], {"photo": "cat-sill.jpg", "focus": 0.6, "source": "Advice: Cats Protection", "speed": 1.0}],
+ [5.6, "cta", ["Your turn:", "What does your cat try to unwrap?", "Tell us in the", "comments below"], {"speed": 1.0}]
+]}

@@ -1,0 +1,6 @@
+{"tag": "horse math", "voice": "bm_george", "scenes": [
+ [3.4, "photohook", ["horse math:", "3 to 4 buckets", "a day x", "every horse."], {"photo": "horse-barn.jpg", "focus": 0.5, "label": "Horse Math", "vo": "horse math. Three to four buckets a day... times every horse on the yard.", "speed": 1.0}],
+ [4.8, "phototip", [1, 2, "3 to 4 buckets a day.", "The BHS says to plan for 3 to 4 buckets of water per horse, per day, over winter."], {"photo": "pony-snow.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "The BHS says plan for three to four buckets of water, per horse, every day.", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Break the ice. Then lift it out.", "Frozen water is the main reason horses drink less. Check buckets and troughs often."], {"photo": "hay-pony.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "And if it's frozen, break the ice and lift it out. Horses drink less when their water's frozen.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "How many buckets does yours get through?", "Tell us in the", "comments below"], {"vo": "So, how many buckets does yours get through? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
