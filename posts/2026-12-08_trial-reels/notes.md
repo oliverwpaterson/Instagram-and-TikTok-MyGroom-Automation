@@ -14,3 +14,17 @@ Advice: RSPCA cold weather (check legs/heels daily for mud fever, brush dried mu
 Note: 07:30 heels overlaps in topic with Saturday's mud fever carousel (12 Dec), as the plan set it; different wording and photos.
 
 Checks: cover, tip, screen (dentist health-care at 17 s; weigh-tape weight at 11.5 s), cta and last frames viewed for all three (hook whole on frame one, cta question whole, "Free download: link in bio" on the last frame). volumedetect max -1.0 dB on all; mean -18.1 (heels), -20.4 (dentist), -18.1 (weigh tape).
+
+## Quick look back (Metricool IGRE23 views / IGRE30 skip % / IGRE24 avg watch s, pulled Tue 8 Dec ~06:20, matched by caption via IGRE02/IGRE03)
+| Trial | Views | Skip % | Avg watch |
+|---|---|---|---|
+| 7 Dec 07:30 Horse Math buckets (horse, voiced) | 37 | 60.0 | 5.3 |
+| 7 Dec 17:00 reel A hook 2 Horse Math dentist (horse, voiced); Metricool shows it published 18:18, not 17:00 | 6 | 80.0 | 7.6 |
+| 7 Dec 20:30 "my cat, inspecting every present." (cat, music only) | 1 | 100 | 1.1 |
+| 6 Dec 07:30 dog "pretending i didn't see that" (update) | 46 | 100 | 1.1 |
+| 6 Dec 12:00 Horse Math farrier (update) | 32 | 82.8 | 3.3 |
+| 6 Dec 20:30 london horse show sofa (update) | 91 | 87.6 | 1.7 |
+| 5 Dec 07:30 handover (update) | 60 | 86.4 | 2.0 |
+No breakout (threshold 500, or 3x median = 414). Notes for Sunday: Horse Math keeps the lowest skip rates (buckets 60%, hay 52.5%) and the longest watch; the 7 Dec "17:00" test actually went out at 18:18, so treat it as an evening slot, not a 17:00 result (check today's 17:00 publish time too).
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 458893538, 17:00 id 458893566, 20:30 id 458893583.
