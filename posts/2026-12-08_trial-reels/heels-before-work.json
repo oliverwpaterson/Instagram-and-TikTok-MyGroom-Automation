@@ -1,0 +1,6 @@
+{"tag": "horse care", "voice": "bf_lily", "scenes": [
+ [3.4, "photohook", ["before work,", "checking his", "heels for", "scabs."], {"photo": "feathers.jpg", "focus": 0.5, "label": "Horse care", "vo": "Before work... checking his heels for scabs.", "speed": 1.0}],
+ [5.0, "phototip", [1, 2, "Check legs and heels daily.", "The RSPCA says check legs and heels every day for mud fever signs, like scabs or sore skin. Worried? Call the vet early."], {"photo": "mud-yard.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "The RSPCA says check his legs and heels every day for signs of mud fever, like scabs or sore skin. And if you're worried, call the vet early.", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Let mud dry. Brush it off.", "The RSPCA says brush dried mud off, rather than washing legs."], {"photo": "grazing.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "And let the mud dry, then brush it off, rather than washing his legs.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "Feathers or clipped legs?", "Tell us in the", "comments below"], {"vo": "So, feathers or clipped legs at yours? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

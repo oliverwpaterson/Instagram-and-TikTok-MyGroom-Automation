@@ -1,0 +1,6 @@
+{"tag": "horse care", "voice": "bm_daniel", "scenes": [
+ [3.4, "photohook", ["me, measuring", "him with a", "weigh tape", "at 8pm."], {"photo": "pony-snow.jpg", "focus": 0.5, "label": "Horse care", "vo": "Me... measuring him with a weigh tape at eight p.m.", "speed": 1.0}],
+ [5.0, "phototip", [1, 1, "Every two weeks.", "Over winter, the BHS says to weigh tape and fat score your horse every two weeks."], {"photo": "horse-barn.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "Over winter, the BHS says weigh tape and fat score every two weeks. So you spot changes early.", "speed": 1.0}],
+ [4.4, "screen", ["Log each weigh-in:", "Weight + condition score", "weight"], {"vo": "Now I log each weigh-in in MyGroom, with his condition score, so I can see the trend.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "Weigh tape or just eyeball it?", "Tell us in the", "comments below"], {"vo": "So, weigh tape, or do you just eyeball it? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
