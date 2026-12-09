@@ -14,3 +14,18 @@ Advice: BHS winter care page re-checked today (https://www.bhs.org.uk/horse-care
 Trend check (WebSearch): nothing new and safe enough for its own trial; frost/racing cancellations in the press, no Met Office dates claimed.
 
 Checks: cover, tips, screen, cta and last frames viewed for all three (hook whole on frame one, cta question whole, "Free download: link in bio" on the last frame). volumedetect max -1.0 dB on all; mean -18.3 (chewing), -18.7 (arena), -25.9 (cat, same mix as main reel B).
+
+## Quick look back (Metricool IGRE23 views / IGRE30 skip % / IGRE24 avg watch s, pulled Wed 9 Dec ~06:30, matched by caption)
+| Trial | Views | Skip % | Avg watch |
+|---|---|---|---|
+| 8 Dec 07:30 "before work, checking his heels for scabs" (horse, voiced, no number) | 17 | 94.1 | 1.1 |
+| 8 Dec 17:00 reel A hook 3 "POV: the yard asks when his teeth were last done" (published 17:09) | 15 | 70.0 | 8.9 |
+| 8 Dec 20:30 "me, measuring him with a weigh tape at 8pm" (horse, voiced + screen) | 7 | 85.7 | 2.9 |
+| (main reel A, 8 Dec 18:04, hook 1 "Me, realising the dentist was due in October") | 11 | 66.7 | 2.4 |
+| 7 Dec 07:30 Horse Math buckets (update) | 41 | 64.1 | 5.1 |
+| 7 Dec 18:18 reel A hook 2 Horse Math dentist (update) | 8 | 85.7 | 5.7 |
+| 7 Dec 20:30 cat inspecting presents (update) | 1 | 100 | 1.1 |
+| 6 Dec 20:30 london horse show sofa (update) | 91 | 87.6 | 1.7 |
+No breakout (threshold 500, or 3x median = 414). Notes for Sunday: the POV dentist hook test (15 views, 8.9 s average watch) beat main reel A (11, 2.4 s); the 8 Dec 17:00 trial did go out at 17:09, so it's a valid 17:00 result. Lower-case "before work…" without a number (heels) had the worst skip of the week so far (94%), which supports number-led Horse Math at 07:30.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 460380218, 17:00 id 460380232, 20:30 id 460380240.
