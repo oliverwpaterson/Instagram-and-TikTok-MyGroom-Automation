@@ -1,0 +1,84 @@
+{
+ "tag": "horse math",
+ "voice": "bm_george",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "horse math:",
+    "18 hours of",
+    "chewing a day",
+    "= more hay."
+   ],
+   {
+    "photo": "pony-hay-snow.jpg",
+    "focus": 0.5,
+    "label": "Horse Math",
+    "vo": "horse math. Eighteen hours of chewing a day... equals more hay.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.8,
+   "phototip",
+   [
+    1,
+    2,
+    "Up to 18 hours a day.",
+    "The BHS says forage should be the basis of the diet: horses evolved to chew for up to 18 hours a day."
+   ],
+   {
+    "photo": "hay-eat.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "The BHS says horses evolved to chew for up to eighteen hours a day. So forage comes first.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    2,
+    2,
+    "More piles than horses.",
+    "Sharing a field? Put out more piles of hay than there are horses, to help avoid squabbles."
+   ],
+   {
+    "photo": "two-grazing.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "Sharing a field? Put out more piles than horses.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.4,
+   "screen",
+   [
+    "Hay calculator:",
+    "A daily amount + haynets",
+    "hay-haylage"
+   ],
+   {
+    "vo": "MyGroom's hay calculator gives me a rough daily amount.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "cta",
+   [
+    "Your turn:",
+    "Haynets or loose hay at yours?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "Haynets or loose hay at yours? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

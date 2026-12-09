@@ -1,0 +1,71 @@
+{
+ "tag": "horse care",
+ "voice": "bf_isabella",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "me, looking at",
+    "the arena like",
+    "it's an",
+    "ice rink."
+   ],
+   {
+    "photo": "rug-black.jpg",
+    "focus": 0.55,
+    "label": "Horse care",
+    "vo": "Me... looking at the arena like it's an ice rink.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.8,
+   "phototip",
+   [
+    1,
+    2,
+    "Ground like concrete?",
+    "Frozen ground goes hard. The BHS says you may need to find a softer surface to ride on."
+   ],
+   {
+    "photo": "winter-yard.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "Frozen ground goes rock hard. The BHS says you might need to find a softer surface to ride on.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Or keep it mostly walk.",
+    "Working at a slower pace, mostly walk, helps avoid too much concussion on hard ground."
+   ],
+   {
+    "photo": "rug-bay.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "Or keep it slow, mostly walk, so there's less concussion on their legs.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "cta",
+   [
+    "Your turn:",
+    "Ride on in the frost, or day off?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, do you ride on in the frost, or is it a day off? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
