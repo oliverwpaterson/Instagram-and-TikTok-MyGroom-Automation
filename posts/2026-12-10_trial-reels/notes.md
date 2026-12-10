@@ -27,3 +27,5 @@ Checks: cover, tips, cta and last frames viewed for all three (hook whole on fra
 | 7 Dec 07:31 Horse Math buckets (update) | 41 | 64.1 | 5.1 |
 | 6 Dec 20:31 london horse show sofa (update) | 91 | 87.6 | 1.7 |
 No breakout (threshold 500, or 3x median = 414). Note for Sunday: Horse Math at 07:30 keeps winning (chewing 71 / 58% in a day, after hay 103 and buckets 41); lower-case "me…" without a number at 17:00 and cat hook tests at 20:30 keep losing.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 461932229, 17:00 id 461932243, 20:30 id 461932255.
