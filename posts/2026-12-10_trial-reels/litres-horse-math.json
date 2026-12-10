@@ -1,0 +1,6 @@
+{"tag": "horse math", "voice": "bm_george", "scenes": [
+ [3.4, "photohook", ["horse math:", "10 litres x", "every 100 kg", "of horse."], {"photo": "snow-pony-tub.jpg", "focus": 0.5, "label": "Horse Math", "vo": "horse math. Ten litres... for every hundred kilos of horse.", "speed": 1.0}],
+ [4.8, "phototip", [1, 2, "Roughly 20 to 70 litres a day.", "The RSPCA says an average adult horse drinks 20 to 70 litres a day: around 10 litres per 100 kg."], {"photo": "winter-yard.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "The RSPCA says an average horse drinks twenty to seventy litres a day. That's about ten litres per hundred kilos.", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Frozen water? They drink less.", "Frozen water is the main reason horses drink less in winter. Break and remove any ice."], {"photo": "chestnut-field.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "And frozen water's the main reason they drink less in winter. So break the ice, and lift it out.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "Buckets, trough or automatic drinker?", "Tell us in the", "comments below"], {"vo": "So, buckets, trough, or automatic drinker? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
