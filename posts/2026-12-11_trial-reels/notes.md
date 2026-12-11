@@ -31,3 +31,5 @@ Checks: cover, tips, screen (fully shown), cta and last frames viewed for all th
 | 9 Dec 17:09 arena ice rink (update) | 8 | 75.0 | 2.3 |
 | 9 Dec 20:31 reel B hook 2 POV (update) | 6 | 100 | 0.8 |
 No breakout (threshold 500, or 3x median = 414). Note for Sunday: Horse Math at 07:30 again best (litres 105, equal to the hay record); the 15 s length test and the 17:00 slot keep losing.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 463478697, 17:00 id 463478702, 20:30 id 463478717.
