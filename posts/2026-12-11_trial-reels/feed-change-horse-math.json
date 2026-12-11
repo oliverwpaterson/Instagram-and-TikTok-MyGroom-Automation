@@ -1,0 +1,7 @@
+{"tag": "horse math", "voice": "bm_george", "scenes": [
+ [3.4, "photohook", ["horse math:", "1 new feed =", "10 to 14 days", "to switch in."], {"photo": "portrait.jpg", "focus": 0.6, "label": "Horse Math", "vo": "horse math. One new feed... ten to fourteen days to switch it in.", "speed": 1.0}],
+ [4.8, "phototip", [1, 2, "Change it over 10 to 14 days.", "The BHS says change your horse's diet gradually, over a minimum of 10 to 14 days, to help cut the risk of colic."], {"photo": "stable-e.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "The BHS says change the diet gradually, over at least ten to fourteen days. It helps cut the risk of colic.", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Why? Their gut bugs hate change.", "The bacteria in the large intestine are sensitive to change, so new feeds need time."], {"photo": "winter-66.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "That's because the bacteria in their gut are sensitive to change. So go slowly.", "speed": 1.0}],
+ [4.2, "screen", ["Feed & supplements:", "Days left in every tub", "supplements"], {"vo": "And MyGroom shows me how many days are left in every tub.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "How long do you take to switch feeds?", "Tell us in the", "comments below"], {"vo": "So, how long do you take to switch feeds? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

@@ -1,0 +1,6 @@
+{"tag": "winter cat care", "voice": "bf_lily", "scenes": [
+ [3.2, "photohook", ["my cat, finding", "the one warm", "spot in the", "house again."], {"photo": "cat-lounge.jpg", "focus": 0.45, "label": "Winter cat care", "vo": "My cat... finding the one warm spot in the house. Again.", "speed": 1.0}],
+ [4.4, "phototip", [1, 2, "Give them a cosy bed.", "Warm, draught-free and indoors, with blankets to curl up in."], {"photo": "catface.jpg", "focus": 0.5, "source": "Advice: Blue Cross", "vo": "Blue Cross says give them a warm bed, somewhere cosy and draught-free, with blankets to curl up in.", "speed": 1.0}],
+ [4.4, "phototip", [2, 2, "Fresh water indoors.", "Outside water can freeze, so keep a bowl topped up inside."], {"photo": "cat-bench.jpg", "focus": 0.55, "source": "Advice: Cats Protection", "vo": "And outside water can freeze, so keep a fresh bowl topped up indoors.", "speed": 1.0}],
+ [5.6, "cta", ["Your turn:", "Where's your cat's favourite warm spot?", "Tell us in the", "comments below"], {"vo": "So, where's your cat's favourite warm spot? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
