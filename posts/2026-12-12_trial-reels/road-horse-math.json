@@ -1,0 +1,6 @@
+{"tag": "horse math", "voice": "bm_george", "scenes": [
+ [3.4, "photohook", ["horse math:", "10 mph + 2 m", "= how drivers", "should pass us."], {"photo": "young-brown.jpg", "focus": 0.55, "label": "Horse Math", "vo": "horse math. Ten miles an hour, and two metres wide... that's how drivers should pass us.", "speed": 1.0}],
+ [4.8, "phototip", [1, 2, "Drivers: 10 mph, 2 metres.", "The BHS asks drivers to slow to a maximum of 10 mph and pass at least 2 metres wide."], {"photo": "snow-trail.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "The BHS asks drivers to slow right down, ten miles an hour at most, and pass at least two metres wide.", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Riders: be seen.", "BHS minimum: a hi-vis jacket or tabard for you, and leg bands on your horse."], {"photo": "portrait.jpg", "focus": 0.6, "source": "Advice: BHS", "vo": "And for us, the BHS says the minimum is a hi-vis jacket or tabard for you, and leg bands on your horse.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "Do drivers pass wide on your roads?", "Tell us in the", "comments below"], {"vo": "So, do drivers pass you wide and slow round your way? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

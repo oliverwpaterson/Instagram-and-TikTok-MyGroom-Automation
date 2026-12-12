@@ -1,0 +1,6 @@
+{"tag": "dog math", "voice": "bf_emma", "scenes": [
+ [3.4, "photohook", ["dog math:", "1-2 walks a day", "+ dark by 4pm", "= hi-vis time."], {"photo": "dog-walk.jpg", "focus": 0.5, "label": "Dog Math", "vo": "dog math. One to two walks a day, plus dark by four... equals hi-vis time.", "speed": 1.0}],
+ [4.8, "phototip", [1, 2, "At least 1-2 walks a day.", "PDSA: most dogs need at least 1 to 2 walks a day, unless your vet says otherwise."], {"photo": "collie-snow.jpg", "focus": 0.5, "source": "Advice: PDSA", "vo": "The PDSA says most dogs need at least one to two walks a day, unless your vet says otherwise.", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Dark? Make them seen.", "Walk in daylight where you can. After dark: a hi-vis coat, LED collar, a torch, and keep them on the lead."], {"photo": "dog-jacket.jpg", "focus": 0.5, "source": "Advice: PDSA", "vo": "So walk in daylight where you can. And after dark, it's a hi-vis coat, an LED collar, a torch, and keep them on the lead.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "Daylight walks or torch walks?", "Tell us in the", "comments below"], {"vo": "So, is it daylight walks or torch walks for yours? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
