@@ -1,0 +1,6 @@
+{"tag": "cat care", "voice": "bf_lily", "scenes": [
+ [3.2, "photohook", ["me: the family's", "here for", "christmas.", "the cat: gone."], {"photo": "cat-grumpy.jpg", "focus": 0.5, "label": "Cat care", "vo": "Me... the whole family's here for Christmas. The cat? Gone.", "speed": 1.0}],
+ [4.6, "phototip", [1, 2, "Give them a hiding place.", "Cats Protection says give your cat a quiet hiding place away from the noise, or a quiet room of their own."], {"photo": "cat-window.jpg", "focus": 0.55, "source": "Advice: Cats Protection", "vo": "Cats Protection says give them a quiet place to hide, away from all the noise... or even a room of their own.", "speed": 1.0}],
+ [4.4, "phototip", [2, 2, "Ask guests not to crowd.", "Put a spare litter tray away from busy areas, and ask your guests not to crowd your cat."], {"photo": "cat-ledge.jpg", "focus": 0.55, "source": "Advice: Cats Protection", "vo": "Pop a spare litter tray somewhere quiet, and ask your guests not to crowd them.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "Where does your cat hide at Christmas?", "Tell us in the", "comments below"], {"vo": "So, where does your cat hide when the visitors come? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

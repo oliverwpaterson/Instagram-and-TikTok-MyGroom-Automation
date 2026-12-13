@@ -1,0 +1,6 @@
+# W51 experiment: main reel at 07:30 (Instagram)
+
+- **What changes (one thing):** the posting time of main reel A. It goes out as a normal Instagram reel (not a trial) on **Tue 15 Dec at 07:30** instead of our usual 18:00. Everything else follows this week's rules (Horse Math photo reel, BHS fact, supplements screen, comment question). Files: reels/2026-W51/2026-12-15_xmas-carrots_A_voice_music.mp4, reels/2026-W51/reelA.json, captions in reels/2026-W51/captions.md.
+- **Hypothesis:** I expect reel A at 07:30 to get at least 80 views (vs our 18:00 main-reel median of 16–18), because the same Horse Math structure got 83–107 as 07:30 trials for three weeks. If it stays under 30, the trial audience (non-followers first), not the slot, is what's working, and main reels should go back to 18:00 (or 10:00, the best-time hour).
+- **How it's measured (Sun 20 Dec):** IGRE23 views, IGRE30 skip rate, IGRE24 average watch time, likes/comments/shares/saves, vs (a) reel B at Thu 18:00, (b) last week's main reels (16 and 18 at 18:00), (c) this week's 07:30 Horse Math trials. The Tuesday trial moves to 08:30 so it doesn't compete.
+- Network: Instagram only (reel A's TikTok version is a photo post at 18:00, per the TikTok rule).

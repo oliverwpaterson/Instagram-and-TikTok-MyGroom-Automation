@@ -1,0 +1,6 @@
+{"tag": "yard life", "voice": "bm_daniel", "scenes": [
+ [3.0, "hook", ["London Show", "this week:", "plaited.", "spotless."], {"img": "sparkles", "vo": "The London Horse Show this week... plaited, spotless.", "speed": 1.0}],
+ [3.4, "hook", ["My horse", "this week:", "wearing half", "the field."], {"img": "horse_face", "vo": "My horse this week? Wearing half the field.", "speed": 1.0}],
+ [3.4, "hook", ["Send this", "to your sharer", "before they", "see him."], {"img": "mobile_phone", "vo": "Send this to your sharer... before they see him.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "Plaited or plastered in mud?", "Tell us in the", "comments below"], {"vo": "So, is yours plaited, or plastered in mud? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

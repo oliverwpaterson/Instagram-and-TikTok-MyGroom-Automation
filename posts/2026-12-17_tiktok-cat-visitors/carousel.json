@@ -1,0 +1,10 @@
+{
+ "label": "Cat care",
+ "slides": [
+  {"type": "cover", "photo": "cat-face/cat-p1d17qncJI4.jpg", "focus": 0.3, "title": "Visitors coming? 3 cat rules", "sub": "From Cats Protection, for a calmer Christmas"},
+  {"type": "point", "photo": "cat-winter/6a3a0263-89e0-4eb6-827a-37d4c33c29c6.jpg", "focus": 0.5, "title": "A quiet hiding place", "body": "Somewhere away from the noise, or a quiet room they can have to themselves."},
+  {"type": "point", "photo": "cat-winter/d5366f0a-34c1-406a-86a1-8d5b4ff6e196.jpg", "focus": 0.5, "title": "A spare litter tray", "body": "Put an extra tray somewhere away from the busy rooms."},
+  {"type": "point", "photo": "cat/a350fca7-4405-402b-9e51-fbf2b86a10ce.jpg", "focus": 0.3, "title": "No crowding", "body": "Ask guests not to crowd your cat. Let them come out when they're ready."},
+  {"type": "end", "title": "Save it before the doorbell goes", "question": "Where does your cat hide at Christmas?"}
+ ]
+}

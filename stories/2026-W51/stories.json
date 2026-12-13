@@ -1,0 +1,64 @@
+{
+ "stories": [
+  {
+   "type": "app",
+   "screen": "supplements",
+   "title": "What's left in the tubs?",
+   "body": "See each feed and supplement with the days left, so you know what to reorder before Christmas."
+  },
+  {
+   "type": "question",
+   "photo": "dog-walk/8da705b6-e419-48b7-8fe8-0fd872195728.jpg",
+   "focus": 0.35,
+   "focus_x": 0.6,
+   "kicker": "Settle this",
+   "question": "Christmas Day walk: before or after dinner?",
+   "sticker": "poll",
+   "tiktok_prompt": "Comment: Before, or After"
+  },
+  {
+   "type": "tip",
+   "photo": "horse-stable/4c0f5587-cd29-4004-b98b-0994767b6a83.jpg",
+   "focus": 0.45,
+   "focus_x": 0.5,
+   "label": "Visitor tip",
+   "title": "A quiet spot for her",
+   "body": "Cats Protection: give your cat a quiet hiding place, away from the noise."
+  },
+  {
+   "type": "question",
+   "photo": "horse-hay/52467619-9b51-4691-abad-cd0416978b0c.jpg",
+   "focus": 0.4,
+   "focus_x": 0.6,
+   "kicker": "Rate yourself",
+   "question": "How muddy is your horse right now?",
+   "sticker": "slider",
+   "tiktok_prompt": "Score the mud out of 10 in the comments"
+  },
+  {
+   "type": "tip",
+   "photo": "horse-portrait/28719819-5eb9-4c6e-be43-9598c2f7c445.jpg",
+   "focus": 0.3,
+   "focus_x": 0.5,
+   "label": "From today's post",
+   "title": "Holiday contacts",
+   "body": "Write down out-of-hours numbers for your vet and farrier, and who to call first."
+  },
+  {
+   "type": "question",
+   "photo": "dog-face/dog-uKtvYMGe8ls.jpg",
+   "focus": 0.4,
+   "focus_x": 0.5,
+   "kicker": "Share your wisdom",
+   "question": "Best tip for a calm pet when visitors come?",
+   "sticker": "question",
+   "tiktok_prompt": "Drop your best tip in the comments"
+  },
+  {
+   "type": "app",
+   "screen": "money",
+   "title": "Where did December go?",
+   "body": "See what you've spent on each animal, all in one place."
+  }
+ ]
+}

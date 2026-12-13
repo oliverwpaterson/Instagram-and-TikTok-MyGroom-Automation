@@ -1,0 +1,9 @@
+{
+ "label": "Horse Math",
+ "slides": [
+  {"type": "cover", "photo": "horse-winter/6636f908-8826-4f06-97de-4651e3792444.jpg", "focus": 0.3, "title": "Christmas carrots: 2 rules", "sub": "Horse Math for the stocking, from the BHS"},
+  {"type": "point", "photo": "horse-hay/5d81cc90-148a-4505-be6b-37912949ca95.jpg", "focus": 0.5, "title": "Slice them lengthways", "body": "BHS: slice carrots, parsnips and other succulents lengthways, so pieces can't lodge."},
+  {"type": "point", "photo": "horse-stable/e4602385-09be-4c59-ae7f-831a2f3fccee.jpg", "focus": 0.5, "title": "Fed whole? Stay close", "body": "BHS: if fruit or veg is fed whole, make sure someone is on the yard. Worried? Call the vet."},
+  {"type": "end", "title": "Save it for the stocking", "question": "What's in your horse's stocking?"}
+ ]
+}

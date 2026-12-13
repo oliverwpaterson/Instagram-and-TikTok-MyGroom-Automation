@@ -1,0 +1,11 @@
+{"memes": [
+ {"name": "excel-vs-yard", "photo": "horse-winter/e5b37dda-ee77-427f-9179-c8b3a906058f.jpg", "focus": 0.5, "focus_x": 0.5,
+  "top": "Riders at ExCeL this week: immaculate", "bottom": "Me at the yard: mud up to my eyebrows",
+  "sticker": "Grimacing face", "sticker_pos": "right", "sticker_y": 0.3},
+ {"name": "rug-pit-crew", "photo": "horse-rug/rug-N89g-ljbiPA.jpg", "focus": 0.45, "focus_x": 0.5,
+  "top": "Forecast: 15°C Monday, wind and rain by Friday", "bottom": "Me: changing rugs like a Formula 1 pit crew",
+  "sticker": "Face with spiral eyes", "sticker_pos": "right", "sticker_y": 0.62},
+ {"name": "cat-visitors", "photo": "cat-winter/c5a73bfa-d60b-44a7-b79e-4724ff275a43.jpg", "focus": 0.5, "focus_x": 0.5,
+  "top": "Christmas visitors: 'Where's the cat?'", "bottom": "The cat: watching from a safe distance",
+  "sticker": "Eyes", "sticker_pos": "left", "sticker_y": 0.62}
+]}

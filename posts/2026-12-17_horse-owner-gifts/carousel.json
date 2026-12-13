@@ -1,0 +1,12 @@
+{
+ "label": "Gift ideas",
+ "slides": [
+  {"type": "cover", "photo": "horse-rug/rug-I_1odt9Ej_Y.jpg", "focus": 0.35, "title": "5 presents horse owners use", "sub": "Every single day. In no particular order. Not sponsored."},
+  {"type": "point", "photo": "horse-field/5c31a093-3580-4e37-b844-b6a8c1067634.jpg", "focus": 0.5, "title": "A good head torch", "body": "Dark by half four means every evening job happens by torchlight."},
+  {"type": "point", "photo": "horse-stable/4a5217b2-2964-447a-89b6-dcc28dc8a629.jpg", "focus": 0.5, "title": "Waterproof gloves", "body": "Buckets, haynets and wet lead ropes. Warm, dry hands make it all quicker."},
+  {"type": "point", "photo": "farrier/farrier-4FzW71bA4oY.jpg", "focus": 0.5, "title": "More hoof picks", "body": "Picking out feet is a daily job, and hoof picks vanish. Nobody has too many."},
+  {"type": "point", "photo": "horse-rug/rug-N89g-ljbiPA.jpg", "focus": 0.45, "title": "Spare haynets", "body": "One soaking, one in use, one lost somewhere on the yard. Always useful."},
+  {"type": "point", "photo": "horse-hay/5d81cc90-148a-4505-be6b-37912949ca95.jpg", "focus": 0.5, "title": "A morning off", "body": "The best present of all: you doing the yard so they can have a lie-in."},
+  {"type": "end", "title": "Send this to whoever's buying yours", "question": "What's top of your yard wish list?"}
+ ]
+}

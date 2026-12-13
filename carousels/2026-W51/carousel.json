@@ -1,0 +1,13 @@
+{
+ "label": "Christmas prep",
+ "slides": [
+  {"type": "cover", "photo": "horse-portrait/28719819-5eb9-4c6e-be43-9598c2f7c445.jpg", "focus": 0.35, "title": "Before Christmas Day", "sub": "6 things to sort at the yard this week"},
+  {"type": "point", "photo": "horse-field/47840dba-00c9-4c36-ae06-5fc60382737c.jpg", "focus": 0.5, "title": "Feed store hours", "body": "Check your feed store's Christmas opening times and its last day for orders."},
+  {"type": "point", "photo": "horse-hay/52467619-9b51-4691-abad-cd0416978b0c.jpg", "focus": 0.5, "title": "Hay and bedding", "body": "Make sure hay and bedding will last past Boxing Day, with a few spare days."},
+  {"type": "point", "photo": "horse-field/5210b744-ab2a-4202-b837-721acfeb454e.jpg", "focus": 0.5, "title": "Feed and supplements", "body": "Count how many days are left in each tub, so nothing runs out mid-holiday."},
+  {"type": "point", "photo": "farrier/farrier-4VWoFIHnlLc.jpg", "focus": 0.4, "title": "Holiday contacts", "body": "Write down out-of-hours numbers for your vet and farrier, and who to call first."},
+  {"type": "point", "photo": "horse-field/61c2443c-67a6-4ddb-86d4-7126d57d1547.jpg", "focus": 0.5, "title": "First aid kit", "body": "Restock the first aid kit and check the dates on anything in it."},
+  {"type": "point", "photo": "horse-field/5a026897-8e6a-451b-b7ab-200e4a02733c.jpg", "focus": 0.5, "title": "A plan for helpers", "body": "Write down feed, rugs and contacts, and name someone who can act for you (BHS)."},
+  {"type": "end", "title": "Save this for Christmas week", "question": "What always runs out at Christmas?"}
+ ]
+}
