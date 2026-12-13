@@ -1,0 +1,6 @@
+{"tag": "horse care", "voice": "bf_isabella", "scenes": [
+ [3.4, "photohook", ["me, picking", "snowballs out", "of four hooves.", "again."], {"photo": "snow-trail.jpg", "focus": 0.5, "label": "Horse care", "vo": "Me, picking snowballs out of four hooves... again.", "speed": 1.0}],
+ [4.8, "phototip", [1, 2, "Snow balls up.", "The RSPCA says snow can clump and freeze under hooves as big ice balls, especially if they're shod."], {"photo": "farrier-white.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "The RSPCA says snow can clump and freeze under the hooves, into big balls of ice. Especially if they're shod.", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Grease, then clean.", "Petroleum jelly or hoof oil on the sole and inside the shoe helps. Clean it off after. Problems? Ask your farrier."], {"photo": "farrier-out.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "Petroleum jelly or hoof oil on the sole and inside the shoe can help. Clean it all off afterwards, and if it's still a problem, ask your farrier.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "Hoof oil, grease, or just a hoof pick?", "Tell us in the", "comments below"], {"vo": "So, hoof oil, grease, or just a hoof pick? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

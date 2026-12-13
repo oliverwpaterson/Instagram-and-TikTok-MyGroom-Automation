@@ -1,0 +1,7 @@
+{"tag": "horse math", "voice": "bm_daniel", "scenes": [
+ [3.4, "photohook", ["horse math:", "below 5°C", "+ wet & windy", "= maybe a rug."], {"photo": "rug-black.jpg", "focus": 0.55, "label": "Horse Math", "vo": "horse math. Below five degrees, plus wet and windy... equals maybe a rug.", "speed": 1.0}],
+ [4.8, "phototip", [1, 2, "Below 5°C? Maybe.", "The RSPCA says a rug may be needed below 5°C, especially in wet and windy weather."], {"photo": "rug-grey.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "The RSPCA says if it's below five degrees, a rug may be needed. Especially when it's wet and windy.", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Don't over-rug.", "Over-rugging can mean overheating. Feel under the rug, next to the skin, and check they're not sweating."], {"photo": "pony-snow.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "But don't over-rug. It can mean overheating. Feel under the rug, right next to the skin, and check they're not sweating.", "speed": 1.0}],
+ [4.4, "screen", ["Rug Advisor:", "Day and night rug advice", "rug-advisor"], {"vo": "MyGroom's Rug Advisor suggests a day and a night rug for your weather.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "Rugged up or naked at yours tonight?", "Tell us in the", "comments below"], {"vo": "So, rugged up or naked at yours tonight? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

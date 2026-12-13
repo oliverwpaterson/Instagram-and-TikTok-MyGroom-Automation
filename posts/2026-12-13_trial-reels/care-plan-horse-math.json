@@ -1,0 +1,71 @@
+{
+ "tag": "horse math",
+ "voice": "bm_george",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "horse math:",
+    "5 days away",
+    "= 1 written",
+    "care plan."
+   ],
+   {
+    "photo": "stall-buckets.jpg",
+    "focus": 0.45,
+    "label": "Horse Math",
+    "vo": "horse math. Five days away... equals one written care plan.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.8,
+   "phototip",
+   [
+    1,
+    2,
+    "Write it all down.",
+    "The BHS suggests a care and emergency plan: key contacts, normal temperature, pulse and breathing, meds and insurance."
+   ],
+   {
+    "photo": "portrait.jpg",
+    "focus": 0.55,
+    "source": "Advice: BHS",
+    "vo": "Off to the London Horse Show? The BHS suggests a written care plan. Key contacts, his normal vital signs, any meds, and insurance details.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Name who can decide.",
+    "Pick authorised people, ideally your yard manager and a trusted friend at the yard, and talk it through."
+   ],
+   {
+    "photo": "pony-hay-snow.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "And name who can decide if you can't be reached. Ideally your yard manager and a friend at the yard.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "cta",
+   [
+    "Your turn:",
+    "Who looks after yours when you're away?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, who looks after yours when you're away? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
