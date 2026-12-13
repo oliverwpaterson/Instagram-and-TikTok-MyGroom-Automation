@@ -31,3 +31,5 @@ Checks: cover, both tips, screen (rug, ~19–20.5 s), cta and last frames viewed
 | 11 Dec 20:31 cat warm spot voiced (update) | 8 | 85.7 | 2.4 |
 | 10 Dec 20:32 reel B hook 3 ribbon guard (update) | 34 | 87.5 | 1.8 |
 No breakout (threshold 500, or 3x median = 414). Notes for Sunday: 07:30 Horse Math leads again (road 107, the best trial of W50 so far); the dog re-test in the winning structure still only 7 (dogs fail on topic, not hook); the reel C hook 4 (43) beat hooks 1 (8) and 3 (5) on the same body.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 465930881, 17:00 id 465930891, 20:30 id 465930897.
