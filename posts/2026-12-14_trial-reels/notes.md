@@ -15,3 +15,16 @@ Advice checked: Met Office 10-day trend (9 Dec) "A significant change in tempera
 Trend check (WebSearch): nothing new and safe beyond the mild weather (08:00) and London Horse Show build-up (20:30).
 
 Checks: cover, tip, screen (rug, 18 s), cta and last frames viewed for all three (hook whole on frame one, cta question whole, "Free download: link in bio" on the last frame). volumedetect max -1.0/-1.0/-1.1 dB; mean -16.9 (rug), -13.1 (cat, music only), -17.7 (ExCeL).
+
+## Quick look back (Metricool IGRE23 views / IGRE30 skip % / IGRE24 avg watch s, pulled Mon 14 Dec ~07:40, matched by caption)
+| Trial | Views | Skip % | Avg watch |
+|---|---|---|---|
+| 13 Dec 07:31 Horse Math care plan (London Show) | 16 | 75.0 | 9.4 |
+| 13 Dec 17:09 Horse Math below 5°C rug (17:00 slot day 7) | 21 | 65.0 | 4.6 |
+| 13 Dec 20:32 "me, picking snowballs out of four hooves" | 29 | 79.3 | 3.1 |
+| 12 Dec 07:32 Horse Math road 10 mph + 2 m (update) | 107 | 61.2 | 3.3 |
+| 12 Dec 17:05 dog math walks (update) | 8 | 100 | 2.0 |
+| 12 Dec 20:31 "me, grooming… concrete" (update) | 46 | 82.2 | 2.0 |
+No breakout (threshold 500, or 3x median = 414). No ERROR status. Notes for Sunday: the Sunday 07:30 care-plan Horse Math is the weakest 07:30 Horse Math so far (16) despite the longest average watch (9.4 s); Sunday's 20:30 (29) beat its 17:00 (21).
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 08:00 id 467214867, 10:00 id 467214909, 20:30 id 467214925.
