@@ -1,0 +1,6 @@
+{"tag": "cat care", "voice": "bf_lily", "scenes": [
+ [3.6, "photohook", ["cat math:", "12 visitors", "= 1 cat under", "the bed."], {"photo": "cat-face-cat-p1d1.jpg", "focus": 0.5, "label": "Cat care", "speed": 1.0}],
+ [5.0, "phototip", [1, 2, "Give them a hiding place.", "Cats Protection says give your cat a quiet hiding place away from the noise, or a quiet room of their own."], {"photo": "cat-winter-6a3a0263.jpg", "focus": 0.55, "source": "Advice: Cats Protection", "speed": 1.0}],
+ [4.8, "phototip", [2, 2, "Ask guests not to crowd.", "Put a spare litter tray away from busy areas, and ask your guests not to crowd your cat."], {"photo": "cat-winter-c5a73bfa.jpg", "focus": 0.55, "source": "Advice: Cats Protection", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "Where does your cat hide at Christmas?", "Tell us in the", "comments below"], {"speed": 1.0}]
+]}

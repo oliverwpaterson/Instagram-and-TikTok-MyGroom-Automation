@@ -1,0 +1,7 @@
+{"tag": "horse math", "voice": "bm_george", "scenes": [
+ [3.6, "photohook", ["horse math:", "15°C in", "december =", "hand under rug."], {"photo": "horse-rug-rug-N89g.jpg", "focus": 0.55, "label": "Horse Math", "vo": "horse math. Fifteen degrees in December... equals a hand under the rug.", "speed": 1.0}],
+ [5.0, "phototip", [1, 2, "Feel next to the skin.", "The RSPCA says feel under the rug, right next to the skin, and check your horse isn't sweating."], {"photo": "horse-rug-rug-I_1o.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "Mild today? The RSPCA says feel under the rug, next to the skin, and check he's not sweating.", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Don't over-rug.", "Over-rugging can cause overheating, says the RSPCA. Mild day? Check before you leave the heavyweight on."], {"photo": "horse-field-61c2443c.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "Over-rugging can mean overheating. So check before you leave the heavyweight on.", "speed": 1.0}],
+ [4.4, "screen", ["Rug Advisor:", "Day and night rug advice", "rug-advisor"], {"vo": "MyGroom's Rug Advisor suggests a day and a night rug for your weather.", "speed": 1.0}],
+ [6.0, "cta", ["Your turn:", "Heavyweight, lightweight or naked today?", "Tell us in the", "comments below"], {"vo": "So, heavyweight, lightweight, or naked today? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
