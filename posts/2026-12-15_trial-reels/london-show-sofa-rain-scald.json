@@ -1,0 +1,7 @@
+{"tag": "horse care", "voice": "bf_alice", "scenes": [
+ [3.6, "photohook", ["me, thursday:", "judging the", "london show", "from the sofa."], {"photo": "horse-rug-rug-I_1o.jpg", "focus": 0.5, "label": "London Horse Show", "vo": "Me, on Thursday... judging the London show from the sofa.", "speed": 1.0}],
+ [5.0, "phototip", [1, 2, "Him: out in the rain.", "Wet week? The RSPCA says check your horse's neck, back and hindquarters every day for rain scald."], {"photo": "horse-field-5c31a093.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "Meanwhile, he's out in the rain. The RSPCA says check his neck, back and quarters every day, for rain scald.", "speed": 1.0}],
+ [5.0, "phototip", [2, 2, "Legs too. Early.", "Check his legs daily for mud fever, and make your first visit each day as early in the morning as you can."], {"photo": "horse-field-caa34827.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "And his legs, for mud fever. Then get up there as early as you can... before the showjumping starts.", "speed": 1.0}],
+ [4.2, "screen", ["Yard jobs sorted:", "Care dates and next due", "health-care"], {"vo": "MyGroom keeps his care dates in one place, with what's due next.", "speed": 1.0}],
+ [6.0, "cta", ["Your turn:", "Watching the London show this week?", "Tell us in the", "comments below"], {"vo": "So, are you watching the London show this week? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

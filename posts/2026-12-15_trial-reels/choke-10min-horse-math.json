@@ -1,0 +1,7 @@
+{"tag": "horse math", "voice": "bm_lewis", "scenes": [
+ [3.6, "photohook", ["horse math:", "choke + 10", "minutes =", "call the vet."], {"photo": "horse-portrait-28719819.jpg", "focus": 0.5, "label": "Horse Math", "vo": "Horse Math. Choke, plus ten minutes... equals call the vet.", "speed": 1.0}],
+ [5.0, "phototip", [1, 2, "Take away food and water.", "The BHS says stay calm, remove all food and water, even edible bedding, and keep your horse calm."], {"photo": "horse-hay-52467619.jpg", "focus": 0.5, "source": "Advice: BHS (choke)", "vo": "The BHS says don't panic. Take away all food and water, even edible bedding, and keep him calm.", "speed": 1.0}],
+ [5.4, "phototip", [2, 2, "10 minutes? Call the vet.", "First time, and not cleared in ten minutes? Call your vet. Worried? Call straight away. Never flush it with a hose."], {"photo": "horse-stable-e4602385.jpg", "focus": 0.5, "source": "Advice: BHS (choke)", "vo": "First time, and it hasn't cleared in ten minutes? Call your vet. Worried? Call straight away. And never try to flush it with a hose.", "speed": 1.0}],
+ [4.2, "screen", ["Vet dates in one place:", "Last and next due", "health-care"], {"vo": "MyGroom keeps your vet, farrier and dentist dates in one place, with what's due next.", "speed": 1.0}],
+ [6.0, "cta", ["Your turn:", "Does your horse bolt his feed?", "Tell us in the", "comments below"], {"vo": "So, does your horse bolt his feed? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
