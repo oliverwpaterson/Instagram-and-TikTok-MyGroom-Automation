@@ -22,3 +22,5 @@ Checks: cover, tips, screen, cta and last frames viewed for all three (hook whol
 | 14 Dec 10:05 cat math 12 visitors (10:00 slot day 1) | 2 | 100 | 1.2 |
 | 14 Dec 20:31 Them at ExCeL: white numnahs | 15 | 93.3 | 1.4 |
 No breakout (threshold 500, or 3x median = 414). All three published (no ERROR). Notes for Sunday: early numbers (under 24 h); the Horse Math rug trial had the lowest skip of the week so far (54%); 10:00 slot day 1 = 2 views.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 08:30 id 468950628, 10:00 id 468950643, 20:30 id 468950657.
