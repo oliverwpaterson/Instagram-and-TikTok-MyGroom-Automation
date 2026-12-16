@@ -23,3 +23,5 @@ Checks: cover, tips, screen, cta and last frames viewed for all three (hook whol
 | 15 Dec 10:02 trial "Other horses: whole apples" (10:00 slot day 2) | 1 | 100 | 2.2 |
 | 15 Dec 20:31 trial "me, thursday: judging the london show from the sofa" | 3 | 100 | 1.1 |
 No breakout (threshold 500, or 3x median = 414). All published (no ERROR). Notes for Sunday: early numbers (under 24 h); 10:00 slot is at 2 and 1 views after days 1–2.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 470645271, 10:00 id 470645290, 20:30 id 470645308.
