@@ -1,0 +1,7 @@
+{"tag": "horse math", "voice": "bf_isabella", "scenes": [
+ [3.6, "photohook", ["horse math:", "every 2 weeks", "= weigh tape", "+ fat score."], {"photo": "horse-field-a4483fcd.jpg", "focus": 0.5, "label": "Horse Math", "vo": "Horse Math. Every two weeks... equals weigh tape, plus fat score.", "speed": 1.0}],
+ [5.2, "phototip", [1, 2, "Every two weeks, write it down.", "The BHS says use a weigh tape alongside fat scoring every two weeks. Blue Cross says keep a record over time."], {"photo": "horse-field-5210b744.jpg", "focus": 0.5, "source": "Advice: BHS & Blue Cross", "vo": "Christmas treats creep up on all of us. The BHS says use a weigh tape alongside fat scoring every two weeks, and Blue Cross says keep a record over time.", "speed": 1.0}],
+ [5.0, "phototip", [2, 2, "Same tape, same way.", "Blue Cross: same brand of tape each time, horse standing square on flat ground, tape just behind the elbows."], {"photo": "horse-field-5a026897.jpg", "focus": 0.5, "source": "Advice: Blue Cross", "vo": "Use the same brand of tape every time, stand him square on flat ground, and take it round the girth, just behind the elbows.", "speed": 1.0}],
+ [4.2, "screen", ["Log every weigh-in:", "Weight + condition score", "weight"], {"vo": "MyGroom keeps each weigh-in and condition score together, so you can see the trend.", "speed": 1.0}],
+ [6.0, "cta", ["Your turn:", "When did you last weigh tape?", "Tell us in the", "comments below"], {"vo": "So, when did you last weigh tape yours? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
