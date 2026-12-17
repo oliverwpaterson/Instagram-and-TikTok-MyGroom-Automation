@@ -1,0 +1,84 @@
+{
+ "tag": "horse care",
+ "voice": "bm_george",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "me, slicing",
+    "40 carrots for",
+    "one christmas",
+    "stocking."
+   ],
+   {
+    "photo": "horse-winter-6636f908.jpg",
+    "focus": 0.5,
+    "label": "Christmas treats",
+    "vo": "Me, slicing forty carrots... for one Christmas stocking.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    1,
+    2,
+    "Slice them lengthways.",
+    "The BHS says slice carrots, parsnips and other succulents lengthways, so pieces can't get lodged."
+   ],
+   {
+    "photo": "horse-hay-5d81cc90.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (choke)",
+    "vo": "The BHS says slice carrots and parsnips lengthways... because pieces cut the wrong shape can get stuck.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.4,
+   "phototip",
+   [
+    2,
+    2,
+    "Feeding them whole? Stay.",
+    "If fruit or veg is fed whole, the BHS says make sure someone is on the yard. Worried about choke? Call your vet."
+   ],
+   {
+    "photo": "horse-winter-e5b37dda.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (choke)",
+    "vo": "And if you're feeding them whole, make sure someone's around on the yard. If you're ever worried about choke, call your vet.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "screen",
+   [
+    "Feed room sorted:",
+    "Stock and days left",
+    "supplements"
+   ],
+   {
+    "vo": "And MyGroom shows what's left in every tub, so nothing runs out over Christmas.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "cta",
+   [
+    "Your turn:",
+    "What's in your horse's stocking?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, what's in your horse's stocking this year? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

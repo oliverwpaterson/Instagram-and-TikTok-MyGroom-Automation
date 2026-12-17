@@ -1,0 +1,71 @@
+{
+ "tag": "horse math",
+ "voice": "bm_george",
+ "scenes": [
+  [
+   3.6,
+   "photohook",
+   [
+    "horse math:",
+    "28 to 44",
+    "= his normal",
+    "heart rate."
+   ],
+   {
+    "photo": "horse-portrait-28719819.jpg",
+    "focus": 0.5,
+    "label": "Horse Math",
+    "vo": "Horse Math. Twenty-eight to forty-four... equals his normal heart rate.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "phototip",
+   [
+    1,
+    2,
+    "Know the normal ranges.",
+    "BHS, adult horses: heart rate 28\u201344 beats a minute, breathing 8\u201316 breaths a minute, temperature 37.5\u201338.5\u00b0C."
+   ],
+   {
+    "photo": "horse-stable-e4602385.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "The BHS normal ranges for an adult horse: a heart rate of twenty-eight to forty-four beats a minute, eight to sixteen breaths, and thirty-seven and a half to thirty-eight and a half degrees.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "phototip",
+   [
+    2,
+    2,
+    "Learn HIS normal.",
+    "Check regularly when he's well. Consistently outside the range? Get him checked by your vet. Seems ill? Call the vet straight away."
+   ],
+   {
+    "photo": "horse-field-61c2443c.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "Check them while he's well, so you know his normal. Consistently outside it? Get your vet to check him. Seems ill? Call the vet straight away.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "Do you know your horse's normal?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, do you know your horse's normal? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

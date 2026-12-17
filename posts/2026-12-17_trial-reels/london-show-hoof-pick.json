@@ -1,0 +1,84 @@
+{
+ "tag": "horse care",
+ "voice": "bf_emma",
+ "scenes": [
+  [
+   3.6,
+   "photohook",
+   [
+    "me, watching",
+    "the jumping",
+    "with a hoof pick",
+    "in my pocket."
+   ],
+   {
+    "photo": "farrier-4VWoFIHn.jpg",
+    "focus": 0.5,
+    "label": "London show week",
+    "vo": "Me, watching the jumping... with a hoof pick in my pocket.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.0,
+   "phototip",
+   [
+    1,
+    2,
+    "Pick out feet daily.",
+    "The BHS says pick out your horse's feet at least once a day."
+   ],
+   {
+    "photo": "horse-field-5c31a093.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "The London show's on at ExCeL till Monday. But back at the yard, the BHS says pick out your horse's feet at least once a day.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.4,
+   "phototip",
+   [
+    2,
+    2,
+    "Look, don't just scrape.",
+    "BHS: check for stones, debris, cracks, splits and thrush, plus loose or worn shoes. Worried? Ask your farrier or vet."
+   ],
+   {
+    "photo": "farrier-4FzW71bA.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "And look while you're there. Stones, cracks, splits, thrush, and loose or worn shoes. If you're worried, ask your farrier or vet.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "screen",
+   [
+    "Farrier date sorted:",
+    "Last visit + next due",
+    "health-care"
+   ],
+   {
+    "vo": "MyGroom keeps his farrier dates, and what's due next, in one place.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "Hoof pick: in your pocket or lost again?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, is your hoof pick in your pocket, or lost again? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
