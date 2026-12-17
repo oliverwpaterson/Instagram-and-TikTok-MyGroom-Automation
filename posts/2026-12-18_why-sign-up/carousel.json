@@ -1,0 +1,13 @@
+{
+ "label": "Why sign up",
+ "slides": [
+  {"type": "cover", "photo": "horse-winter/6636f908-8826-4f06-97de-4651e3792444.jpg", "focus": 0.3, "title": "Why sign up?", "sub": "6 reasons. MyGroom is free forever for one animal, on iPhone and web"},
+  {"type": "point", "photo": "farrier/farrier-4VWoFIHnlLc.jpg", "focus": 0.4, "title": "Every date in one place", "body": "Farrier, dentist, physio, vet and vaccinations, with what's due next."},
+  {"type": "point", "photo": "horse-stable/e4602385-09be-4c59-ae7f-831a2f3fccee.jpg", "focus": 0.5, "title": "Reminders you choose", "body": "Switch on reminders for anything with a due date, with as many days' notice as you like."},
+  {"type": "point", "photo": "horse-hay/5d81cc90-148a-4505-be6b-37912949ca95.jpg", "focus": 0.5, "title": "Never run out of feed", "body": "See the days left in every feed and supplement tub, so you reorder in time."},
+  {"type": "point", "photo": "horse-rug/rug-N89g-ljbiPA.jpg", "focus": 0.45, "title": "Which rug tonight?", "body": "The Rug Advisor suggests a day and night rug, with a 7-day outlook."},
+  {"type": "point", "photo": "horse-stable/4a5217b2-2964-447a-89b6-dcc28dc8a629.jpg", "focus": 0.5, "title": "Your sharer sees it too", "body": "With Shared Access, helpers can check which rug he's in and what's been worked on."},
+  {"type": "point", "photo": "dog-walk/8da705b6-e419-48b7-8fe8-0fd872195728.jpg", "focus": 0.35, "title": "Horses, dogs and cats", "body": "Plus rabbits and guinea pigs, with what you spend tracked for each animal."},
+  {"type": "end", "title": "Free forever for one animal", "question": "What would you track first?"}
+ ]
+}
