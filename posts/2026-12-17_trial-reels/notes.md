@@ -25,3 +25,5 @@ Checks: cover, tips, screen, cta and last frames viewed for all three (hook whol
 | 14 Dec 08:03 Horse Math 15°C hand under rug | 51 | 50.0 | 5.9 |
 | 15 Dec 08:31 Horse Math choke + 10 min | 19 | 78.9 | 3.2 |
 No breakout (threshold 500, or 3x median = 414). All three 16 Dec trials published (no ERROR). Notes for Sunday: early numbers (under 24 h); the 10:00 slot is at 5, 1, 1 after days 1–3.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 472330642, 10:00 id 472330654, 20:30 id 472330670.
