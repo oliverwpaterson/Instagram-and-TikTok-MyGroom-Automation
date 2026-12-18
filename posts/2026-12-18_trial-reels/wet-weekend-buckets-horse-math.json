@@ -1,0 +1,6 @@
+{"tag": "horse math", "voice": "bm_george", "scenes": [
+ [3.6, "photohook", ["horse math:", "wet weekend =", "still 3 to 4", "buckets a day."], {"photo": "horse-stable-e4602385.jpg", "focus": 0.5, "label": "Horse Math", "vo": "Horse Math. A wet weekend... still equals three to four buckets a day.", "speed": 1.0}],
+ [5.4, "phototip", [1, 2, "3 to 4 buckets, per horse.", "The BHS says plan for 3 to 4 buckets of water per horse, per day, over winter. Rain doesn't change that."], {"photo": "horse-winter-e5b37dda.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "The BHS says plan for three to four buckets of water, per horse, per day, all winter. Rain or not.", "speed": 1.0}],
+ [6.0, "phototip", [2, 2, "They drink less in winter.", "Blue Cross: that raises the risk of impaction colic. Check water often, and give more than one source."], {"photo": "horse-field-5a026897.jpg", "focus": 0.5, "source": "Advice: Blue Cross", "vo": "Horses tend to drink less in winter, and Blue Cross says that raises the risk of impaction colic. So check their water often, and give them more than one source.", "speed": 1.0}],
+ [6.0, "cta", ["Your turn:", "How many buckets a day at yours?", "Tell us in the", "comments below"], {"vo": "So, how many buckets a day at yours? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

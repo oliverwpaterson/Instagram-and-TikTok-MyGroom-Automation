@@ -1,0 +1,6 @@
+{"tag": "horse care", "voice": "bf_isabella", "scenes": [
+ [3.6, "photohook", ["me, doing", "rug checks", "in sideways", "rain."], {"photo": "rug-N89g-ljbiPA.jpg", "focus": 0.5, "label": "Horse care", "vo": "Me, doing rug checks... in sideways rain.", "speed": 1.0}],
+ [5.4, "phototip", [1, 2, "Rug off, every day.", "Blue Cross: take rugs off daily to readjust them, and check the coat for rubbing. Sweaty underneath? Too warm."], {"photo": "rug-I_1odt9Ej_Y.jpg", "focus": 0.5, "source": "Advice: Blue Cross", "vo": "Blue Cross says take the rug off every day to readjust it, and check for rubbing. Sweaty underneath? He's too warm.", "speed": 1.0}],
+ [5.6, "phototip", [2, 2, "Wind and rain? Shelter first.", "Shelter is extremely important in cold, wet, windy weather: a field shelter, hedges or trees, with room for all."], {"photo": "horse-field-caa34827.jpg", "focus": 0.5, "source": "Advice: Blue Cross", "vo": "And in cold, wet, windy weather, shelter matters most. A field shelter, hedges or trees, with room for everyone.", "speed": 1.0}],
+ [6.0, "cta", ["Your turn:", "Sideways rain: full rug or rain sheet?", "Tell us in the", "comments below"], {"vo": "So, sideways rain. Full rug, or rain sheet? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

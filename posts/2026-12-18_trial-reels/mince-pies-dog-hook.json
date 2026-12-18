@@ -1,0 +1,6 @@
+{"tag": "christmas dog safety", "voice": "bf_lily", "scenes": [
+ [3.6, "photohook", ["me, hiding", "the mince pies", "from the dog."], {"photo": "dog-face-uKtvYMGe8ls.jpg", "focus": 0.5, "label": "Christmas", "vo": "Me, hiding the mince pies... from the dog.", "speed": 1.0}],
+ [5.6, "phototip", [1, 2, "Mince pies: a no for dogs.", "PDSA: mince pies and Christmas cake contain raisins, sultanas and currants, which are highly toxic to pets. Chocolate too."], {"photo": "dog-winter-d62a519d.jpg", "focus": 0.5, "source": "Advice: PDSA", "vo": "The PDSA says mince pies and Christmas cake contain raisins, sultanas and currants, and they're highly toxic to pets.", "speed": 1.0}],
+ [5.6, "phototip", [2, 2, "Eaten one? Vet, straight away.", "RSPCA: go to the vet even if they seem fine, and take the packaging. Don't try to make them sick."], {"photo": "dog-walk-8da705b6.jpg", "focus": 0.5, "source": "Advice: RSPCA", "vo": "Eaten one? The RSPCA says get to the vet straight away, even if they seem fine.", "speed": 1.0}],
+ [6.0, "cta", ["Your turn:", "Where do the mince pies hide at yours?", "Tell us in the", "comments below"], {"vo": "So, where do the mince pies hide at yours? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
