@@ -13,7 +13,7 @@ How many buckets a day at yours?
 
 #horsesofinstagram #equestrian #equestrianuk #winterhorsecare #horsecare
 
-## 10:00 mince-pies-dog-hook
+## 10:15 mince-pies-dog-hook
 me, hiding the mince pies from the dog 🥧🐶
 
 Those eyes are very persuasive. But the PDSA says mince pies and Christmas cake contain raisins, sultanas and currants, which are highly toxic to dogs, and chocolate's poisonous too. If your dog eats one, the RSPCA says take them to the vet straight away, even if they seem fine, and take the packaging with you. Don't try to make them sick.
