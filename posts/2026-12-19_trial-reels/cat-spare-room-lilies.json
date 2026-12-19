@@ -1,0 +1,6 @@
+{"tag": "christmas cat care", "voice": "bf_lily", "scenes": [
+ [3.6, "photohook", ["my cat,", "finding the", "spare room."], {"photo": "cat-p1d17qncJI4.jpg", "focus": 0.5, "label": "Christmas", "vo": "My cat, finding the spare room.", "speed": 1.0}],
+ [5.6, "phototip", [1, 2, "A quiet room of their own.", "Cats Protection: give your cat a special, quiet room where they can be left undisturbed, plus a hiding place."], {"photo": "cat-winter-d5366f0a.jpg", "focus": 0.5, "source": "Advice: Cats Protection", "vo": "Cats Protection says give your cat a quiet room where they can be left in peace.", "speed": 1.0}],
+ [5.6, "phototip", [2, 2, "Christmas flowers: no lilies.", "Cats Protection: lilies, and even small amounts of lily pollen, are very dangerous to cats. All lilies."], {"photo": "cat-a350fca7.jpg", "focus": 0.5, "source": "Advice: Cats Protection", "vo": "And lilies, even a little pollen, are very dangerous to cats.", "speed": 1.0}],
+ [6.0, "cta", ["Your turn:", "Where does your cat hide at Christmas?", "Tell us in the", "comments below"], {"vo": "So, where does your cat hide at Christmas? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

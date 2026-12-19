@@ -1,0 +1,6 @@
+{"tag": "horse math", "voice": "bm_george", "scenes": [
+ [3.6, "photohook", ["horse math:", "christmas week", "= still 2", "checks a day."], {"photo": "horse-portrait-28719819.jpg", "focus": 0.5, "label": "Horse Math", "vo": "Horse Math. Christmas week... still equals two checks a day.", "speed": 1.0}],
+ [5.6, "phototip", [1, 2, "Check him twice a day.", "The BHS says check your horse at least twice a day for signs of illness, discomfort or changes in behaviour."], {"photo": "horse-winter-6636f908.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "The BHS says check your horse at least twice a day, for any signs of illness, discomfort, or a change in behaviour. Even on Christmas Day.", "speed": 1.0}],
+ [5.6, "phototip", [2, 2, "Frosty? Check the water too.", "BHS: check troughs, buckets and automatic drinkers at least twice a day for ice."], {"photo": "horse-hay-52467619.jpg", "focus": 0.5, "source": "Advice: BHS", "vo": "And on frosty mornings, check troughs, buckets and automatic drinkers for ice. At least twice a day, too.", "speed": 1.0}],
+ [6.0, "cta", ["Your turn:", "Who's doing the Christmas Day checks?", "Tell us in the", "comments below"], {"vo": "So, who's doing the Christmas Day checks at yours? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
