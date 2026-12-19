@@ -23,3 +23,5 @@ Checks: cover, tip, cta and last frames viewed for all three (hook whole on fram
 | 17 Dec 20:31 "me, watching the jumping with a hoof pick…" (now) | 21 | 94.4 | 1.7 |
 | 17 Dec 10:07 "me, slicing 40 carrots…" (now) | 7 | 100 | 1.1 |
 No breakout (threshold 500, or 3x median = 414), so no follower share needed. All three 18 Dec trials published (no ERROR). Note for Sunday: 07:30 Horse Math is back to 104 (Fri buckets); the 10:00 slot is at 5, 1, 1, 7, 0 after days 1–5.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 475536453, 10:20 id 475536457 (shifted 20 min off the 10:00 Instagram carousel and 10:15 Story; still the 10:00 slot test), 20:30 id 475536462.
