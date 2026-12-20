@@ -1,0 +1,84 @@
+{
+ "tag": "horse care",
+ "voice": "bf_alice",
+ "scenes": [
+  [
+   3.6,
+   "photohook",
+   [
+    "me, christmas",
+    "morning:",
+    "hay nets",
+    "then presents."
+   ],
+   {
+    "photo": "horse-hay-52467619.jpg",
+    "focus": 0.5,
+    "label": "Christmas at the yard",
+    "vo": "Me, Christmas morning. Hay nets... then presents.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.4,
+   "phototip",
+   [
+    1,
+    2,
+    "Don't skimp on forage.",
+    "The BHS says a horse's daily ration should be no less than 1.5% of their bodyweight."
+   ],
+   {
+    "photo": "horse-field-5c31a093.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "Busy day or not, the BHS says a horse's daily ration should be no less than one and a half percent of their bodyweight.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.4,
+   "phototip",
+   [
+    2,
+    2,
+    "500 kg horse? About 10 kg.",
+    "BHS: around 2% of bodyweight a day keeps condition, so about 10 kg for a 500 kg horse."
+   ],
+   {
+    "photo": "horse-stable-4a5217b2.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "To keep condition, they suggest around two percent. That's about ten kilos a day for a five hundred kilo horse.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "screen",
+   [
+    "Hay sums done:",
+    "Hay & haylage calculator",
+    "hay-haylage"
+   ],
+   {
+    "vo": "MyGroom's hay calculator does the sums for you.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "Hay nets or presents first on the 25th?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, hay nets or presents first on Christmas morning? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

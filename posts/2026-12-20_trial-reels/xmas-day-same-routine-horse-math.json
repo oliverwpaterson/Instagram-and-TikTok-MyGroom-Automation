@@ -1,0 +1,71 @@
+{
+ "tag": "horse math",
+ "voice": "bm_george",
+ "scenes": [
+  [
+   3.6,
+   "photohook",
+   [
+    "horse math:",
+    "christmas day",
+    "= same old",
+    "routine."
+   ],
+   {
+    "photo": "horse-stable-e4602385.jpg",
+    "focus": 0.5,
+    "label": "Horse Math",
+    "vo": "Horse Math. Christmas Day... equals the same old routine.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    1,
+    2,
+    "Keep his routine.",
+    "The BHS says maintain a consistent routine: horses thrive on a regular one, and any change should be made gradually."
+   ],
+   {
+    "photo": "horse-rug-rug-N89g.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "The BHS says horses thrive on a regular, consistent routine. So same feeds, same times, even with a turkey in the oven.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "phototip",
+   [
+    2,
+    2,
+    "New feed? 10 to 14 days.",
+    "BHS: make changes to feed gradually, ideally over 10 to 14 days, to reduce the risk of colic."
+   ],
+   {
+    "photo": "horse-hay-5d81cc90.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "Got a new feed for Christmas? The BHS says change feed gradually, ideally over ten to fourteen days, to cut the risk of colic.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "What time's breakfast at yours on the 25th?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, what time's breakfast at yours on Christmas Day? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

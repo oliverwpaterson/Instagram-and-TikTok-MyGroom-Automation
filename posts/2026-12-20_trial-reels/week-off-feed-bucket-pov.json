@@ -1,0 +1,84 @@
+{
+ "tag": "horse care",
+ "voice": "bm_daniel",
+ "scenes": [
+  [
+   3.6,
+   "photohook",
+   [
+    "POV: a week off",
+    "for christmas,",
+    "same size",
+    "feed bucket."
+   ],
+   {
+    "photo": "horse-rug-rug-I_1o.jpg",
+    "focus": 0.5,
+    "label": "Christmas week",
+    "vo": "POV: a week off for Christmas... same size feed bucket.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.4,
+   "phototip",
+   [
+    1,
+    2,
+    "Feed for the work he's doing.",
+    "The BHS says feed according to bodyweight and workload."
+   ],
+   {
+    "photo": "horse-field-5210b744.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "If he's having a few days off over Christmas, the BHS says feed according to bodyweight and workload.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Less work? Less hard feed.",
+    "BHS: reduce concentrate feed where necessary, and make any change gradually."
+   ],
+   {
+    "photo": "horse-field-caa34827.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS",
+    "vo": "So less work can mean less hard feed. Just make any change gradually, and keep his forage up.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "screen",
+   [
+    "Every tub, tracked:",
+    "Days left in each tub",
+    "supplements"
+   ],
+   {
+    "vo": "MyGroom keeps his feeds and supplements in one place, with days left in each tub.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "Is yours working or on holiday this week?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, is yours working or on holiday this week? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
