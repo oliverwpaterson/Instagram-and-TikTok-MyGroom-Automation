@@ -1,7 +1,8 @@
 # W52 AgentOpus video: Christmas morning at the yard — Sun 27 Dec, 19:00 (IG reel + TikTok)
 
 - Recipe (owner-approved 15 Nov 2026): story mode, style "Handcrafted Miniature", voice "Emma" (English_captivating_female1), 9:16, target 35 s, captions on, default image and transition models (resolved: image dola-seedream-5-0-pro-260628, transition viduq3-pro-startend).
-- Project id: 12200757-84t. Estimated credits: 50. Balance before: 372 recurring (0 daily, 0 one-time).
+- Project id: 12200757-84t. Credits used: 50 (balance 372 → 322 recurring; 0 daily, 0 one-time).
+- Status: rendered (completed) on 20 Dec, but **not downloaded or frame-checked**: the AgentOpus file host (prod-ao-ext.cdn.opus.pro) and Metricool's media host are both blocked from this environment. Added to Metricool as a **DRAFT** for Sun 27 Dec 19:00 (IG reel + TikTok) from the AgentOpus result URL (Metricool re-hosted it). The owner needs to watch it once and switch it to scheduled. Metricool uuid 2129172834464647661.
 - Tone: relatable / horse-owner life (week in the life). Ties together reel C (Christmas morning at the yard), reel A (rugs, wet weather) and reel B (pets at home).
 
 ## Script (90 words)
