@@ -1,0 +1,6 @@
+# Reel B as a TikTok photo carousel — Thu 24 Dec, 18:00 (TikTok only; the IG reel goes out at the same time)
+- Rule: TikTok photo posts; one of the week's two allowed dog posts. Tone: relatable + practical (PDSA). Hashtags: #dogtok #dogsoftiktok #dogsofuk #newpuppy
+- Slides: 1 cover "New puppy? 3 PDSA rules" / For the older dog's sake, this Christmas · 2 Two dogs, two beds: PDSA: give each dog their own space, and don't put their beds together. · 3 Separate bowls: Feed them in different rooms, so neither can reach the other's bowl. · 4 Keep a close eye: Supervise closely while they settle in, and keep the older dog's usual routine. · 5 end: Send this to whoever's got a new puppy / How did your older dog take the puppy?
+- Photos: dog-face/dog-uKtvYMGe8ls (Ryan Walton), puppy/138cdeaa (Vlaaitje), puppy/88ce7844 (Olga Fučíková), dog-walk/8da705b6 (Matt Bango)
+- TikTok title: New puppy + older dog: 3 PDSA rules 🐶 How did your older dog take the puppy? #dogtok
+- TikTok description: New puppy for Christmas and an older dog at home? PDSA: their own space and separate beds, bowls in different rooms, close supervision, and keep the older dog's routine. Send this to whoever just brought a puppy home 🐾 Free app: link in bio 📲 #dogtok #dogsoftiktok #dogsofuk #newpuppy

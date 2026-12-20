@@ -1,0 +1,7 @@
+{"tag": "dog care", "voice": "bm_lewis", "scenes": [
+ [3.2, "photohook", ["my old dog,", "realising the", "puppy's staying", "for christmas."], {"photo": "old-dog.jpg", "focus": 0.5, "label": "New puppy", "vo": "My old dog... realising the puppy's staying for Christmas.", "speed": 1.0}],
+ [4.6, "phototip", [1, 2, "Two dogs, two beds.", "PDSA says give each dog their own space, and don't put their beds together."], {"photo": "puppy-rott.jpg", "focus": 0.45, "source": "Advice: PDSA (introducing dogs)", "vo": "The PDSA says give each dog their own space... and don't put their beds together.", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Separate bowls, too.", "Feed them in different rooms, and keep a close eye on them while they settle in."], {"photo": "puppy-staffy.jpg", "focus": 0.5, "source": "Advice: PDSA (introducing dogs)", "vo": "Feed them in different rooms, too, and keep a close eye on them while they settle in.", "speed": 1.0}],
+ [4.2, "screen", ["Your first weeks with a dog:", "A first-week checklist", "puppy-guide"], {"vo": "And MyGroom's dog guide has a first-week checklist, right down to a quiet space for them to retreat to.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "How did your older dog take the puppy?", "Tell us in the", "comments below"], {"vo": "So, how did your older dog take the new puppy? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

@@ -1,0 +1,8 @@
+{"label": "New puppy",
+ "slides": [
+  {"type": "cover", "photo": "dog-face/dog-uKtvYMGe8ls.jpg", "focus": 0.45, "title": "New puppy? 3 PDSA rules", "sub": "For the older dog's sake, this Christmas"},
+  {"type": "point", "photo": "puppy/138cdeaa-bd47-4984-a59f-b88eedb009f1.jpg", "focus": 0.35, "title": "Two dogs, two beds", "body": "PDSA: give each dog their own space, and don't put their beds together."},
+  {"type": "point", "photo": "puppy/88ce7844-3d01-4b70-bd5b-3c2969db67ee.jpg", "focus": 0.4, "title": "Separate bowls", "body": "Feed them in different rooms, so neither can reach the other's bowl."},
+  {"type": "point", "photo": "dog-walk/8da705b6-e419-48b7-8fe8-0fd872195728.jpg", "focus": 0.4, "title": "Keep a close eye", "body": "Supervise closely while they settle in, and keep the older dog's usual routine."},
+  {"type": "end", "title": "Send this to whoever's got a new puppy", "question": "How did your older dog take the puppy?"}
+ ]}

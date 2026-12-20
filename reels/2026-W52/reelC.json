@@ -1,0 +1,6 @@
+{"tag": "yard life", "voice": "bf_alice", "scenes": [
+ [3.0, "hook", ["Other families:", "christmas", "morning in", "pyjamas."], {"img": "christmas_tree", "vo": "Other families... Christmas morning, in their pyjamas.", "speed": 1.0}],
+ [3.0, "hook", ["Mine:", "christmas", "morning at", "the yard."], {"img": "horse_face", "vo": "Mine? Christmas morning, at the yard.", "speed": 1.0}],
+ [3.0, "hook", ["Send this to", "whoever's on", "the yard", "with you."], {"img": "mobile_phone", "vo": "Send this to whoever's on the yard with you.", "speed": 1.0}],
+ [5.6, "cta", ["Your turn:", "Yard before or after presents?", "Tell us in the", "comments below"], {"vo": "So, is it the yard before presents, or after? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

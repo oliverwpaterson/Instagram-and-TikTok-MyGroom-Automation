@@ -1,0 +1,10 @@
+{"label": "Horse Math",
+ "slides": [
+  {"type": "cover", "photo": "horse-field/5a026897-8e6a-451b-b7ab-200e4a02733c.jpg", "focus": 0.4, "title": "One horse, one year", "sub": "Horse Math: 5 numbers from the BHS"},
+  {"type": "point", "photo": "horse-hay/5d81cc90-148a-4505-be6b-37912949ca95.jpg", "focus": 0.4, "title": "About 3,650 kg of food", "body": "BHS: about 2% of bodyweight a day. A 500 kg horse eats 10 kg a day, x 365."},
+  {"type": "point", "photo": "horse-stable/e4602385-09be-4c59-ae7f-831a2f3fccee.jpg", "focus": 0.45, "title": "1,095 to 1,460 buckets", "body": "BHS: plan 3 to 4 buckets per horse a day in winter. At that rate, x 365."},
+  {"type": "point", "photo": "farrier/farrier-4VWoFIHnlLc.jpg", "focus": 0.4, "title": "9 to 13 farrier visits", "body": "BHS: a shod horse needs the farrier every 4 to 6 weeks."},
+  {"type": "point", "photo": "horse-winter/6636f908-8826-4f06-97de-4651e3792444.jpg", "focus": 0.3, "title": "730 checks", "body": "BHS: check your horse at least twice a day. Rain, frost or Christmas Day."},
+  {"type": "point", "photo": "horse-field/61c2443c-67a6-4ddb-86d4-7126d57d1547.jpg", "focus": 0.45, "title": "26 weigh-tape days", "body": "BHS: use a weigh tape alongside fat scoring every two weeks."},
+  {"type": "end", "title": "Save it, and send it to your sharer", "question": "Which number surprised you most?"}
+ ]}
