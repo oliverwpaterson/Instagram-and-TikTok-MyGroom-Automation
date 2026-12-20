@@ -23,3 +23,5 @@ Checks: cover, tip, screen, cta and last frames viewed for all three (hook whole
 | 19 Dec 20:31 trial "POV: your sharer's about to see him" | 37 | 75.7 |
 | (now) 18 Dec 07:31 "horse math: wet weekend = still 3 to 4 buckets" | 105 | 57.7 |
 No breakout (threshold 500, or 3x median = 414). All three 19 Dec trials published (no ERROR). Notes for Sunday: 20:30 POV hook test (37) was the week's best 20:30; 10:00 slot finished at 5, 1, 1, 3, 0, 3.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 476676205, 20:00 id 476676219, 20:30 id 476676228.
