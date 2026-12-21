@@ -24,3 +24,5 @@ Checks: cover, tip, screen (reel A test), cta and last frames viewed for all thr
 | (now) 19 Dec 20:31 "POV: your sharer's about to see him" | 101 | 76.0 | 2.4 |
 | (now) 19 Dec 07:32 "horse math: christmas week = still 2 checks a day" | 11 | 81.8 | 1.6 |
 No breakout (threshold 500, or 3x median = 414). All three 20 Dec trials published (no ERROR). Note for Sunday: the 19 Dec POV sharer hook test climbed from 37 to 101 over a second day.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 477971097, 17:00 id 477971123, 20:30 id 477971142.
