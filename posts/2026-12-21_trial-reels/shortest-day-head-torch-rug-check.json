@@ -1,0 +1,6 @@
+{"tag": "horse care", "voice": "bf_lily", "scenes": [
+ [3.6, "photohook", ["me, on the", "shortest day:", "rug checks by", "head torch."], {"photo": "horse-rug-rug-N89g-ljbiPA.jpg", "focus": 0.5, "vo": "Me, on the shortest day of the year... doing rug checks by head torch.", "speed": 1.0}],
+ [5.8, "phototip", [1, 2, "Check the fit.", "BHS: check the fit regularly and look for signs of rubbing and trapped moisture under the rug."], {"photo": "horse-portrait-28719819-5eb9-4c6e-be43-9598c2f7c445.jpg", "focus": 0.5, "source": "Advice: BHS (winter care)", "vo": "The BHS says check the fit regularly... and look for rubbing, or damp trapped under the rug.", "speed": 1.0}],
+ [5.8, "phototip", [2, 2, "Does he need one?", "BHS: whether a horse needs a rug depends on their age, body condition, workload and health."], {"photo": "horse-winter-6636f908-8826-4f06-97de-4651e3792444.jpg", "focus": 0.5, "source": "Advice: BHS (winter care)", "vo": "And whether he needs a rug at all depends on him. His age, his condition, his workload, and his health.", "speed": 1.0}],
+ [6.0, "cta", ["Your turn:", "Head torch or yard lights at yours?", "Tell us in the", "comments below"], {"vo": "So, head torch, or yard lights at yours? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

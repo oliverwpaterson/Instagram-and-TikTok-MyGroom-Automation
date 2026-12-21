@@ -1,0 +1,84 @@
+{
+ "tag": "horse care",
+ "voice": "bf_isabella",
+ "scenes": [
+  [
+   3.2,
+   "photohook",
+   [
+    "horse math:",
+    "below 5°C +",
+    "wet & windy",
+    "= maybe a rug."
+   ],
+   {
+    "photo": "horse-rug-rug-I_1odt9Ej_Y.jpg",
+    "focus": 0.5,
+    "label": "Horse Math",
+    "vo": "Horse Math. Below five degrees, plus wet and windy... equals maybe a rug.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    1,
+    2,
+    "Below 5°C and wet?",
+    "The RSPCA says below 5°C a rug may be needed, especially in wet and windy weather."
+   ],
+   {
+    "photo": "horse-field-caa34827-01fe-4695-b78e-2bd4d71f8a47.jpg",
+    "focus": 0.5,
+    "source": "Advice: RSPCA (horses in cold weather)",
+    "vo": "The RSPCA says if it's below five degrees, a rug may be needed... especially when it's wet and windy.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Turned mild? Check him.",
+    "Over-rugging can cause overheating, so feel right next to the skin, under the rug."
+   ],
+   {
+    "photo": "horse-winter-e5b37dda-ee77-427f-9179-c8b3a906058f.jpg",
+    "focus": 0.5,
+    "source": "Advice: RSPCA (horses in cold weather)",
+    "vo": "But if it turns mild again, over-rugging can make them overheat... so slide your hand under, right next to the skin.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "screen",
+   [
+    "Which rug today?",
+    "Day, night + 7-day outlook",
+    "rug-advisor"
+   ],
+   {
+    "vo": "And MyGroom's Rug Advisor suggests a day and a night rug, with a seven-day outlook.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "cta",
+   [
+    "Your turn:",
+    "Rugged or naked on Christmas Day?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, rugged or naked on Christmas Day? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
