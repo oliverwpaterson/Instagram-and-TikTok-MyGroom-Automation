@@ -1,0 +1,71 @@
+{
+ "tag": "horse care",
+ "voice": "bm_george",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "horse math:",
+    "wet week +",
+    "muddy legs =",
+    "check daily."
+   ],
+   {
+    "photo": "horse-field-5a026897-8e6a-451b-b7ab-200e4a02733c.jpg",
+    "focus": 0.5,
+    "label": "Horse Math",
+    "vo": "Horse Math. A wet week, plus muddy legs... equals check them every day.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    1,
+    2,
+    "Check his legs daily.",
+    "BHS: check legs daily, and give him somewhere dry to stand for at least part of the day."
+   ],
+   {
+    "photo": "horse-field-5210b744-ab2a-4202-b837-721acfeb454e.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (mud fever)",
+    "vo": "After all that rain, the BHS says check your horse's legs every day... and give him somewhere dry to stand, for part of the day.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Washed? Dry them.",
+    "BHS: avoid washing legs when you bring him in. If you do, dry them with a clean towel."
+   ],
+   {
+    "photo": "horse-stable-e4602385-09be-4c59-ae7f-831a2f3fccee.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (mud fever)",
+    "vo": "Try not to wash his legs when he comes in. If you do, dry them with a clean towel. And if you suspect mud fever, call your vet.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "How muddy is your field this week?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, how muddy is your field this week? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

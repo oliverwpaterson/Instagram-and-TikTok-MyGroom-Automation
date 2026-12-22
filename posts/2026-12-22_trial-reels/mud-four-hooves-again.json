@@ -1,0 +1,70 @@
+{
+ "tag": "horse care",
+ "voice": "bf_alice",
+ "scenes": [
+  [
+   3.6,
+   "photohook",
+   [
+    "me, picking",
+    "mud out of",
+    "four hooves.",
+    "again."
+   ],
+   {
+    "photo": "farrier-farrier-4VWoFIHnlLc.jpg",
+    "focus": 0.5,
+    "vo": "Me... picking mud out of four hooves. Again.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    1,
+    2,
+    "Watch for thrush.",
+    "BHS: in wet, muddy winter conditions horses can be more prone to thrush. Pick feet out at least once a day."
+   ],
+   {
+    "photo": "horse-hay-52467619-9b51-4691-abad-cd0416978b0c.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (winter hoof care)",
+    "vo": "The BHS says in wet, muddy winters, horses can be more prone to thrush. So pick their feet out at least once a day.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Let them dry out.",
+    "BHS: where you can, give hard standing out of the mud, or bring them in so hooves can dry."
+   ],
+   {
+    "photo": "farrier-farrier-4FzW71bA4oY.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (winter hoof care)",
+    "vo": "And where you can, give them some hard standing out of the mud... or bring them in for a while, so their hooves can dry out.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "Hard standing, or wellies to the knee?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, hard standing at yours, or wellies to the knee? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
