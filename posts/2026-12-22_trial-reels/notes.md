@@ -25,3 +25,5 @@ Checks: cover, both tips, screen (reel A test), cta and last frames viewed for a
 | (now) 20 Dec 20:05 "me, christmas morning: hay nets, then presents" | 19 | 77.8 | 2.0 |
 | (now) 20 Dec 20:32 "POV: a week off for christmas, same size feed bucket" | 9 | 66.7 | 3.6 |
 No breakout (threshold 500, or 3x median = 414). All three 21 Dec trials published (no ERROR). Note for Sunday: weather Horse Math at 07:30 hit 103 again (third ~100 for that structure); the 17:00 re-test opened at 2.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 479876045, 17:00 id 479876054, 20:30 id 479876070.
