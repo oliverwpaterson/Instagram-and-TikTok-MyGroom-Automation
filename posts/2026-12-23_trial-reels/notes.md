@@ -26,3 +26,5 @@ Checks: cover, both tips, screen (once fully shown, both hook tests), cta and la
 | (now) 21 Dec 07:31 trial hay gate | 103 | 60.0 | 4.1 |
 | (now) 21 Dec 17:15 / 20:32 trials | 2 / 5 | 50 / 60 | 2.6 / 2.9 |
 No breakout (threshold 500, or 3x median = 414). All three 22 Dec trials published (no ERROR). Note for Sunday: the 17:00 re-test opened at 2 and 4; the hooves double-down leads yesterday.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 481826444, 17:00 id 481826649, 20:30 id 481826700.
