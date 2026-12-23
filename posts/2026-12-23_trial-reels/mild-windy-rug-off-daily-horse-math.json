@@ -1,0 +1,71 @@
+{
+ "tag": "horse math",
+ "voice": "bm_george",
+ "scenes": [
+  [
+   3.6,
+   "photohook",
+   [
+    "horse math:",
+    "mild & windy",
+    "= rug off,",
+    "check daily."
+   ],
+   {
+    "photo": "horse-rug-rug-N89g-ljbiPA.jpg",
+    "focus": 0.5,
+    "label": "Horse Math",
+    "vo": "Horse Math. Mild and windy, the day before Christmas Eve... equals rug off, check him daily.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "phototip",
+   [
+    1,
+    2,
+    "Rug off. Look him over.",
+    "BHS: take the rug off each day and check for rubbing, soreness or discomfort. Refit it if needed."
+   ],
+   {
+    "photo": "horse-portrait-28719819-5eb9-4c6e-be43-9598c2f7c445.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (rugging)",
+    "vo": "The BHS says take the rug off every day, and check him for rubbing or soreness. Refit it if you need to.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "phototip",
+   [
+    2,
+    2,
+    "Cold at 7, mild by noon?",
+    "BHS: if you can't change rugs in the day, use the lightest suitable one. Hand behind the withers: warm and dry, not sweaty."
+   ],
+   {
+    "photo": "horse-field-a4483fcd-3f54-48c5-ab7d-8102c66c212e.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (rugging)",
+    "vo": "Cold at seven, mild by lunch? If you can't change rugs, use the lightest one that suits. Hand behind the withers... warm and dry, not sweaty.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "What's he wearing on Christmas Eve?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, what's he wearing on Christmas Eve? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

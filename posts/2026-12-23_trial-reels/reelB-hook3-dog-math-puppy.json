@@ -1,0 +1,84 @@
+{
+ "tag": "dog care",
+ "voice": "bm_lewis",
+ "scenes": [
+  [
+   3.2,
+   "photohook",
+   [
+    "dog math:",
+    "1 new puppy =",
+    "2 beds, 2 bowls,",
+    "2 rooms."
+   ],
+   {
+    "photo": "dog-face-dog-uKtvYMGe8ls.jpg",
+    "focus": 0.5,
+    "label": "New puppy",
+    "vo": "Dog Math. One new puppy... equals two beds, two bowls, and two rooms.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    1,
+    2,
+    "Two dogs, two beds.",
+    "PDSA says give each dog their own space, and don't put their beds together."
+   ],
+   {
+    "photo": "puppy-138cdeaa-bd47-4984-a59f-b88eedb009f1.jpg",
+    "focus": 0.45,
+    "source": "Advice: PDSA (introducing dogs)",
+    "vo": "The PDSA says give each dog their own space... and don't put their beds together.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Separate bowls, too.",
+    "Feed them in different rooms, and keep a close eye on them while they settle in."
+   ],
+   {
+    "photo": "puppy-88ce7844-3d01-4b70-bd5b-3c2969db67ee.jpg",
+    "focus": 0.5,
+    "source": "Advice: PDSA (introducing dogs)",
+    "vo": "Feed them in different rooms, too, and keep a close eye on them while they settle in.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "screen",
+   [
+    "Your first weeks with a dog:",
+    "A first-week checklist",
+    "puppy-guide"
+   ],
+   {
+    "vo": "And MyGroom's dog guide has a first-week checklist, right down to a quiet space for them to retreat to.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "cta",
+   [
+    "Your turn:",
+    "How did your older dog take the puppy?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, how did your older dog take the new puppy? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
