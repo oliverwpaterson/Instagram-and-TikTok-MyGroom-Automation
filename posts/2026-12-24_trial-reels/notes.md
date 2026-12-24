@@ -26,3 +26,5 @@ Checks: cover, tips, screen (once fully shown), cta and last frames viewed for a
 | (now) 22 Dec 18:08 main reel A | 15 | 72.7 | 5.0 |
 | (now) 21 Dec 07:31 hay gate | 103 | 60.0 | 4.1 |
 No breakout (threshold 500, or 3x median = 414). All three 23 Dec trials published (no ERROR). Note for Sunday: the reel A hook 2 trial (23) now beats main reel A (15).
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 483735169, 17:00 id 483735185, 20:30 id 483735201.
