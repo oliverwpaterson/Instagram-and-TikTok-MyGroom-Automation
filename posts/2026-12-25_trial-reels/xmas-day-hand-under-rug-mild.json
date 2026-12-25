@@ -1,0 +1,7 @@
+{"tag": "horse care", "voice": "bf_isabella", "scenes": [
+ [3.2, "photohook", ["me, christmas", "day: checking", "under his rug.", "it's that mild."], {"photo": "horse-rug-rug-I_1odt9Ej_Y.jpg", "focus": 0.5, "vo": "Me, on Christmas Day... checking under his rug. It's that mild.", "speed": 1.0}],
+ [4.6, "phototip", [1, 2, "Mild? Don't over-rug.", "The RSPCA says over-rugging can cause overheating, so feel right next to the skin, under the rug."], {"photo": "horse-field-caa34827-01fe-4695-b78e-2bd4d71f8a47.jpg", "focus": 0.5, "source": "Advice: RSPCA (horses in cold weather)", "vo": "It's exceptionally mild for Christmas. And the RSPCA says over-rugging can make them overheat... so slide your hand under, right next to the skin.", "speed": 1.0}],
+ [4.6, "phototip", [2, 2, "Sweaty? Too warm.", "Blue Cross: take rugs off daily to check for rubbing. A sweaty horse means the rug's too warm."], {"photo": "horse-winter-e5b37dda-ee77-427f-9179-c8b3a906058f.jpg", "focus": 0.5, "source": "Advice: Blue Cross (winter horse care)", "vo": "Blue Cross says take the rug off every day to check for rubbing... and if he's sweaty, it's too warm.", "speed": 1.0}],
+ [4.2, "screen", ["Which rug today?", "Day, night, 7-day outlook", "rug-advisor"], {"vo": "And MyGroom's Rug Advisor suggests a day and a night rug, with a seven-day outlook.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "Has his rug come off today?", "Tell us in the", "comments below"], {"vo": "So, has his rug come off today? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
