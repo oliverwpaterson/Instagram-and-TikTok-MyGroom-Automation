@@ -25,3 +25,5 @@ Checks: cover, tips, screen (once fully shown), cta and last frames viewed for a
 | (now) 23 Dec 07:32 / 17:15 / 20:31 trials | 23 / 6 / 2 | 73.9 / 33.3 / 50.0 | 3.9 / 5.8 / 4.2 |
 | (now) 22 Dec 07:31 / 17:13 / 20:31 trials; main reel A | 20 / 23 / 51; 18 | 70.6 / 52.2 / 66.0; 78.6 | |
 No breakout (threshold 500, or 3x median = 414). All three 24 Dec trials published (no ERROR). Christmas Eve numbers low across the board, including main reel B (5).
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 485208124, 17:00 id 485208139, 20:30 id 485208152.
