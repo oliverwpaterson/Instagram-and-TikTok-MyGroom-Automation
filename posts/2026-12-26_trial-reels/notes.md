@@ -25,3 +25,5 @@ Checks: cover (whole hook on frame one), tips, hay screen once fully shown, cta 
 | (now) 24 Dec 07:32 / 17:12 / 20:32 trials; main reel B | 11 / 24 / 14; 9 | 100 / 78.3 / 92.3; 83.3 | |
 | (now) 21 Dec 07:31 hay gate (best Mon–Fri) | 103 | 60.0 | 4.1 |
 No breakout (threshold 500, or 3x median = 414). All three 25 Dec trials published (no ERROR). Christmas Day weather-led horse trials did well for a holiday (105 / 32 / 59, all above this week's trial median).
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 486410327, 17:00 id 486410342, 20:30 id 486410350.
