@@ -1,0 +1,6 @@
+{"tag": "horse math", "voice": "bm_george", "scenes": [
+ [3.6, "photohook", ["horse math:", "14°C, then", "cold rain =", "check again."], {"photo": "horse-field-796fba4f-d553-4e36-b0a5-13a2540d7a01.jpg", "focus": 0.5, "label": "Horse Math", "vo": "Horse Math. Fourteen degrees this morning, then cold rain and wind... equals check him again later.", "speed": 1.0}],
+ [6.0, "phototip", [1, 2, "Mild now. Colder later.", "BHS: only add rug weight when your horse is showing signs of being cold."], {"photo": "horse-rug-rug-I_1odt9Ej_Y.jpg", "focus": 0.5, "source": "Advice: BHS (rugging)", "vo": "It's exceptionally mild ahead of the rain today, then colder behind it. And the BHS says only add more rug weight when he's showing signs of being cold.", "speed": 1.0}],
+ [5.6, "phototip", [2, 2, "Signs he's cold.", "BHS: shivering, a tail tucked tightly against the body, or seeking shelter."], {"photo": "horse-field-5c31a093-3580-4e37-b844-b6a8c1067634.jpg", "focus": 0.5, "source": "Advice: BHS (rugging)", "vo": "So what are the signs? Shivering, his tail tucked in tight... or him heading straight for the shelter.", "speed": 1.0}],
+ [6.0, "cta", ["Your turn:", "Rug change before tonight's rain?", "Tell us in the", "comments below"], {"vo": "So, rug change before tonight's rain? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

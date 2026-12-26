@@ -1,0 +1,7 @@
+{"tag": "yard life", "voice": "bf_alice", "scenes": [
+ [3.6, "photohook", ["me, christmas", "morning:", "mucking out in", "my new jumper."], {"photo": "horse-portrait-28719819-5eb9-4c6e-be43-9598c2f7c445.jpg", "focus": 0.5, "vo": "Me, on Christmas morning... mucking out, in my new jumper.", "speed": 1.0}],
+ [6.0, "phototip", [1, 2, "Same routine, every day.", "BHS: horses thrive off a regular and consistent routine. Christmas included."], {"photo": "horse-stable-e4602385-09be-4c59-ae7f-831a2f3fccee.jpg", "focus": 0.5, "source": "Advice: BHS (routine and diet)", "vo": "Boxing Day, and it's wet and windy again. But the BHS says horses thrive off a regular, consistent routine... Christmas or not.", "speed": 1.0}],
+ [5.8, "phototip", [2, 2, "Any changes? Go slowly.", "BHS: change your horse's routine and diet gradually, over at least 10 to 14 days."], {"photo": "horse-hay-5d81cc90-148a-4505-be6b-37912949ca95.jpg", "focus": 0.5, "source": "Advice: BHS (routine and diet)", "vo": "And if anything does need to change, the BHS says do it gradually... over at least ten to fourteen days.", "speed": 1.0}],
+ [4.2, "screen", ["Hay for his weight:", "Morning + evening haynets", "hay-haylage"], {"vo": "And MyGroom's hay calculator works out his hay for the day, split into morning and evening nets.", "speed": 1.0}],
+ [6.0, "cta", ["Your turn:", "Yard before or after presents?", "Tell us in the", "comments below"], {"vo": "So, was it the yard before presents, or after? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
