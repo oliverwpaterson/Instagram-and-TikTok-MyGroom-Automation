@@ -21,3 +21,5 @@ Photos: 07:30 first render used horse-field/9f9e5619 (Alpine mountains, horse ti
 | 26 Dec 20:31 trial "horse math: 1 christmas morning = 2 haynets before 1 present" | 4 | 100 | 1.0 |
 | (now) 25 Dec 07:31 / 17:06 / 20:31 trials | 110 / 79 / 66 | 73.5 / 52.6 / 78.5 | 3.4 / 5.6 / 3.1 |
 No breakout (threshold 500, or 3x median = 414). All three 26 Dec trials published (no ERROR). Reel C hook tests (Christmas morning, posted Boxing Day evening) flopped (1 and 4): Christmas hooks after Christmas Day look dead.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 487781322, 18:30 id 487781333, 20:30 id 487781344.
