@@ -1,0 +1,11 @@
+{"memes": [
+ {"name": "what-day-is-it", "photo": "horse-portrait/28719819-5eb9-4c6e-be43-9598c2f7c445.jpg", "focus": 0.35, "focus_x": 0.45,
+  "top": "The week between Christmas and New Year:", "bottom": "No idea what day it is. Still at the yard by 7",
+  "sticker": "Face with spiral eyes", "sticker_pos": "right", "sticker_y": 0.6},
+ {"name": "nye-night-check", "photo": "horse-rug/rug-N89g-ljbiPA.jpg", "focus": 0.4, "focus_x": 0.5,
+  "top": "Everyone: big plans for New Year's Eve?", "bottom": "Me: night check at 11. Head torch on",
+  "sticker": "Flashlight", "sticker_pos": "right", "sticker_y": 0.55},
+ {"name": "new-year-dog", "photo": "dog-winter/9696f929-59d9-4508-81fc-ec3fae278aec.jpg", "focus": 0.4, "focus_x": 0.5,
+  "top": "Me on New Year's Day: new year, new me", "bottom": "The dog: same walk, same time, same zoomies",
+  "sticker": "Smirking face", "sticker_pos": "left", "sticker_y": 0.6}
+]}

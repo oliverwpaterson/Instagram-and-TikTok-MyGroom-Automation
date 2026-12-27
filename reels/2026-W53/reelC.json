@@ -1,0 +1,6 @@
+{"tag": "horse life", "voice": "bm_george", "scenes": [
+ [3.0, "hook", ["New year,", "new me.", "The horse:", "same mud."], {"img": "horse_face", "vo": "New year, new me... and the horse? Same mud.", "speed": 1.0}],
+ [4.4, "hook", ["Same 6am.", "Same haynets.", "Same legs to", "wash off."], {"img": "party", "vo": "Same six in the morning, same haynets... same four legs to wash off.", "speed": 1.0}],
+ [3.4, "hook", ["Wouldn't", "change it.", "(Mostly.)"], {"vo": "And honestly? Wouldn't change it. Mostly.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "First yard job of 2027?", "Tell us in the", "comments below"], {"vo": "So, what's your first yard job of 2027? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}

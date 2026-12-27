@@ -1,0 +1,4 @@
+# Reel A's TikTok version: Colder New Year: 2 hay rules — Tue 29 Dec 2026, 18:00 (TikTok only)
+TikTok rule 9: reels go to TikTok as short photo carousels. Same facts as reel A (BHS winter care + feeding). Tone: Horse Math + weather. Slides: cover (horse-hay/52467619…), Winter grass is thin (horse-field/5a026897…), Never under 1.5% (horse-hay/5d81cc90…), end "Save it before the cold snap" / Haylage or hay at your yard?
+- TikTok title: Colder New Year: 2 hay rules 🐴 Haylage or hay at your yard? #horsetok
+- TikTok description: Colder from Wednesday and not much grass? BHS: winter grass can be lower in value, so extra hay may be needed, and forage should never drop below 1.5% of bodyweight (2% ≈ 10 kg for a 500 kg horse). Send this to whoever's filling the haynets 🌬️ Free app: link in bio 📲 #horsetok #equestrian #equestrianuk #horsefeed

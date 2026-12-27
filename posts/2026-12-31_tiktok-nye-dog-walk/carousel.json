@@ -1,0 +1,8 @@
+{"label": "New Year's Eve",
+ "slides": [
+  {"type": "cover", "photo": "dog-walk/8da705b6-e419-48b7-8fe8-0fd872195728.jpg", "focus": 0.4, "title": "NYE fireworks: 3 dog rules", "sub": "From the PDSA, for tonight"},
+  {"type": "point", "photo": "dog-winter/77504c3b-6b44-4218-a75e-835c2cc598e3.jpg", "focus": 0.5, "title": "Walk before the bangs", "body": "PDSA: walk your dog early in the evening, before the fireworks start."},
+  {"type": "point", "photo": "dog-face/dog-uKtvYMGe8ls.jpg", "focus": 0.45, "title": "Curtains shut, TV on", "body": "PDSA: close the curtains and put the TV on to muffle the bangs and flashes."},
+  {"type": "point", "photo": "dog-winter/d62a519d-8655-4ca0-8bda-7de30ae076c2.jpg", "focus": 0.45, "title": "A den, and no solo trips", "body": "PDSA: make a den to hide in, and try not to let them out alone after dark."},
+  {"type": "end", "title": "Send this to a dog owner tonight", "question": "What time's your dog walk tonight?"}
+ ]}

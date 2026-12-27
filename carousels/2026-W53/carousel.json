@@ -1,0 +1,11 @@
+{"label": "2027 care calendar",
+ "slides": [
+  {"type": "cover", "photo": "horse-portrait/28719819-5eb9-4c6e-be43-9598c2f7c445.jpg", "focus": 0.35, "title": "Your 2027 care calendar", "sub": "6 dates to put in this weekend (BHS + RSPCA)"},
+  {"type": "point", "photo": "farrier/farrier-4FzW71bA4oY.jpg", "focus": 0.35, "title": "Farrier: every 6 weeks", "body": "RSPCA: around every six weeks, even if unshod. Your farrier will advise."},
+  {"type": "point", "photo": "horse-winter/6636f908-8826-4f06-97de-4651e3792444.jpg", "focus": 0.3, "title": "Teeth: every 9-12 months", "body": "BHS: a dental check every nine to 12 months, by a vet or qualified EDT."},
+  {"type": "point", "photo": "horse-stable/4a5217b2-2964-447a-89b6-dcc28dc8a629.jpg", "focus": 0.5, "title": "Flu and tetanus boosters", "body": "RSPCA: vaccinate against equine flu and tetanus, with boosters as your vet advises."},
+  {"type": "point", "photo": "horse-field/caa34827-01fe-4695-b78e-2bd4d71f8a47.jpg", "focus": 0.6, "title": "Egg counts: 3-4 a year", "body": "BHS: worm egg counts three to four times a year, between spring and autumn."},
+  {"type": "point", "photo": "horse-field/61c2443c-67a6-4ddb-86d4-7126d57d1547.jpg", "focus": 0.55, "title": "Tapeworm: spring + autumn", "body": "BHS: test for tapeworm twice a year, ideally in the spring and autumn."},
+  {"type": "point", "photo": "horse-field/796fba4f-d553-4e36-b0a5-13a2540d7a01.jpg", "focus": 0.45, "title": "Winter redworm: ask now", "body": "BHS: ask your vet or SQP about a blood test or a winter dewormer for encysted redworm."},
+  {"type": "end", "title": "Save it and put the dates in today", "question": "Which date always sneaks up on you?"}
+ ]}

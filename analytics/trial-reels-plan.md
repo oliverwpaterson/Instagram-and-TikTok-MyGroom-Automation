@@ -1,48 +1,54 @@
-# Instagram Trial Reels plan: Mon 21 – Sun 27 Dec 2026 (W52)
+# Instagram Trial Reels plan: Mon 28 Dec 2026 – Sun 3 Jan 2027 (W53)
 
-Written by the Sunday run on 20 Dec 2026 for the daily "MyGroom daily trial reels" task (06:13 UK). Overwritten every Sunday.
+Written by the Sunday run on 27 Dec 2026 for the daily "MyGroom daily trial reels" task (06:13 UK). Overwritten every Sunday.
 
-## What last week taught us (from analytics/2026-W52.md)
-- 21 trials: median 11 views (last week 18), average skip ~80%; none beat the reel median (138).
-- **Weather-led horse topics won**: "below 5°C + wet & windy = maybe a horse rug" 117 (Sun 17:00), "wet weekend = still 3 to 4 buckets a day" 105 (Fri 07:30), "me, picking snowballs out of four hooves" 104 (Sun 20:30), "15°C in december = hand under the rug" 51 (Mon 08:00, lowest skip 50%).
-- Horse Math WITHOUT weather got 10–19 (care plan, weigh tape, heart rate, choke, two checks). The number alone isn't the hook any more; the weather is.
-- **Losers:** the 10:00 slot (median 2 over six; dropped), London Horse Show tie-ins (4, 10, 16, 21), Christmas cat and dog hooks (0–5), hook tests at 10:00 (1 and 7 vs main reel A's 28).
-- Best 20:30 hook test: "POV: your sharer's about to see him" 37.
-- The W51 experiment (main reel at 07:30) got 28: the trial audience, not the slot, lifts trials.
+## What last week taught us (from analytics/2026-W53.md)
+- 21 trials: median 20 views (last week 11), average skip ~70% (last week ~80%); none beat the reel median (138).
+- **Non-rug weather won:** Christmas Day "same 2 checks" 110 (07:30), "wet & windy = hay away from the gate" 103 (07:30), Christmas night last check 66 (20:30), mud in four hooves 51 (20:30). Median 58.5 over 6.
+- **Rug hooks lost:** median 17 over 8 (2, 5, 23, 23, 2, 11, 79, 49). The 117 rug winner re-run as a hook got 2. Main reel A (rug) got 18.
+- **Stale dates die:** "christmas morning…" hooks posted on Boxing Day got 1 and 4.
+- 07:30 median 46 (best slot, fourth week); 17:00 median 14.5 (79 on Christmas Day only); 20:30 median 11.5.
+- First-person "me, [day]: …" and "POV:" hooks narrowly beat both main reels as hook tests (23 vs 18; 14 vs 10).
+- Dogs 6 and 14. No cats.
 
 ## Rules for this week's trials
-- Format: real approved photos + practical advice (tools/build_photo_reel.py), 20–30 s (no cuts under 18 s). Horse trials voiced; any cat trial music-only (but avoid cats this week).
-- **Every horse trial opens with that day's weather** (check the Met Office forecast that morning: mild, wet, windy, frost, fog or cold) and gives ONE checkable RSPCA/BHS/Blue Cross fact for that weather. Horse Math wording ("horse math: [weather] = [action]") or a first-person "me, …" line both fine.
-- **Slots: 07:30, 17:00 (re-test: it got the week's best, 117, with a weather topic), 20:30.** No 10:00, no 12:00.
-- No event tie-ins (London Show is over; Christmas Day itself is fine only as a weather/routine line, not a joke). No Christmas pet jokes.
+- Format: real approved photos + practical advice (tools/build_photo_reel.py), 20–32 s. Voiced.
+- **Every horse trial names THAT DAY's weather** (check the Met Office forecast that morning). The week's outlook (as of 25 Dec): mild and wet at first, then from about Wed 30 Dec winds turning north-westerly or northerly, cooler air towards New Year, more showers in the north and west, hill snow possible in the north, near-average temperatures. If the forecast changes, follow the forecast, not this plan.
+- **No rug hooks or rug facts until Sun 10 Jan.** Use non-rug facts: water and ice (BHS: check troughs, buckets and drinkers at least twice a day for ice; add warm water in very cold weather), hay (BHS: if grass is limited extra hay may be needed; forage no less than 1.5% bodyweight), gateways (BHS/Blue Cross: hay and water away from gateways), mud fever (BHS: check legs daily), hooves (BHS: pick out at least once a day), twice-daily checks (BHS: appetite, water, droppings, legs, skin).
+- **Never hook on a day that has passed.** NYE hooks only on Thu 31 Dec; New Year's Day hooks only on Fri 1 Jan.
+- Slots: **07:30, 17:00, 20:30**. No 10:00 or 12:00.
+- Wording: Horse Math at 07:30; "me, [day]: …" or "POV:" for hook tests (they won last week).
+- No event tie-ins, no Christmas jokes (Christmas is over), no cats. At most two dog trials this week.
 - Hashtags are NOT a variable: broad-led rule, no #mygroom (2 broad + 1 UK + 2 topic/general).
 - Real screenshots only (tools/screens); never mock a screen. No invented features.
-- Christmas week: Metricool will still publish, but fewer people scroll on 24–26 Dec; treat those days' numbers with care.
+- New Year week: people scroll less on 31 Dec evening and 1 Jan morning; treat those numbers with care.
 
 ## This week's main reels (for hook tests)
-- Reel A (Tue 22 Dec 18:00, horse, bf_isabella): "horse math: wet & windy = hand under the rug." (RSPCA: below 5°C a rug may be needed, esp. wet and windy; over-rugging overheats, feel next to the skin; Rug Advisor screen). Other hooks: 2) "me, christmas eve: checking under his rug in sideways rain." 3) "horse math: below 5°C + wet & windy = maybe a rug." 4) "Other horses: rugged for the weather. Mine: rugged for last Tuesday's forecast." 5) "POV: it's mild, it's wet, and he's still in his heavyweight."
-- Reel B (Thu 24 Dec 18:00, dog, bm_lewis): "my old dog, realising the puppy's staying for christmas." (PDSA: own space, separate beds, feed in different rooms, supervise; puppy-guide screen). Other hooks: 2) "Other dogs: got presents. Mine: got a puppy." 3) "dog math: 1 new puppy = 2 beds, 2 bowls, 2 rooms." 4) "POV: the new puppy has found the old dog's bed." 5) "me, explaining to my old dog that the puppy isn't a visitor."
-- Reel C (hand post, Sat 26 Dec evening, horse): "Other families: christmas morning in pyjamas. / Mine: christmas morning at the yard." Other hooks: 2) "horse math: 1 christmas morning = 2 haynets before 1 present" 3) "POV: you're the only one on the yard at 7am on christmas day" 4) "me, christmas morning: mucking out in my new jumper." 5) "Send this to whoever's doing christmas morning with you."
+- Reel A (Tue 29 Dec 18:00, horse, bm_fable): "horse math: colder new year + less grass = more hay." (BHS winter care: winter grass can be lower in value, extra hay if grass is limited; BHS feeding: forage no less than 1.5% bodyweight, 2% ≈ 10 kg for 500 kg; hay-haylage screen; question "Haylage or hay at your yard?"). Scene JSON: reels/2026-W53/reelA.json. Other hooks: 2) "me, tuesday: topping up haynets before the cold comes in." 3) "POV: the grass has given up for the winter." 4) "A reminder that winter grass isn't dinner." 5) "Other horses: grazing. Mine: staring at mud, waiting for hay."
+- Reel B (Thu 31 Dec 18:00, dog, bf_emma): "me, new year's eve: dog walk done by 4pm." (PDSA: walk early in the evening before fireworks; curtains shut, TV on, a den; question "What time's your dog walk tonight?"). Scene JSON: reels/2026-W53/reelB.json. Other hooks: 2) "POV: the first bang is in an hour and the dog knows." 3) "A reminder: walk the dog before the fireworks start." 4) "dog math: 1 early walk + curtains shut = calmer night." 5) "Send this to whoever's dog hates fireworks." **Only usable on Thu 31 Dec.**
+- Reel C (hand post, Sat 2 Jan evening, horse, bm_george, kinetic): "New year, new me. The horse: same mud." (question "First yard job of 2027?"). Other hooks: 2) "POV: your first yard day of 2027 looks exactly like 2026." 3) "horse math: 1 new year = 0 changes to the routine." 4) "Everyone: dry january. Me: drying four muddy legs." 5) "Send this to whoever's at the yard with you on the 2nd."
 
 ## Day by day (3 a day)
-| Day | 07:30 | 17:00 (slot re-test) | 20:30 |
+| Day | 07:30 | 17:00 | 20:30 |
 |---|---|---|---|
-| Mon 21 Dec | **Weather Horse Math**: today's forecast + a water fact, e.g. "horse math: mild & wet = still 3 to 4 buckets a day." (BHS 3–4 buckets/day; Blue Cross: horses drink less in winter, check water often). If frosty instead: "horse math: frost = break the ice twice a day." (RSPCA: break and remove ice) | **Hook test of reel A**, option 3 "horse math: below 5°C + wet & windy = maybe a rug." (re-run of the 117 winner as a hook test, same photos as reel A) | Weather "me, …": "me, on the shortest day: rug checks by head torch." (RSPCA: feel right next to the skin; check for rubbing) |
-| Tue 22 Dec | **Weather Horse Math**: "horse math: wet week + heels = check them daily." (RSPCA: check legs and heels every day for mud fever; let mud dry and brush off) | **Hook test of reel A**, option 2 "me, christmas eve: checking under his rug in sideways rain." | Weather, double-down on the 104 snowball structure with today's weather: "me, picking mud out of four hooves. again." (BHS: pick out feet at least once a day; check for stones, cracks, thrush) |
-| Wed 23 Dec | **Weather Horse Math** (07:30 best of Mon–Tue re-run with a new number) | **Hook test of reel B**, option 3 "dog math: 1 new puppy = 2 beds, 2 bowls, 2 rooms." (number-led; music-only) | **Hook test of reel A**, option 5 "POV: it's mild, it's wet, and he's still in his heavyweight." |
-| Thu 24 Dec | **Weather Horse Math**: "horse math: christmas eve forecast = tomorrow's rug." (RSPCA rug threshold + Rug Advisor screen) | Weather horse practical: wind and shelter (Blue Cross: shelter is extremely important in wet, windy weather; field shelter, hedges or trees) | **Hook test of reel B**, option 4 "POV: the new puppy has found the old dog's bed." |
-| Fri 25 Dec | **Weather Horse Math**: "horse math: christmas day = same routine, same checks." with that morning's weather (BHS: maintain a consistent routine; check at least twice a day) | Best of Mon–Thu 17:00, re-run with a new weather fact | Weather "me, …": "me, christmas night: last check, hand under the rug." |
-| Sat 26 Dec | **Best trial of Mon–Fri, re-run** with Boxing Day's weather and a new fact | **Hook test of reel C** as a photo reel, option 4 "me, christmas morning: mucking out in my new jumper." (BHS: consistent routine) | **Hook test of reel C**, option 2 "horse math: 1 christmas morning = 2 haynets before 1 present" (BHS: forage ~2% of bodyweight a day) |
-| Sun 27 Dec | **Weather Horse Math** with the week-ahead forecast, NYE in mind: "horse math: 4 days to new year = check the fences." (BHS firework safety: secure fencing and stabling) | 17:00 slot verdict: if 17:00 beat 07:30 and 20:30 Mon–Sat, another weather Horse Math at 17:00; if not, move this slot to 18:30 | Best 20:30 of the week, re-run with a new fact |
+| Mon 28 Dec | **Weather Horse Math, water**: e.g. "horse math: wet monday = still 3 to 4 buckets a day." (BHS: horses may drink less in cold weather; check water at least twice a day) | **Re-run of a winner with today's weather**: rebuild the 21 Dec "hay away from the gate" (103) with today's forecast in the hook, e.g. "me, monday: moving the hay away from the gate again." (BHS winter care: hay and water away from gateways) | Weather "me, …": "me, monday night: checking four legs for mud fever." (BHS: check legs daily; somewhere dry to stand) |
+| Tue 29 Dec | **Hook test of reel A**, option 2 "me, tuesday: topping up haynets before the cold comes in." (same photos, BHS facts, hay-haylage screen, bm_fable, question) | Weather Horse Math, hooves: "horse math: wet field + 4 hooves = pick out daily." (BHS: pick out at least once a day; thrush risk in wet winters) | **Hook test of reel A**, option 3 "POV: the grass has given up for the winter." (same body as reel A) |
+| Wed 30 Dec | **Weather Horse Math, the change**: "horse math: wind turns north = check the water twice." (BHS: check troughs, buckets and drinkers at least twice a day for ice) | Hook test of reel A, option 4 "A reminder that winter grass isn't dinner." (new PSA hook style from @emtheequinevet 10.8x; same body as reel A) | NEW "POV: the first cold night of the new year's coming." + BHS: add warm water to buckets in very cold weather; horses may drink less when water is very cold |
+| Thu 31 Dec (NYE) | Weather Horse Math with NYE: "horse math: cold new year's eve = fences checked by daylight." (BHS firework safety: check fencing and stabling are secure; check local notices) | **Hook test of reel B**, option 2 "POV: the first bang is in an hour and the dog knows." (same PDSA facts and photos, bf_emma, question) (dog 1 of 2) | "me, new year's eve: one last check before midnight." (BHS: keep his normal routine; lights and music on to muffle bangs) |
+| Fri 1 Jan | **"horse math: 1 new year = the same 2 checks a day."** (BHS: check at least twice a day; appetite, water, droppings) + today's weather | Weather "me, …": "me, new year's day: breaking the ice before the kettle." (only if frosty; otherwise "me, new year's day: same haynets, same mud." + BHS forage 1.5%) | Double down on the week's best 07:30 so far (same structure, new non-rug fact, today's weather) |
+| Sat 2 Jan | Weather Horse Math, mud: "horse math: cold + muddy gateway = hay moved again." (BHS: hay and water away from gateways) | **Hook test of reel C** as a PHOTO reel, option 4 "Everyone: dry january. Me: drying four muddy legs." (BHS: check legs daily for mud fever; avoid washing legs, dry with a clean towel) | Hook test of reel C as a PHOTO reel, option 2 "POV: your first yard day of 2027 looks exactly like 2026." (same body as 17:00) |
+| Sun 3 Jan | Re-run of the week's best trial with today's weather and a new non-rug fact | Weather "me, sunday: …" + twice-daily checks fact (BHS) | Dog trial (2 of 2) only if Thu's dog hook test beat 14; otherwise a horse "me, sunday night: last check…" with a water fact |
 
 ## Angles to avoid this week
-- Word-for-word repeats of this week's main posts (reel A rug check, reel B puppy, reel C Christmas morning, the fireworks carousel, the "one horse, one year" carousel, the time-breakdown experiment, the memes, the AgentOpus video), except the planned hook tests.
-- London Horse Show and other event tie-ins, Christmas cat and dog jokes, turkey, mince pies, advent calendars, the 10:00 and 12:00 slots, cuts under 18 s, green kinetic text.
+- Any rug hook or rug fact (until Sun 10 Jan). Christmas, Boxing Day and "christmas morning" hooks. London Show / event tie-ins. Cat trials. Engagement bait ("comment YES").
+- NYE hooks after Thu 31 Dec; "new year's day" hooks after Fri 1 Jan.
 
-## UK dates and trends this week
-- Met Office (15 Dec deep dive): Christmas leaning milder, possibly with rain; widespread white Christmas unlikely; colder scenario not ruled out. Check each morning.
-- Mon 21 Dec: shortest day (winter solstice); last day of the London International Horse Show.
-- Thu 24 Christmas Eve, Fri 25 Christmas Day, Sat 26 Boxing Day. New Year's Eve fireworks Thu 31 Dec (next week): BHS/RSPCA prep advice is in this week's weekly carousel.
+## UK dates and trends in the week
+- Thu 31 Dec: New Year's Eve fireworks (BHS firework safety; PDSA: walk dogs early in the evening, curtains shut, TV on, a den).
+- Fri 1 Jan: New Year's Day; the January monthly prize draw opens (the prize draw post goes out at 10:00, not a trial topic).
+- From about Wed 30 Dec: cooler northerly winds and showers (Met Office via britbrief, 25 Dec); hill snow possible in the north.
+- Patterns from this week's vidIQ search: "A reminder that…" seasonal PSA over one routine shot (@emtheequinevet 10.8x https://www.instagram.com/reel/DhXaEF2hmtG ), cold-weather practical help (@georgiaellieequestrian 7.6x "4 pole exercises for when your arena is frozen" https://www.instagram.com/reel/Dg27DOitSBb ).
 
-## How to judge (next Sunday)
-Views, skip rate, average watch time, likes/shares/saves vs the IG reel median (138, skip ~42%) and last week's trial median (11). Specifically: weather-led vs non-weather trials; 17:00 vs 07:30 and 20:30; hook tests vs main reels A (Tue 18:00) and B (Thu 18:00); Christmas Eve/Day/Boxing Day numbers flagged separately.
+## Share to followers (owner, from the reel in the Instagram app)
+- "horse math: wet & windy = hay away from the gate" (103) https://www.instagram.com/reel/DhM8jWhtnJy/
+- "me, picking mud out of four hooves. again." (51) https://www.instagram.com/reel/DhQ6qR5itX8/

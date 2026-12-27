@@ -1,0 +1,64 @@
+{
+ "stories": [
+  {
+   "type": "app",
+   "screen": "hay-haylage",
+   "title": "How much hay today?",
+   "body": "Set his hours out and how much grass there is, and see the hay he needs, split morning and evening."
+  },
+  {
+   "type": "question",
+   "photo": "cat-winter/c5a73bfa-d60b-44a7-b79e-4724ff275a43.jpg",
+   "focus": 0.4,
+   "focus_x": 0.5,
+   "kicker": "Settle this",
+   "question": "New Year's Eve: party or pyjamas?",
+   "sticker": "poll",
+   "tiktok_prompt": "Comment: Party, or Pyjamas"
+  },
+  {
+   "type": "tip",
+   "photo": "puppy/88ce7844-3d01-4b70-bd5b-3c2969db67ee.jpg",
+   "focus": 0.45,
+   "focus_x": 0.5,
+   "label": "Fireworks tonight",
+   "title": "Walk before the bangs",
+   "body": "PDSA: walk your dog early in the evening, before the fireworks start. Then curtains shut, TV on."
+  },
+  {
+   "type": "question",
+   "photo": "horse-field/5210b744-ab2a-4202-b837-721acfeb454e.jpg",
+   "focus": 0.35,
+   "focus_x": 0.5,
+   "kicker": "Rate yourself",
+   "question": "How ready is your yard for the cold snap?",
+   "sticker": "slider",
+   "tiktok_prompt": "Rate your yard out of 10 in the comments"
+  },
+  {
+   "type": "tip",
+   "photo": "farrier/farrier-4VWoFIHnlLc.jpg",
+   "focus": 0.4,
+   "focus_x": 0.5,
+   "label": "From today's post",
+   "title": "Farrier: every 6 weeks",
+   "body": "RSPCA: around every six weeks, even if unshod. Put the next date in today."
+  },
+  {
+   "type": "question",
+   "photo": "horse-stable/4c0f5587-cd29-4004-b98b-0994767b6a83.jpg",
+   "focus": 0.75,
+   "focus_x": 0.5,
+   "kicker": "Share your wisdom",
+   "question": "What's your best winter yard hack?",
+   "sticker": "question",
+   "tiktok_prompt": "Tell us your winter yard hack in the comments"
+  },
+  {
+   "type": "app",
+   "screen": "money",
+   "title": "Where did 2026's money go?",
+   "body": "See each animal's logged spend in one total, from the farrier and physio to the dentist and vaccinations."
+  }
+ ]
+}

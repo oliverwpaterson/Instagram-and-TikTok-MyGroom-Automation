@@ -1,0 +1,6 @@
+{"tag": "dog care", "voice": "bf_emma", "scenes": [
+ [3.2, "photohook", ["me, new year's", "eve: dog walk", "done by 4pm."], {"photo": "dog-walk.jpg", "focus": 0.45, "label": "New Year's Eve", "vo": "Me, on New Year's Eve... dog walk done by four in the afternoon.", "speed": 1.0}],
+ [4.6, "phototip", [1, 2, "Walk before the bangs", "PDSA: walk your dog early in the evening, before the fireworks start."], {"photo": "dog-road.jpg", "focus": 0.5, "source": "Advice: PDSA (pets and fireworks)", "vo": "The PDSA says walk your dog early in the evening, before the fireworks start.", "speed": 1.0}],
+ [4.8, "phototip", [2, 2, "Curtains shut, TV on", "PDSA: close the curtains, put the TV on, and make a den they can hide in if they want."], {"photo": "dog-chin.jpg", "focus": 0.5, "source": "Advice: PDSA (pets and fireworks)", "vo": "Then shut the curtains, pop the telly on to drown out the bangs... and make them a den to hide in, if they want it.", "speed": 1.0}],
+ [5.8, "cta", ["Your turn:", "What time's your dog walk tonight?", "Tell us in the", "comments below"], {"vo": "So, what time's your dog walk tonight? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
