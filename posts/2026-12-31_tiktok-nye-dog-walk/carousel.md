@@ -1,4 +1,4 @@
-# Reel B's TikTok version: NYE fireworks: 3 dog rules — Thu 31 Dec 2026, 18:00 (TikTok only)
+# Reel B's TikTok version: NYE fireworks: 3 dog rules — Thu 31 Dec 2026, 17:00 (TikTok only)
 TikTok rule 9 (reels as photo carousels). Dog post 1 of 2 this week (cap: two). PDSA https://pdsa.org.uk/what-we-do/blog/prep-your-pet-for-new-year-s-eve . Slides: cover (dog-walk/8da705b6…), Walk before the bangs (dog-winter/77504c3b…), Curtains shut, TV on (dog-face/dog-uKtvYMGe8ls.jpg), A den, and no solo trips (dog-winter/d62a519d…), end "Send this to a dog owner tonight" / What time's your dog walk tonight?
 - TikTok title: NYE fireworks: 3 PDSA dog rules 🎆 What time's your dog walk tonight? #dogtok
 - TikTok description: New Year's Eve with a dog who hates fireworks? PDSA: walk early in the evening before the fireworks start, curtains shut and TV on, a den to hide in, and try not to let them out alone after dark. Send this to a dog owner before tonight 🐾 Free app: link in bio 📲 #dogtok #dogsoftiktok #dogsofuk #fireworks

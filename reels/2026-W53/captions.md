@@ -71,7 +71,7 @@ Haylage or hay at your yard? 👇
 
 ---
 
-## Reel B: me, New Year's Eve: dog walk done by 4pm (dog, photo reel) — Thu 31 Dec, 18:00 · IG reel; TikTok photo-carousel version (posts/2026-12-31_tiktok-nye-dog-walk/) at 18:00
+## Reel B: me, New Year's Eve: dog walk done by 4pm (dog, photo reel) — Thu 31 Dec, **17:00** (moved from 18:00 so the "walk early in the evening" tip lands before people head out; Thu IG best-time 17:00 = 4,697 vs 18:00 = 5,078) · IG reel; TikTok photo-carousel version (posts/2026-12-31_tiktok-nye-dog-walk/) at 17:00
 - File: 2026-12-31_nye-dog-walk_B_voice_music.mp4 (21.2 s, 4 scenes) · Voice: bf_emma · Tone: first-person / relatable + PDSA tips · Format: real-photo reel (no screen: no dog screen fits fireworks) · Length: 21 s
 - Pattern: NYE fireworks fear, first person (@milathegirlydoodle 3.4x https://www.instagram.com/reel/DhRU7ZlTu-v ; @im.deeeno 48.4x https://www.tiktok.com/@im.deeeno/video/7722126632021921076 ), told as calm, positive steps; the day itself (last week's Christmas Day trials 110/79/66).
 - Hook options: 1) "me, new year's eve: dog walk done by 4pm." **(winner: first person, the day it posts)** 2) "POV: the first bang is in an hour and the dog knows." 3) "A reminder: walk the dog before the fireworks start." 4) "dog math: 1 early walk + curtains shut = calmer night." 5) "Send this to whoever's dog hates fireworks."
