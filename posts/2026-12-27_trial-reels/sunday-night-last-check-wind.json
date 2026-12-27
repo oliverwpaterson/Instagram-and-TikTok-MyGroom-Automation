@@ -1,0 +1,7 @@
+{"tag": "horse care", "voice": "bf_emma", "scenes": [
+ [3.6, "photohook", ["me, sunday", "night: last", "check in the", "wind again."], {"photo": "horse-stable-e4602385-09be-4c59-ae7f-831a2f3fccee.jpg", "focus": 0.5, "vo": "Me, on Sunday night... last check, in the wind again.", "speed": 1.0}],
+ [5.6, "phototip", [1, 2, "Shelter from the wind.", "Blue Cross: make sure he has shelter at all times, even trees or hedges."], {"photo": "horse-field-5c31a093-3580-4e37-b844-b6a8c1067634.jpg", "focus": 0.5, "source": "Advice: Blue Cross (wet weather)", "vo": "First, shelter. Blue Cross says make sure he can get out of the weather at all times... and trees and hedges count.", "speed": 1.0}],
+ [5.4, "phototip", [2, 2, "Then the rug.", "BHS: check the fit regularly, and look for rubbing or trapped moisture."], {"photo": "horse-rug-rug-I_1odt9Ej_Y.jpg", "focus": 0.5, "source": "Advice: BHS (winter care)", "vo": "Then the rug. The BHS says check the fit regularly... and look for rubbing, or moisture trapped underneath.", "speed": 1.0}],
+ [4.2, "screen", ["Hay for his weight:", "Morning + evening haynets", "hay-haylage"], {"vo": "And MyGroom's hay calculator works out his hay for the day, split into morning and evening nets.", "speed": 1.0}],
+ [6.0, "cta", ["Your turn:", "What time's your last check tonight?", "Tell us in the", "comments below"], {"vo": "So, what time's your last check tonight? Tell us in the comments. And MyGroom's free, link in bio.", "speed": 1.0}]
+]}
