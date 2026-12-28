@@ -1,0 +1,84 @@
+{
+ "tag": "horse math",
+ "voice": "bm_george",
+ "scenes": [
+  [
+   3.6,
+   "photohook",
+   [
+    "horse math:",
+    "bank holiday +",
+    "500 kg horse",
+    "= 50 litres."
+   ],
+   {
+    "photo": "horse-field-47840dba-00c9-4c36-ae06-5fc60382737c.jpg",
+    "focus": 0.5,
+    "label": "Horse Math",
+    "vo": "Horse Math. Showery bank holiday, plus a five hundred kilo horse... equals fifty litres.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "phototip",
+   [
+    1,
+    2,
+    "About 10 litres per 100 kg.",
+    "RSPCA: around 10 litres per 100 kg of body weight a day, so about 50 for a 500 kg horse."
+   ],
+   {
+    "photo": "horse-hay-52467619-9b51-4691-abad-cd0416978b0c.jpg",
+    "focus": 0.5,
+    "source": "Advice: RSPCA (horses in winter)",
+    "vo": "The RSPCA says around ten litres per hundred kilos, a day. So about fifty for a five hundred kilo horse.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "phototip",
+   [
+    2,
+    2,
+    "Check it twice a day.",
+    "BHS: check troughs, buckets and automatic drinkers at least twice a day. Horses may drink less when it's cold."
+   ],
+   {
+    "photo": "horse-stable-4a5217b2-2964-447a-89b6-dcc28dc8a629.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (winter care)",
+    "vo": "And the BHS says check the water at least twice a day. Horses can drink less when it's cold.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "screen",
+   [
+    "Not sure what he weighs?",
+    "Track his weight",
+    "weight"
+   ],
+   {
+    "vo": "Not sure what he weighs? MyGroom tracks his weight.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "How many buckets does yours get through?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, how many buckets does yours get through? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
