@@ -22,3 +22,5 @@ Checks: cover, tips, screen, cta and last frames viewed for all three (hook whol
 | 27 Dec 18:32 trial "horse math: mild sunday + cold new year = plan the rugs" | 10 | 80.0 | 2.4 |
 | 27 Dec 20:31 trial "me, sunday night: last check in the wind again" | 28 | 85.2 | 1.5 |
 No breakout (threshold 500, or 3x median = 414). All three 27 Dec trials published (no ERROR). Rug hook (18:30) lowest again.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 489399993, 17:00 id 489400000, 20:30 id 489400010.
