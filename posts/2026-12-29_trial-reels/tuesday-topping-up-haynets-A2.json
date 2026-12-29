@@ -1,0 +1,83 @@
+{
+ "tag": "horse care",
+ "voice": "bm_fable",
+ "scenes": [
+  [
+   3.6,
+   "photohook",
+   [
+    "me, tuesday:",
+    "topping up",
+    "haynets before",
+    "the cold hits."
+   ],
+   {
+    "photo": "horse-hay-52467619-9b51-4691-abad-cd0416978b0c.jpg",
+    "focus": 0.5,
+    "vo": "Me, on Tuesday... topping up the haynets before the cold hits.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.8,
+   "phototip",
+   [
+    1,
+    2,
+    "Winter grass is thin",
+    "BHS: winter grass can be lower in value. If grass is limited, extra hay may be needed."
+   ],
+   {
+    "photo": "horse-field-5a026897-8e6a-451b-b7ab-200e4a02733c.jpg",
+    "focus": 0.55,
+    "source": "Advice: BHS (winter care)",
+    "vo": "The BHS says winter grass can be lower in nutritional value... so if there's not much of it, he may need extra hay.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.8,
+   "phototip",
+   [
+    2,
+    2,
+    "Never under 1.5%",
+    "BHS: forage no less than 1.5% of bodyweight a day. 2% is about 10 kg for a 500 kg horse."
+   ],
+   {
+    "photo": "horse-hay-5d81cc90-148a-4505-be6b-37912949ca95.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (feeding horses)",
+    "vo": "And forage shouldn't drop below one and a half percent of his bodyweight a day. Two percent's about ten kilos for a five hundred kilo horse.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.4,
+   "screen",
+   [
+    "How much hay today?",
+    "Hours out + grass level",
+    "hay-haylage"
+   ],
+   {
+    "vo": "MyGroom's hay calculator works it out, and it always leaves hay for the hours he's off the grass.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "cta",
+   [
+    "Your turn:",
+    "Haylage or hay at your yard?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, haylage or hay at your yard? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

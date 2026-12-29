@@ -1,0 +1,84 @@
+{
+ "tag": "horse care",
+ "voice": "bm_lewis",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "horse math:",
+    "wet field",
+    "+ 4 hooves",
+    "= pick out daily."
+   ],
+   {
+    "photo": "horse-winter-e5b37dda-ee77-427f-9179-c8b3a906058f.jpg",
+    "focus": 0.5,
+    "label": "Horse Math",
+    "vo": "Horse Math, for a wet, windy Tuesday... a wet field, plus four hooves, means picking out every day.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    1,
+    2,
+    "At least once a day.",
+    "BHS: pick out feet at least once a day. It clears stones and helps stop thrush building up."
+   ],
+   {
+    "photo": "farrier-farrier-4VWoFIHnlLc.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (winter hoof care)",
+    "vo": "The BHS says pick his feet out at least once a day... it clears out stones, and helps stop the bacteria that cause thrush.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Somewhere dry to stand.",
+    "BHS: give hard standing out of the mud, or bring him in for a while, so hooves can dry out."
+   ],
+   {
+    "photo": "horse-stable-e4602385-09be-4c59-ae7f-831a2f3fccee.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (winter hoof care)",
+    "vo": "And give him somewhere dry to stand, out of the mud, or bring him in for a bit, so his hooves can dry out.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "screen",
+   [
+    "Vet, farrier, dentist:",
+    "Care dates in one place",
+    "health-care"
+   ],
+   {
+    "vo": "MyGroom keeps his farrier and vet dates in one place, with what's due next.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "Shod or barefoot this winter?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, shod or barefoot this winter? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
