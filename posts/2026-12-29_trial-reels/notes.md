@@ -23,3 +23,5 @@ Checks: cover, tips, screen (fully shown), cta and last frames viewed for all th
 | 28 Dec 20:33 trial "me, monday night: checking four legs for mud fever" | 11 | 63.6 | 1.8 |
 | 27 Dec 20:31 trial "me, sunday night: last check in the wind again" (update) | 33 | 80.6 | 1.8 |
 No breakout (threshold 500, or 3x median = 414). All three 28 Dec trials published (no ERROR). 07:30 Horse Math top again.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 491511850, 17:00 id 491511881, 20:30 id 491511899.
