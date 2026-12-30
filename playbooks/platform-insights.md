@@ -1,5 +1,7 @@
 # What works on each platform (MyGroom, from our own Metricool data)
 
+> **Owner, 30 Dec 2026: posts now follow playbooks/content-direction.md** (problem → solution for one feature, aimed at women about 21–50, "free for one animal, Pro £1.99 a month: less than a coffee"). Where this file suggests a different default format or tone, content-direction.md wins; the data below still guides hooks, length, times and hashtags.
+
 Built 25 Nov 2026 from the last 30 days of posts (26 Oct – 25 Nov 2026) at the owner's request, so each platform gets content customised to what works there. Small accounts and small samples: treat these as working rules, and update this file when the weekly analysis shows something different. Numbers are Metricool views per post (Instagram reels: IGRE23; Instagram feed: IGPO28; TikTok: TKPO07).
 
 ## Instagram (@mygroomltd)
