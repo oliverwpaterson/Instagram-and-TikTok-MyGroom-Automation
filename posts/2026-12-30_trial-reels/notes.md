@@ -16,7 +16,7 @@ Hook test A4: same photos as the 29 Dec A2/A3 hook tests (reel A's own photos ar
 
 Checks: cover, both tips, screen (fully shown), cta and last frames viewed for all three (hook whole on frame one, cta question whole, "Free download: link in bio" on the last frame). Hook lines measured with InterDisplay-Black 112: widest "the water twice." 881, "A reminder that" 852, "night's coming." 836 (all under 900). volumedetect max -1.0 / -1.0 / -1.2 dB; mean -19.4 (water), -22.9 (A4), -20.2 (cold night).
 
-## Quick look back (Metricool IGRE23 views / IGRE30 skip % / IGRE24 avg watch s, pulled Wed 30 Dec ~06:50)
+## Quick look back (Metricool IGRE23 views / IGRE30 skip % / IGRE24 avg watch s, pulled Wed 30 Dec ~06:20)
 | Post | Views | Skip % | Avg watch |
 |---|---|---|---|
 | 29 Dec 07:31 trial A2 "me, tuesday: topping up haynets before the cold hits" | 11 | 72.7 | 2.4 |
@@ -27,3 +27,5 @@ Checks: cover, both tips, screen (fully shown), cta and last frames viewed for a
 | 28 Dec 17:09 trial hay gate (update) | 6 | 50.0 | 5.6 |
 | 28 Dec 07:31 trial water Horse Math (update) | 73 | 72.5 | 4.9 |
 No breakout (threshold 500, or 3x median = 414). All three 29 Dec trials published (no ERROR). Hook tests of reel A all low (5–11), main reel 8.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 493558836, 17:00 id 493558848, 20:30 id 493558866.
