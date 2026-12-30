@@ -1,0 +1,84 @@
+{
+ "tag": "horse care",
+ "voice": "bm_daniel",
+ "scenes": [
+  [
+   3.6,
+   "photohook",
+   [
+    "horse math:",
+    "wind turns",
+    "north = check",
+    "the water twice."
+   ],
+   {
+    "photo": "horse-winter-6636f908-8826-4f06-97de-4651e3792444.jpg",
+    "focus": 0.5,
+    "label": "Horse Math",
+    "vo": "Horse Math, for a cold Wednesday... the wind turns north, so the water gets checked twice.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "phototip",
+   [
+    1,
+    2,
+    "At least twice a day.",
+    "BHS: check troughs, buckets and automatic drinkers at least twice a day for ice."
+   ],
+   {
+    "photo": "horse-stable-e4602385-09be-4c59-ae7f-831a2f3fccee.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (winter care)",
+    "vo": "The BHS says check troughs, buckets and automatic drinkers for ice at least twice a day.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "phototip",
+   [
+    2,
+    2,
+    "Keep a spare supply.",
+    "BHS: keep an emergency supply of fresh water in case pipes or taps freeze."
+   ],
+   {
+    "photo": "horse-hay-52467619-9b51-4691-abad-cd0416978b0c.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (winter care)",
+    "vo": "And keep a spare supply of fresh water handy, in case the pipes or taps freeze.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "screen",
+   [
+    "Water done. Hay next:",
+    "Hours out + grass level",
+    "hay-haylage"
+   ],
+   {
+    "vo": "Then the hay. MyGroom's hay calculator works it out from his hours out and the grass.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "Trough or buckets at your yard?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, trough or buckets at your yard? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

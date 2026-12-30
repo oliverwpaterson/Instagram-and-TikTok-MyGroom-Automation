@@ -1,0 +1,83 @@
+{
+ "tag": "horse care",
+ "voice": "bf_isabella",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "POV:",
+    "the first",
+    "proper cold",
+    "night's coming."
+   ],
+   {
+    "photo": "horse-winter-e5b37dda-ee77-427f-9179-c8b3a906058f.jpg",
+    "focus": 0.5,
+    "vo": "P O V... the first proper cold night's coming.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "phototip",
+   [
+    1,
+    2,
+    "A splash of warm water.",
+    "BHS: consider adding warm water to buckets when it's very cold. Horses may drink less."
+   ],
+   {
+    "photo": "horse-stable-4a5217b2-2964-447a-89b6-dcc28dc8a629.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (winter care)",
+    "vo": "The BHS says horses may drink less when the water's very cold... so think about adding a bit of warm water to the buckets.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.8,
+   "phototip",
+   [
+    2,
+    2,
+    "Hay is his heater.",
+    "BHS: forage is a horse's natural heating system. Breaking down fibre makes heat."
+   ],
+   {
+    "photo": "horse-hay-5d81cc90-148a-4505-be6b-37912949ca95.jpg",
+    "focus": 0.5,
+    "source": "Advice: BHS (winter care)",
+    "vo": "And hay's his own central heating. The BHS says breaking down fibre makes heat, which helps him stay warm.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.2,
+   "screen",
+   [
+    "Stocked up for the cold?",
+    "Days left in each tub",
+    "supplements"
+   ],
+   {
+    "vo": "Before the cold sets in, MyGroom shows how many days are left in each feed and supplement tub.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "Warm water in the buckets tonight?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, warm water in the buckets tonight? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
