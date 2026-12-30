@@ -1,5 +1,30 @@
 # What works on each platform (MyGroom, from our own Metricool data)
 
+## OWNER DIRECTION, 30 Dec 2026: problem, then MyGroom's solution, for women 21–50 (overrides older tone rules where they clash)
+The owner: "I want to change post to more about how each feature can help someone, talk about the problem then the solution with mygroom. I want this targeted at middle age women. 21-50 year olds and how for less than a coffee my groom can help. I am feeling the post currently aren't getting traction."
+- **Audience:** women aged 21–50 who look after a horse, dog or cat alongside a job, a family and a busy week (working mums, livery and DIY owners, sharers, dog and cat owners). Write the problem from HER day: the 6am yard run before work, the school run, the yard group chat, the farrier text she forgot to answer, the jab date she can't remember, the feed shop trip where something gets left behind. Warm, practical, lightly funny, never patronising, never about age or looks.
+- **Every reel, carousel, meme caption and AgentOpus script runs: PROBLEM → MYGROOM FEATURE THAT SOLVES IT → PRICE.**
+  1. Hook = the problem, in her words, readable on frame one / the cover ("Juggling the farrier, the kids and a full-time job?", "me, at the feed shop, forgetting the one thing I came for").
+  2. Solution = ONE named feature from playbooks/mygroom-features.md and exactly what it does for her (real screenshot where one exists; otherwise text/voiceover only, never a mocked screen).
+  3. Price line: **"Free to start. Pro is £1.99 a month: less than a coffee ☕"** (Pro price from mygroom.co.uk/pricing, checked 30 Dec 2026). Spoken version: "It's free to start, and Pro's less than a coffee a month." Put it after the solution and before the comment question.
+- **Problem → feature map** (use these, rotate through them week by week, one feature per piece):
+  | Her problem | MyGroom feature (allowed claim) |
+  |---|---|
+  | "When was his last farrier / jab / worming / dentist?" | Care dates in one place with what's due next (health-care screen) + reminders for anything with a due date, with as many days' notice as she likes |
+  | "Which rug tonight? It's 3°C at six and 12°C by lunch" | Rug Advisor: day and night rug + 7-day outlook (rug-advisor / rug-outlook screens); runs hot or cold, own rug rules, "feels like" breakdown |
+  | "The sharer / the kids are doing the evening feed. What's he wearing, did anyone check?" | Shared Access + "What's on now" (record which rug is on so helpers can check) |
+  | "Ran out of supplement on a Sunday night" | Feed and supplement stock with days left in each tub (supplements screen) |
+  | "Got to the feed shop and forgot the one thing" | Shopping list (from a real user's feedback) |
+  | "How much hay now the grass has gone?" | Hay calculator, always leaves hay for the hours off grass (hay-haylage screen) |
+  | "Where does all the money go?" | Spend tracking per animal (money screen) |
+  | "New puppy / recall is chaos" | New puppy guide and dog recall plan (puppy-guide, recall-training screens) |
+  | "Rabbit, guinea pig, the kids' pets too" | Other animals with care, medications, documents and food |
+  | "Is she actually progressing?" | Training goals and session log; sharer sees what's been worked on |
+- **Keep what the data says works:** this week's weather or the day itself in the hook (IG rule 1g), first-person "me, …" / "POV:" lines, one real welfare fact where it helps (BHS/RSPCA/PDSA/Blue Cross), a send-to line, an easy comment question. The difference now: the second half of every piece is the MyGroom fix, not just the fact.
+- **Not salesy:** problem first, feature second, never a feature list, no "download now!!" shouting, no fake reviews or invented users. Never imply Pro is needed for welfare. **Never put the price line on the monthly prize draw post** (it must not suggest paying improves the odds).
+- **Targeting:** organic posts can't be age-targeted; the audience is reached through the problems, wording, photos and hashtags we choose. If the owner wants true 21–50 female targeting, that needs a paid boost or ad set.
+- **Measure it:** from W1 2027, label every piece "problem→solution: <feature>" in its notes, and in STEP 1a compare problem→solution posts against the pre-30 Dec medians (IG main reels 14, IG trials 20, IG feed 23, TikTok photos 255.5). Two weeks below those medians: tell the owner plainly and suggest adjusting (e.g. stronger problem hooks, fewer price mentions), rather than quietly dropping the direction.
+
 > **Owner, 30 Dec 2026: posts now follow playbooks/content-direction.md** (problem → solution for one feature, aimed at women about 21–50, "free for one animal, Pro £1.99 a month: less than a coffee"). Where this file suggests a different default format or tone, content-direction.md wins; the data below still guides hooks, length, times and hashtags.
 
 Built 25 Nov 2026 from the last 30 days of posts (26 Oct – 25 Nov 2026) at the owner's request, so each platform gets content customised to what works there. Small accounts and small samples: treat these as working rules, and update this file when the weekly analysis shows something different. Numbers are Metricool views per post (Instagram reels: IGRE23; Instagram feed: IGPO28; TikTok: TKPO07).

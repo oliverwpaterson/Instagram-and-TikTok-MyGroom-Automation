@@ -13,6 +13,7 @@ Source: the owner's "MyGroom November 2026 Release Notes" (https://claude.ai/art
 - Hay and haylage calculator (hay-haylage screen). Rug Advisor with day/night rug and a 7-day outlook (rug-advisor, rug-outlook screens).
 - Spend tracking per animal (money screen). Weight tracking (weight screen). New puppy guide and dog recall plan (puppy-guide, recall-training screens).
 - Free forever for one animal; download link mygroom.co.uk/start.
+- **Price (checked 30 Dec 2026 on mygroom.co.uk/pricing and the site pages):** Pro is **£1.99 a month in the UK** (unlimited animals, up to 4 invited viewers, automatic prize-draw entry). Posts may say "Free to start. Pro is £1.99 a month: less than a coffee" (owner, 30 Dec 2026). Note: the site says "free forever for one horse, one dog and one cat" in some places and "free forever for one animal" in others; until the owner confirms, posts say "free to start" and don't state the free allowance.
 
 ## New in November 2026
 - **10 languages:** English, Danish, Dutch, French, German, Italian, Polish, Romanian, Spanish and Swedish. Pick yours in Profile, or set your country and the app suggests it.
