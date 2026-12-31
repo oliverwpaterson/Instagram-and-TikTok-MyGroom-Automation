@@ -24,3 +24,16 @@ breed-zangersheide | Zangersheide horse | 4
 breed-swedish-warmblood | Swedish warmblood horse | 4
 breed-trakehner | Trakehner horse | 4
 breed-dutch-warmblood | Dutch warmblood | 4
+# added 31 Dec 2026 (owner: photos are going stale) — yard life and home life for women 21-50 with horses, dogs and cats
+horse-mud | horse mud field winter | 8
+horse-frost | horse frost morning | 8
+horse-hay | horse haynet | 6
+horse-stable | horse looking over stable door | 8
+horse-rug | horse turnout rug winter | 8
+horse-grooming | horse grooming brush | 6
+horse-field | pony field england | 8
+dog-walk | dog walk countryside | 8
+dog-indoor | dog sofa home | 8
+dog-mud | muddy dog | 6
+cat-indoor | cat sofa home | 8
+cat | cat garden | 6

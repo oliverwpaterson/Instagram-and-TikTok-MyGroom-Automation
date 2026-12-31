@@ -27,7 +27,7 @@
    1200
   ],
   "source": "wikimedia",
-  "title": "File:2011.09.17.113926 Cats window Place de l\u00c9tolie Obernai.jpg"
+  "title": "File:2011.09.17.113926 Cats window Place de lÉtolie Obernai.jpg"
  },
  "cat-winter/c5a73bfa-d60b-44a7-b79e-4724ff275a43.jpg": {
   "approved": true,
@@ -42,7 +42,7 @@
    1200
   ],
   "source": "wikimedia",
-  "title": "File:2014.06.21.115327 Cat window Herrenstra\u00dfe M\u00fcnstermaifeld.jpg"
+  "title": "File:2014.06.21.115327 Cat window Herrenstraße Münstermaifeld.jpg"
  },
  "cat-winter/d5366f0a-34c1-406a-86a1-8d5b4ff6e196.jpg": {
   "approved": true,
@@ -57,7 +57,7 @@
    1200
   ],
   "source": "wikimedia",
-  "title": "File:2014.06.21.115338 Cat window Herrenstra\u00dfe M\u00fcnstermaifeld.jpg"
+  "title": "File:2014.06.21.115338 Cat window Herrenstraße Münstermaifeld.jpg"
  },
  "cat/a350fca7-4405-402b-9e51-fbf2b86a10ce.jpg": {
   "approved": true,
@@ -166,7 +166,7 @@
  },
  "farrier/farrier-4VWoFIHnlLc.jpg": {
   "approved": true,
-  "creator": "Vin\u00edcius Costa",
+  "creator": "Vinícius Costa",
   "folder": "farrier",
   "license": "unsplash",
   "license_version": "Unsplash License",
@@ -526,7 +526,7 @@
  },
  "puppy/88ce7844-3d01-4b70-bd5b-3c2969db67ee.jpg": {
   "approved": true,
-  "creator": "Olga Fu\u010d\u00edkov\u00e1",
+  "creator": "Olga Fučíková",
   "folder": "puppy",
   "license": "cc0",
   "license_version": "1.0",
@@ -538,5 +538,662 @@
   ],
   "source": "wikimedia",
   "title": "Staffordshire-bull-terrier-puppy-fawn-2166763"
+ },
+ "cat-winter/660ec031-6ea0-4500-b94a-5ab68f779065.jpg": {
+  "creator": "El Stadnik",
+  "folder": "cat-winter",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://wordpress.org/photos/photo/85262532c1/",
+  "query": "cat window",
+  "size": [
+   1800,
+   1060
+  ],
+  "source": "wordpress",
+  "title": "A cat sitting at the window",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "cat/04c2de2a-122d-4a73-be70-da205665d866.jpg": {
+  "creator": "Travel Photographer",
+  "folder": "cat",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://stocksnap.io/photo/animal-face-CCJR0SZT7E",
+  "query": "cat portrait",
+  "size": [
+   960,
+   1440
+  ],
+  "source": "stocksnap",
+  "title": "Animal Face",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "cat/3beb02ae-5993-4793-8fe9-7c0a6fcd427b.jpg": {
+  "creator": null,
+  "folder": "cat",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://www.rawpixel.com/image/6067379/free-public-domain-cc0-photo",
+  "query": "cat portrait",
+  "size": [
+   955,
+   1024
+  ],
+  "source": "rawpixel",
+  "title": null,
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "cat/400ec7eb-65b6-458c-aa35-beadae634dad.jpg": {
+  "creator": null,
+  "folder": "cat",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://www.rawpixel.com/image/6067840/free-public-domain-cc0-photo",
+  "query": "cat portrait",
+  "size": [
+   1024,
+   1024
+  ],
+  "source": "rawpixel",
+  "title": null,
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "cat/452c843b-dee0-4a09-b9cf-a2d60532f32e.jpg": {
+  "creator": "Travel Photographer",
+  "folder": "cat",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://stocksnap.io/photo/animal-face-HLCZ3XXNUG",
+  "query": "cat portrait",
+  "size": [
+   960,
+   1440
+  ],
+  "source": "stocksnap",
+  "title": "Animal Face",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "cat/56e87340-e950-4ab4-8f03-8dcddd0672d9.jpg": {
+  "creator": "Travel Photographer",
+  "folder": "cat",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://stocksnap.io/photo/animal-face-FSFNTYVLHH",
+  "query": "cat portrait",
+  "size": [
+   960,
+   1440
+  ],
+  "source": "stocksnap",
+  "title": "Animal Face",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "cat/b9ed4d92-a0d9-48c5-9378-adf06c60a654.jpg": {
+  "creator": "Travel Photographer",
+  "folder": "cat",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://stocksnap.io/photo/animal-face-2DFRSJIKH1",
+  "query": "cat portrait",
+  "size": [
+   960,
+   1440
+  ],
+  "source": "stocksnap",
+  "title": "Animal Face",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "cat/d262c717-0817-4589-a54e-ae60667c4372.jpg": {
+  "creator": "Travel Photographer",
+  "folder": "cat",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://stocksnap.io/photo/animal-face-ES75UBGEOG",
+  "query": "cat portrait",
+  "size": [
+   960,
+   1440
+  ],
+  "source": "stocksnap",
+  "title": "Animal Face",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "dog-portrait/4d651bd4-66ba-486d-9efe-e4fb973d1748.jpg": {
+  "creator": "World Wildlife",
+  "folder": "dog-portrait",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://stocksnap.io/photo/husky-animal-PRFOZJFRUW",
+  "query": "dog portrait",
+  "size": [
+   960,
+   1439
+  ],
+  "source": "stocksnap",
+  "title": "Husky Animal",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "dog-portrait/5be88cb9-1ce4-4552-811e-f65fd5781c48.jpg": {
+  "creator": "Matt Bango",
+  "folder": "dog-portrait",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://stocksnap.io/photo/husky-animal-FMPWFSA5GE",
+  "query": "dog portrait",
+  "size": [
+   960,
+   1280
+  ],
+  "source": "stocksnap",
+  "title": "Husky Animal",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "dog-portrait/7b224de6-9109-445b-abaa-36dfbbb59a9b.jpg": {
+  "creator": "World Wildlife",
+  "folder": "dog-portrait",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://stocksnap.io/photo/husky-animal-0GWPQ2EQF4",
+  "query": "dog portrait",
+  "size": [
+   960,
+   1439
+  ],
+  "source": "stocksnap",
+  "title": "Husky Animal",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "dog-portrait/c1a96012-7917-41e1-9534-d91757d01e47.jpg": {
+  "creator": "World Wildlife",
+  "folder": "dog-portrait",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://stocksnap.io/photo/dog-puppy-TLNCY9HZP0",
+  "query": "dog portrait",
+  "size": [
+   960,
+   1444
+  ],
+  "source": "stocksnap",
+  "title": "Dog Puppy",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "dog-portrait/cb853622-2a85-4c96-8e2f-408f1ce4bfc5.jpg": {
+  "creator": "Matt Bango",
+  "folder": "dog-portrait",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://stocksnap.io/photo/dog-puppy-L8BQFVZHPD",
+  "query": "dog portrait",
+  "size": [
+   960,
+   1444
+  ],
+  "source": "stocksnap",
+  "title": "Dog Puppy",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "dog-portrait/f810b6e5-a3c1-4366-a11a-6cf086561365.jpg": {
+  "creator": "Matt Bango",
+  "folder": "dog-portrait",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://stocksnap.io/photo/dog-puppy-CCPWIFY8RT",
+  "query": "dog portrait",
+  "size": [
+   960,
+   1344
+  ],
+  "source": "stocksnap",
+  "title": "Dog Puppy",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "dog-winter/212ffde7-f8d5-4808-9dc0-f93961b2f1be.jpg": {
+  "creator": null,
+  "folder": "dog-winter",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://www.rawpixel.com/image/6064687/free-public-domain-cc0-photo",
+  "query": "dog snow",
+  "size": [
+   938,
+   1024
+  ],
+  "source": "rawpixel",
+  "title": null,
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "puppy/955cae6b-32d8-4852-8311-41832e62991d.jpg": {
+  "creator": "Andrew Branch",
+  "folder": "puppy",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://stocksnap.io/photo/dog-puppy-6VARMD328Q",
+  "query": "puppy",
+  "size": [
+   960,
+   1360
+  ],
+  "source": "stocksnap",
+  "title": "Dog Puppy",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "puppy/b4827705-185e-4895-8123-fc8b66c3277b.jpg": {
+  "creator": "Matt Bango",
+  "folder": "puppy",
+  "license": "cc0",
+  "license_version": "1.0",
+  "page": "https://stocksnap.io/photo/dog-puppy-S7MVXDAAI7",
+  "query": "puppy",
+  "size": [
+   960,
+   1444
+  ],
+  "source": "stocksnap",
+  "title": "Dog Puppy",
+  "approved": true,
+  "reviewed": "2026-12-31"
+ },
+ "horse-portrait/sj-warmblood-black-7Xp9wDCxivc.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-portrait",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/7Xp9wDCxivc",
+  "source": "unsplash",
+  "title": "sj-warmblood-black-7Xp9wDCxivc",
+  "reviewed": "2026-12-31"
+ },
+ "horse-portrait/sj-warmblood-sun-Olt577JtPM0.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-portrait",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/Olt577JtPM0",
+  "source": "unsplash",
+  "title": "sj-warmblood-sun-Olt577JtPM0",
+  "reviewed": "2026-12-31"
+ },
+ "cat-indoor/u-catin-2VCtLsPEaWI.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "cat-indoor",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/2VCtLsPEaWI",
+  "source": "unsplash",
+  "title": "u-catin-2VCtLsPEaWI",
+  "reviewed": "2026-12-31"
+ },
+ "cat-indoor/u-catin-5LPk7dLqfNs.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "cat-indoor",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/5LPk7dLqfNs",
+  "source": "unsplash",
+  "title": "u-catin-5LPk7dLqfNs",
+  "reviewed": "2026-12-31"
+ },
+ "cat-indoor/u-catin-8P7Z0I98-2k.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "cat-indoor",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/8P7Z0I98-2k",
+  "source": "unsplash",
+  "title": "u-catin-8P7Z0I98-2k",
+  "reviewed": "2026-12-31"
+ },
+ "cat-indoor/u-catin-BgX7MMOy-kM.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "cat-indoor",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/BgX7MMOy-kM",
+  "source": "unsplash",
+  "title": "u-catin-BgX7MMOy-kM",
+  "reviewed": "2026-12-31"
+ },
+ "cat-indoor/u-catin-CdFFu0I9-bE.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "cat-indoor",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/CdFFu0I9-bE",
+  "source": "unsplash",
+  "title": "u-catin-CdFFu0I9-bE",
+  "reviewed": "2026-12-31"
+ },
+ "dog-indoor/u-dogin-1_hNDu0NuWk.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "dog-indoor",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/1_hNDu0NuWk",
+  "source": "unsplash",
+  "title": "u-dogin-1_hNDu0NuWk",
+  "reviewed": "2026-12-31"
+ },
+ "dog-indoor/u-dogin-J-X9El2lmGY.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "dog-indoor",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/J-X9El2lmGY",
+  "source": "unsplash",
+  "title": "u-dogin-J-X9El2lmGY",
+  "reviewed": "2026-12-31"
+ },
+ "dog-indoor/u-dogin-KTWPwxAt_KU.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "dog-indoor",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/KTWPwxAt_KU",
+  "source": "unsplash",
+  "title": "u-dogin-KTWPwxAt_KU",
+  "reviewed": "2026-12-31"
+ },
+ "dog-indoor/u-dogin-WnaR74AyNu4.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "dog-indoor",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/WnaR74AyNu4",
+  "source": "unsplash",
+  "title": "u-dogin-WnaR74AyNu4",
+  "reviewed": "2026-12-31"
+ },
+ "dog-indoor/u-dogin-eYP5sW1oY-8.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "dog-indoor",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/eYP5sW1oY-8",
+  "source": "unsplash",
+  "title": "u-dogin-eYP5sW1oY-8",
+  "reviewed": "2026-12-31"
+ },
+ "horse-fog/u-fog-8cfNAvimxx4.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-fog",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/8cfNAvimxx4",
+  "source": "unsplash",
+  "title": "u-fog-8cfNAvimxx4",
+  "reviewed": "2026-12-31"
+ },
+ "horse-fog/u-fog-OZwAlj30ALM.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-fog",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/OZwAlj30ALM",
+  "source": "unsplash",
+  "title": "u-fog-OZwAlj30ALM",
+  "reviewed": "2026-12-31"
+ },
+ "horse-fog/u-fog-U1e-3W_Mam0.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-fog",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/U1e-3W_Mam0",
+  "source": "unsplash",
+  "title": "u-fog-U1e-3W_Mam0",
+  "reviewed": "2026-12-31"
+ },
+ "horse-fog/u-fog-ypdZRDxFs2c.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-fog",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/ypdZRDxFs2c",
+  "source": "unsplash",
+  "title": "u-fog-ypdZRDxFs2c",
+  "reviewed": "2026-12-31"
+ },
+ "horse-hay/u-hay-BX2r6bv7-p0.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-hay",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/BX2r6bv7-p0",
+  "source": "unsplash",
+  "title": "u-hay-BX2r6bv7-p0",
+  "reviewed": "2026-12-31"
+ },
+ "horse-hay/u-hay-HyTvVA8Ye8I.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-hay",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/HyTvVA8Ye8I",
+  "source": "unsplash",
+  "title": "u-hay-HyTvVA8Ye8I",
+  "reviewed": "2026-12-31"
+ },
+ "horse-legs/u-leg-2b7_nF_o8TA.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-legs",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/2b7_nF_o8TA",
+  "source": "unsplash",
+  "title": "u-leg-2b7_nF_o8TA",
+  "reviewed": "2026-12-31"
+ },
+ "horse-legs/u-leg-72NvEQGhLI4.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-legs",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/72NvEQGhLI4",
+  "source": "unsplash",
+  "title": "u-leg-72NvEQGhLI4",
+  "reviewed": "2026-12-31"
+ },
+ "horse-legs/u-leg-E8uPO7hRI54.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-legs",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/E8uPO7hRI54",
+  "source": "unsplash",
+  "title": "u-leg-E8uPO7hRI54",
+  "reviewed": "2026-12-31"
+ },
+ "horse-legs/u-leg-WXxVn9z_CXs.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-legs",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/WXxVn9z_CXs",
+  "source": "unsplash",
+  "title": "u-leg-WXxVn9z_CXs",
+  "reviewed": "2026-12-31"
+ },
+ "horse-legs/u-leg-g1PVmUGi_f0.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-legs",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/g1PVmUGi_f0",
+  "source": "unsplash",
+  "title": "u-leg-g1PVmUGi_f0",
+  "reviewed": "2026-12-31"
+ },
+ "dog-mud/u-mud-D7-aJxqPzEg.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "dog-mud",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/D7-aJxqPzEg",
+  "source": "unsplash",
+  "title": "u-mud-D7-aJxqPzEg",
+  "reviewed": "2026-12-31"
+ },
+ "dog-mud/u-mud-Eb7WQOqwnp0.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "dog-mud",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/Eb7WQOqwnp0",
+  "source": "unsplash",
+  "title": "u-mud-Eb7WQOqwnp0",
+  "reviewed": "2026-12-31"
+ },
+ "dog-mud/u-mud-QPmZOzhjtu4.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "dog-mud",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/QPmZOzhjtu4",
+  "source": "unsplash",
+  "title": "u-mud-QPmZOzhjtu4",
+  "reviewed": "2026-12-31"
+ },
+ "dog-mud/u-mud-R48fyXFiaZk.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "dog-mud",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/R48fyXFiaZk",
+  "source": "unsplash",
+  "title": "u-mud-R48fyXFiaZk",
+  "reviewed": "2026-12-31"
+ },
+ "dog-mud/u-mud-qh37WaUdu1w.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "dog-mud",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/qh37WaUdu1w",
+  "source": "unsplash",
+  "title": "u-mud-qh37WaUdu1w",
+  "reviewed": "2026-12-31"
+ },
+ "horse-rug/u-rug-d2PXWVJmBR0.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-rug",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/d2PXWVJmBR0",
+  "source": "unsplash",
+  "title": "u-rug-d2PXWVJmBR0",
+  "reviewed": "2026-12-31"
+ },
+ "horse-shelter/u-shelter-FYhR9WbBHXE.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-shelter",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/FYhR9WbBHXE",
+  "source": "unsplash",
+  "title": "u-shelter-FYhR9WbBHXE",
+  "reviewed": "2026-12-31"
+ },
+ "horse-snow/u-snow-4cl2cv8zT9o.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-snow",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/4cl2cv8zT9o",
+  "source": "unsplash",
+  "title": "u-snow-4cl2cv8zT9o",
+  "reviewed": "2026-12-31"
+ },
+ "horse-snow/u-snow-BOaRFXRZqZc.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-snow",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/BOaRFXRZqZc",
+  "source": "unsplash",
+  "title": "u-snow-BOaRFXRZqZc",
+  "reviewed": "2026-12-31"
+ },
+ "horse-snow/u-snow-IZ3TNj8kESI.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-snow",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/IZ3TNj8kESI",
+  "source": "unsplash",
+  "title": "u-snow-IZ3TNj8kESI",
+  "reviewed": "2026-12-31"
+ },
+ "horse-snow/u-snow-Z5hGBXKbK9I.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-snow",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/Z5hGBXKbK9I",
+  "source": "unsplash",
+  "title": "u-snow-Z5hGBXKbK9I",
+  "reviewed": "2026-12-31"
+ },
+ "horse-snow/u-snow-c2fS8IaaJIk.jpg": {
+  "approved": true,
+  "creator": "Unsplash photographer (see page)",
+  "folder": "horse-snow",
+  "license": "unsplash",
+  "license_version": "Unsplash License",
+  "page": "https://unsplash.com/photos/c2fS8IaaJIk",
+  "source": "unsplash",
+  "title": "u-snow-c2fS8IaaJIk",
+  "reviewed": "2026-12-31"
  }
 }
