@@ -1,0 +1,82 @@
+{
+ "tag": "dog care",
+ "voice": "bf_lily",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "be honest:",
+    "when was the",
+    "dog last",
+    "wormed?"
+   ],
+   {
+    "photo": "dog-face-dog-uKtvYMGe8ls.jpg",
+    "focus": 0.5,
+    "vo": "Be honest... when was the dog last wormed?",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    1,
+    2,
+    "Fridge? Phone? No idea?",
+    "PDSA: how often to worm depends on your dog's lifestyle, so ask your vet what's right."
+   ],
+   {
+    "photo": "dog-winter-77504c3b-6b44-4218-a75e-835c2cc598e3.jpg",
+    "focus": 0.5,
+    "source": "Advice: PDSA (worming)",
+    "vo": "Was it on the fridge? In your phone? The PDSA says how often depends on your dog's lifestyle, so ask your vet what's right for yours.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.4,
+   "screen",
+   [
+    "Every care date",
+    "in one place",
+    "health-care"
+   ],
+   {
+    "vo": "MyGroom keeps every care date in one place, with what's due next, and it'll remind you about worming and jabs with as many days' notice as you like.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Less than a coffee.",
+    "Free for one animal. Pro is £1.99 a month."
+   ],
+   {
+    "photo": "dog-walk-8da705b6-e419-48b7-8fe8-0fd872195728.jpg",
+    "focus": 0.5,
+    "vo": "It's free to start, and Pro's less than a coffee a month.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "Dates on the fridge or in your head?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, dates on the fridge, or in your head? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

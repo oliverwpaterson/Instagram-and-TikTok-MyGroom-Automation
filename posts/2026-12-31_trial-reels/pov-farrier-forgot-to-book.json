@@ -1,0 +1,81 @@
+{
+ "tag": "horse care",
+ "voice": "bf_emma",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "POV: the",
+    "farrier's due on",
+    "the 2nd and you",
+    "forgot to book."
+   ],
+   {
+    "photo": "farrier-farrier-4FzW71bA4oY.jpg",
+    "focus": 0.5,
+    "vo": "P O V... the farrier's due on the second, and you forgot to book.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    1,
+    2,
+    "Back to normal on the 2nd.",
+    "Icy mornings, work again, and his diary fills up fast after the holidays."
+   ],
+   {
+    "photo": "horse-winter-66706c19-91e7-4f9f-9761-a66809314462.jpg",
+    "focus": 0.5,
+    "vo": "It's cold and icy, work starts again, and his diary fills up fast after the holidays.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.4,
+   "screen",
+   [
+    "Every care date",
+    "and what's due next",
+    "health-care"
+   ],
+   {
+    "vo": "MyGroom keeps the farrier, the jabs and the dentist in one place, with what's due next. Switch on a reminder for each one, with as many days' notice as you like.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Less than a coffee.",
+    "Free for one animal. Pro is £1.99 a month."
+   ],
+   {
+    "photo": "horse-portrait-28719819-5eb9-4c6e-be43-9598c2f7c445.jpg",
+    "focus": 0.5,
+    "vo": "It's free to start, and Pro's less than a coffee a month.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "Who forgets more: you or the farrier?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, who forgets more: you, or the farrier? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
