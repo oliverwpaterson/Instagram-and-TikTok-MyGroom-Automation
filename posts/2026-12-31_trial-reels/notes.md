@@ -26,3 +26,5 @@ Checks: cover, moment, screen (fully shown), price and last frames viewed for al
 | 29 Dec 18:10 main reel A (update) | 9 | 66.7 | 4.5 |
 | 29 Dec 07:31 / 17:11 / 20:32 trials (update) | 11 / 6 / 6 | 72.7 / 66.7 / 83.3 | |
 No breakout (threshold 500, or 3x median = 414). All three 30 Dec trials published (no ERROR). Weather-fact trials this week are all in single figures except 28 Dec water (73).
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 495607828, 17:30 id 495608127, 20:30 id 495608171.
