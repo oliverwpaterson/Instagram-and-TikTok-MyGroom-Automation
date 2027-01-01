@@ -26,3 +26,5 @@ Checks: cover, moment, screen (fully shown) and last frames viewed for all three
 | 31 Dec 17:07 main reel B "me, new year's eve: dog walk done by 4pm" | 5 | 100.0 | 1.1 |
 | 30 Dec 07:31 / 17:07 / 20:32 trials (update) | 6 / 3 / 4 | 100 / 66.7 / 75 | |
 No breakout (threshold 500, or 3x median = 414). All three 31 Dec trials published (none ERROR), but two show 0 views after ~23 h: NYE, or Instagram not distributing them yet; worth checking on Sunday. The first problem→solution trial with views (sharer, 22) already beats last week's 20:30 median (11.5) and has the best avg watch of the week.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 497320796, 17:00 id 497322747, 20:30 id 497322787.
