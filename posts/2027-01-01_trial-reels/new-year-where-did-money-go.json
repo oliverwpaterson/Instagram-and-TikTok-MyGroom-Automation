@@ -1,0 +1,81 @@
+{
+ "tag": "horse care",
+ "voice": "bf_alice",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "new year, same",
+    "horse: where",
+    "did the money",
+    "go in 2026?"
+   ],
+   {
+    "photo": "horse-stable-n-horse-stable-1761245048235-8e089f329d29.jpg",
+    "focus": 0.5,
+    "vo": "New year, same horse. So... where did the money go in twenty twenty-six?",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    1,
+    2,
+    "Farrier. Jabs. Dentist.",
+    "Cold, icy start to the year, and the bills are already lining up again."
+   ],
+   {
+    "photo": "horse-frost-n-horse-frost-1768666892430-6517287de9f7.jpg",
+    "focus": 0.5,
+    "vo": "The farrier, the jabs, the dentist... it's a cold, icy start to the year, and the bills are already lining up again.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.4,
+   "screen",
+   [
+    "Spend per animal",
+    "farrier, jabs, dentist",
+    "money"
+   ],
+   {
+    "vo": "MyGroom adds up what you spend on each animal. Care costs go in automatically, and you can add supplements, tack and hay too.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Less than a coffee.",
+    "Free for one animal. Pro is £1.99 a month."
+   ],
+   {
+    "photo": "horse-portrait-n-horse-portrait-1517326451550-8612522c096e.jpg",
+    "focus": 0.5,
+    "vo": "It's free to start, and Pro's less than a coffee a month.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "What surprised you most on the horse bill?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, what surprised you most on the horse bill? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
