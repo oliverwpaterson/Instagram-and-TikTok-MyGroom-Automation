@@ -1,0 +1,81 @@
+{
+ "tag": "horse care",
+ "voice": "bf_lily",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "POV: the vet",
+    "asks when he",
+    "was last",
+    "vaccinated."
+   ],
+   {
+    "photo": "horse-stable-n-horse-stable-1654693519854-175cee0fa7d6.jpg",
+    "focus": 0.5,
+    "vo": "P O V... the vet asks when he was last vaccinated.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    1,
+    2,
+    "Umm... spring?",
+    "The passport's at the yard, the card's in the car, and your mind's gone blank."
+   ],
+   {
+    "photo": "horse-portrait-n-horse-portrait-1563734956808-602dab25525f.jpg",
+    "focus": 0.5,
+    "vo": "Umm... spring? The passport's at the yard, the card's in the car, and your mind's gone completely blank.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.4,
+   "screen",
+   [
+    "Every care date",
+    "and what's due next",
+    "health-care"
+   ],
+   {
+    "vo": "MyGroom keeps vaccinations, the farrier, the dentist and the vet in one place, with what's due next, right there on your phone.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Less than a coffee.",
+    "Free for one animal. Pro is £1.99 a month."
+   ],
+   {
+    "photo": "horse-field-n-horse-field-1778652688765-dd2d6c028854.jpg",
+    "focus": 0.5,
+    "vo": "It's free to start, and Pro's less than a coffee a month.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "Where's your horse's passport right now?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, where's your horse's passport right now? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

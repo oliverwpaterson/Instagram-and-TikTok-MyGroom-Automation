@@ -1,0 +1,81 @@
+{
+ "tag": "horse care",
+ "voice": "bf_emma",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "me, new year's",
+    "day: the tub's",
+    "empty and the",
+    "shop's shut."
+   ],
+   {
+    "photo": "horse-stable-n-horse-stable-1682636109994-4f2bbee2fd72.jpg",
+    "focus": 0.5,
+    "vo": "Me, on New Year's Day. The supplement tub's empty, and the shop's shut.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    1,
+    2,
+    "Scraping the bottom.",
+    "Bank holiday, freezing yard, and one scoop left for the morning feed."
+   ],
+   {
+    "photo": "horse-hay-u-hay-HyTvVA8Ye8I.jpg",
+    "focus": 0.5,
+    "vo": "It's a bank holiday, the yard's freezing, and there's one scoop left for the morning feed.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.4,
+   "screen",
+   [
+    "Days left in each tub",
+    "reorder before it's gone",
+    "supplements"
+   ],
+   {
+    "vo": "MyGroom tracks your feed and supplement stock, and shows the days left in each tub, so you can reorder before it runs out.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Less than a coffee.",
+    "Free for one animal. Pro is £1.99 a month."
+   ],
+   {
+    "photo": "horse-field-n-horse-field-1779404842602-daf525a26bf1.jpg",
+    "focus": 0.5,
+    "vo": "It's free to start, and Pro's less than a coffee a month.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "What do you always run out of?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, what do you always run out of? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

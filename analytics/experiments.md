@@ -164,6 +164,9 @@ The owner asked on 25 Nov 2026 to use Trial Reels. Every week: two extra Instagr
 | Thu 31 Dec 20:30 | NEW problem→solution, real photos + rug-advisor screen + price scene, voiced bf_isabella, 29.7 s: "POV: the sharer texts at 10pm: "which rug's he in?"" → What's on now + Shared Access (Pro, £1.99 a month) (horse) | problem→solution: Shared Access (plan) | 20:30 trials (4, 6, 14) + IG trial median 20 | | |
 | ~~Fri 27 Nov 12:00~~ REPLACED before posting | NEW Black Friday "Saved twenty quid on a rug. So it was free." Horse Math + money screen (horse), hashtags Set A | Tone test + trend tie-in | IG reel median, "me/when/POV/be honest" reels | | |
 | ~~Fri 27 Nov 20:30~~ REPLACED before posting | W48 reel B with "Flea date? The cat knows. You don't." hook (cat), hashtags Set C | Hook test | W48 reel B ("Be honest...") + 25 Nov "POV" trial + IG reel median | | |
+| Fri 1 Jan 07:30 | Trial: "new year, same horse: where did the money go in 2026?" (problem→solution: spend tracking, money screen, bf_alice) | Problem→solution | 31 Dec 07:30 farrier trial; pre-30 Dec IG trial median 20 | | |
+| Fri 1 Jan 17:00 | Trial: "me, new year's day: the tub's empty and the shop's shut." (problem→solution: supplement stock, supplements screen, bf_emma) | Problem→solution | 17:00 trials (W52 median 14.5); IG trial median 20 | | |
+| Fri 1 Jan 20:30 | Trial: "POV: the vet asks when he was last vaccinated." (problem→solution: care dates, health-care screen, bf_lily) | Problem→solution | 31 Dec 20:30 sharer trial (22); IG trial median 20 | | |
 
 
 ### Week summary (judged Sun 29 Nov 2026, W49 run)
