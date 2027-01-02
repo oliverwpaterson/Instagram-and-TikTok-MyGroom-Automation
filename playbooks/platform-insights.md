@@ -1,8 +1,10 @@
 # What works on each platform (MyGroom, from our own Metricool data)
 
+- **OWNER, 2 Jan 2027: no Shared Access or sharer posts.** The owner: "Remove the sharer function from posts I feel it doesn't get the most traction." From now on, no post, reel, trial reel, carousel, Story or caption uses Shared Access, sharers, loaners, helpers or invited viewers as the hook, the problem or the feature, and don't list Shared Access among the Pro benefits. "What's on now" and the training log can still be used for the owner's OWN use (e.g. "remember which rug he's in"), never framed around someone else checking. This overrides the trial-reels plan, the feature map and any double-down pick, including the 31 Dec sharer trial (105 views).
+
 ## OWNER DIRECTION, 30 Dec 2026: problem, then MyGroom's solution, for women 21–50 (overrides older tone rules where they clash)
 The owner: "I want to change post to more about how each feature can help someone, talk about the problem then the solution with mygroom. I want this targeted at middle age women. 21-50 year olds and how for less than a coffee my groom can help. I am feeling the post currently aren't getting traction."
-- **Audience:** women aged 21–50 who look after a horse, dog or cat alongside a job, a family and a busy week (working mums, livery and DIY owners, sharers, dog and cat owners). Write the problem from HER day: the 6am yard run before work, the school run, the yard group chat, the farrier text she forgot to answer, the jab date she can't remember, the feed shop trip where something gets left behind. Warm, practical, lightly funny, never patronising, never about age or looks.
+- **Audience:** women aged 21–50 who look after a horse, dog or cat alongside a job, a family and a busy week (working mums, livery and DIY owners, dog and cat owners). Write the problem from HER day: the 6am yard run before work, the school run, the yard group chat, the farrier text she forgot to answer, the jab date she can't remember, the feed shop trip where something gets left behind. Warm, practical, lightly funny, never patronising, never about age or looks.
 - **Every reel, carousel, meme caption and AgentOpus script runs: PROBLEM → MYGROOM FEATURE THAT SOLVES IT → PRICE.**
   1. Hook = the problem, in her words, readable on frame one / the cover ("Juggling the farrier, the kids and a full-time job?", "me, at the feed shop, forgetting the one thing I came for").
   2. Solution = ONE named feature from playbooks/mygroom-features.md and exactly what it does for her (real screenshot where one exists; otherwise text/voiceover only, never a mocked screen).
@@ -12,14 +14,13 @@ The owner: "I want to change post to more about how each feature can help someon
   |---|---|
   | "When was his last farrier / jab / worming / dentist?" | Care dates in one place with what's due next (health-care screen) + reminders for anything with a due date, with as many days' notice as she likes |
   | "Which rug tonight? It's 3°C at six and 12°C by lunch" | Rug Advisor: day and night rug + 7-day outlook (rug-advisor / rug-outlook screens); runs hot or cold, own rug rules, "feels like" breakdown |
-  | "The sharer / the kids are doing the evening feed. What's he wearing, did anyone check?" | Shared Access + "What's on now" (record which rug is on so helpers can check) |
   | "Ran out of supplement on a Sunday night" | Feed and supplement stock with days left in each tub (supplements screen) |
   | "Got to the feed shop and forgot the one thing" | Shopping list (from a real user's feedback) |
   | "How much hay now the grass has gone?" | Hay calculator, always leaves hay for the hours off grass (hay-haylage screen) |
   | "Where does all the money go?" | Spend tracking per animal (money screen) |
   | "New puppy / recall is chaos" | New puppy guide and dog recall plan (puppy-guide, recall-training screens) |
   | "Rabbit, guinea pig, the kids' pets too" | Other animals with care, medications, documents and food |
-  | "Is she actually progressing?" | Training goals and session log; sharer sees what's been worked on |
+  | "Is she actually progressing?" | Training goals and session log |
 - **Keep what the data says works:** this week's weather or the day itself in the hook (IG rule 1g), first-person "me, …" / "POV:" lines, one real welfare fact where it helps (BHS/RSPCA/PDSA/Blue Cross), a send-to line, an easy comment question. The difference now: the second half of every piece is the MyGroom fix, not just the fact.
 - **Not salesy:** problem first, feature second, never a feature list, no "download now!!" shouting, no fake reviews or invented users. Never imply Pro is needed for welfare. **Never put the price line on the monthly prize draw post** (it must not suggest paying improves the odds).
 - **Targeting:** organic posts can't be age-targeted; the audience is reached through the problems, wording, photos and hashtags we choose. If the owner wants true 21–50 female targeting, that needs a paid boost or ad set.

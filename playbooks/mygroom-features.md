@@ -15,6 +15,8 @@ Source: the owner's "MyGroom November 2026 Release Notes" (https://claude.ai/art
 - Free forever for one animal; download link mygroom.co.uk/start.
 - **Price (checked 30 Dec 2026 on mygroom.co.uk/pricing and the site pages):** Pro is **£1.99 a month in the UK** (unlimited animals, up to 4 invited viewers, automatic prize-draw entry). Posts may say "Free to start. Pro is £1.99 a month: less than a coffee" (owner, 30 Dec 2026). Note: the site says "free forever for one horse, one dog and one cat" in some places and "free forever for one animal" in others; until the owner confirms, posts say "free to start" and don't state the free allowance.
 
+> **OWNER, 2 Jan 2027: no Shared Access or sharer posts.** The owner: "Remove the sharer function from posts I feel it doesn't get the most traction." From now on, no post, reel, trial reel, carousel, Story or caption uses Shared Access, sharers, loaners, helpers or invited viewers as the hook, the problem or the feature, and don't list Shared Access among the Pro benefits. "What's on now" and the training log can still be used for the owner's OWN use (e.g. "remember which rug he's in"), never framed around someone else checking. This overrides the trial-reels plan, the feature map and any double-down pick, including the 31 Dec sharer trial (105 views).
+
 ## New in November 2026
 - **10 languages:** English, Danish, Dutch, French, German, Italian, Polish, Romanian, Spanish and Swedish. Pick yours in Profile, or set your country and the app suggests it.
 - **Personal Rug Advisor:** tell it whether your horse runs hot or cold, and whether they're in an enclosed or open-fronted stable, and it adjusts every recommendation. Each recommendation shows a "feels like" breakdown of why. Gentler advice when clip, wind and rain combine (under-rugging is preferred to over-rugging).
@@ -39,7 +41,7 @@ Android-only work, admin tools, security fixes (never publicise the detail), mon
 1. Personal Rug Advisor (runs hot or cold, stable type, "feels like" breakdown, your own rug rules)
 2. 10 languages (**only once the iPhone update is LIVE**)
 3. Reminders for everything with a due date
-4. Training goals and sharers
+4. Training goals (not the sharer side: no Shared Access posts, owner 2 Jan 2027)
 5. Shopping list (from user feedback)
 6. Hay calculator and grazing welfare
 7. Other animals (rabbits, guinea pigs)

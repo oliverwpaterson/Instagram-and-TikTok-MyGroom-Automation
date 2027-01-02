@@ -1,5 +1,7 @@
 # Instagram Trial Reels plan: Mon 28 Dec 2026 – Sun 3 Jan 2027 (W53)
 
+> **OWNER, 2 Jan 2027: no Shared Access or sharer posts.** The owner: "Remove the sharer function from posts I feel it doesn't get the most traction." From now on, no post, reel, trial reel, carousel, Story or caption uses Shared Access, sharers, loaners, helpers or invited viewers as the hook, the problem or the feature, and don't list Shared Access among the Pro benefits. "What's on now" and the training log can still be used for the owner's OWN use (e.g. "remember which rug he's in"), never framed around someone else checking. This overrides the trial-reels plan, the feature map and any double-down pick, including the 31 Dec sharer trial (105 views). The Sunday run carries this rule into every new weekly plan.
+
 > **NEW DIRECTION FROM THE OWNER, 30 Dec 2026 (from Thu 31 Dec): read playbooks/content-direction.md first.** Every trial is now problem → solution: her problem as the hook, one MyGroom feature as the fix on a real screenshot, then "Free for one animal. Pro is £1.99 a month: less than a coffee." Aimed at women about 21–50 juggling a horse (and often a dog) with work and family; female voices by default. The Thu–Sun rows below were rewritten on 30 Dec to match; older weather-tip and Horse Math rules no longer set the format. The test variable this week is the feature/problem (one per trial).
 
 Written by the Sunday run on 27 Dec 2026 for the daily "MyGroom daily trial reels" task (06:13 UK). Overwritten every Sunday.
