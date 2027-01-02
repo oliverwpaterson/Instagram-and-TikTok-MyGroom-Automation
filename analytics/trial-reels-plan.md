@@ -1,3 +1,5 @@
+> **OWNER, 2 Jan 2027: use the forum problems.** From today every trial starts from one of the six problems in playbooks/content-direction.md ("THE PROBLEMS TO USE": money, too much to remember, winter mud and rugs, no time, hay worries, guilt and motivation). No sharer angles.
+
 # Instagram Trial Reels plan: Mon 28 Dec 2026 – Sun 3 Jan 2027 (W53)
 
 > **OWNER, 2 Jan 2027: no Shared Access or sharer posts.** The owner: "Remove the sharer function from posts I feel it doesn't get the most traction." From now on, no post, reel, trial reel, carousel, Story or caption uses Shared Access, sharers, loaners, helpers or invited viewers as the hook, the problem or the feature, and don't list Shared Access among the Pro benefits. "What's on now" and the training log can still be used for the owner's OWN use (e.g. "remember which rug he's in"), never framed around someone else checking. This overrides the trial-reels plan, the feature map and any double-down pick, including the 31 Dec sharer trial (105 views). The Sunday run carries this rule into every new weekly plan.

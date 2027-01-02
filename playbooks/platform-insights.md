@@ -1,5 +1,7 @@
 # What works on each platform (MyGroom, from our own Metricool data)
 
+- **READ playbooks/content-direction.md FIRST** (owner direction 30 Dec 2026 + 2 Jan 2027): problem → MyGroom fix → price, and the six forum-researched problems to use in at least 4 in 5 posts.
+
 - **OWNER, 2 Jan 2027: no Shared Access or sharer posts.** The owner: "Remove the sharer function from posts I feel it doesn't get the most traction." From now on, no post, reel, trial reel, carousel, Story or caption uses Shared Access, sharers, loaners, helpers or invited viewers as the hook, the problem or the feature, and don't list Shared Access among the Pro benefits. "What's on now" and the training log can still be used for the owner's OWN use (e.g. "remember which rug he's in"), never framed around someone else checking. This overrides the trial-reels plan, the feature map and any double-down pick, including the 31 Dec sharer trial (105 views).
 
 ## OWNER DIRECTION, 30 Dec 2026: problem, then MyGroom's solution, for women 21–50 (overrides older tone rules where they clash)
