@@ -1,4 +1,4 @@
-# W53 AgentOpus video: New Year week at the yard — Sun 3 Jan 2027, 19:00 (IG reel + TikTok) — DRAFT
+# W53 AgentOpus video: New Year week at the yard — Sun 3 Jan 2027, 19:00 (IG reel + TikTok) — SCHEDULED (owner chose to schedule it on 2 Jan 2027; Metricool id 499364940)
 
 - Recipe (owner-approved 15 Nov 2026): story mode, style "Handcrafted Miniature", voice "Emma" (English_captivating_female1), 9:16, target 35 s, captions on, default image and transition models (resolved: image dola-seedream-5-0-pro-260628, transition viduq3-pro-startend).
 - Project id: 12270758-z6i. Estimated and used: 50 credits (recurring balance 600 → 550; 0 daily, 0 one-time).
