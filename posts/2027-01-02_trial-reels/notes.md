@@ -27,3 +27,5 @@ Checks: cover, moment, screen (fully shown) and last frames viewed for all three
 | 31 Dec 20:33 trial "POV: the sharer texts at 10pm…" (Shared Access, update) | 105 | 47.6 | 4.0 |
 | 31 Dec 07:31 / 17:35 trials (update) | 0 / 3 | – / 50.0 | |
 No breakout (threshold 500, or 3x median = 414). All of yesterday's trials published (none ERROR). The sharer trial has grown from 22 to 105 with the best skip (47.6%) and watch time (4.0 s) of the problem→solution trials so far: a candidate for Sunday's double down.
+
+Scheduled in Metricool (TRIAL_REEL, autoPublish): 07:30 id 498962297, 17:00 id 498962332, 20:30 id 498962365.
