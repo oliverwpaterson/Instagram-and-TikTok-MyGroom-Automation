@@ -167,6 +167,9 @@ The owner asked on 25 Nov 2026 to use Trial Reels. Every week: two extra Instagr
 | Fri 1 Jan 07:30 | Trial: "new year, same horse: where did the money go in 2026?" (problem→solution: spend tracking, money screen, bf_alice) | Problem→solution | 31 Dec 07:30 farrier trial; pre-30 Dec IG trial median 20 | | |
 | Fri 1 Jan 17:00 | Trial: "me, new year's day: the tub's empty and the shop's shut." (problem→solution: supplement stock, supplements screen, bf_emma) | Problem→solution | 17:00 trials (W52 median 14.5); IG trial median 20 | | |
 | Fri 1 Jan 20:30 | Trial: "POV: the vet asks when he was last vaccinated." (problem→solution: care dates, health-care screen, bf_lily) | Problem→solution | 31 Dec 20:30 sharer trial (22); IG trial median 20 | | |
+| Sat 2 Jan 07:30 | Trial: "me, leaving the feed store without the one thing I came for." (problem→solution: shopping list, no screenshot, bf_isabella) | Problem→solution | 1 Jan 07:30 spend trial (5); IG trial median 20 | | |
+| Sat 2 Jan 17:00 | Trial: "POV: there's less grass and you're guessing the hay." (problem→solution: hay calculator, hay-haylage screen, bf_alice) | Problem→solution | 30 Dec 17:00 BHS-fact hay trial (3); IG trial median 20 | | |
+| Sat 2 Jan 20:30 | Trial: "be honest: has he dropped weight this winter?" (problem→solution: weight tracking, weight screen, bf_emma) | Problem→solution | 31 Dec 20:30 sharer trial (105); IG trial median 20 | | |
 
 
 ### Week summary (judged Sun 29 Nov 2026, W49 run)

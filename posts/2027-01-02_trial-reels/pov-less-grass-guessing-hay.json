@@ -1,0 +1,81 @@
+{
+ "tag": "horse care",
+ "voice": "bf_alice",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "POV: there's",
+    "less grass and",
+    "you're guessing",
+    "the hay."
+   ],
+   {
+    "photo": "horse-hay-u-hay-BX2r6bv7-p0.jpg",
+    "focus": 0.5,
+    "vo": "POV: there's less grass, and you're guessing the hay.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    1,
+    2,
+    "Frozen field. Not much grass.",
+    "One haynet or two? Bigger or smaller? You're guessing again."
+   ],
+   {
+    "photo": "horse-snow-n-horse-snow-1423145369430-a9ea0de096cd.jpg",
+    "focus": 0.5,
+    "vo": "A frozen field, not much grass... one haynet or two? Bigger or smaller? You're guessing again.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.5,
+   "screen",
+   [
+    "Hay from hours out",
+    "and how much grass",
+    "hay-haylage"
+   ],
+   {
+    "vo": "MyGroom's hay calculator works it out from how many hours he's out and how much grass there is, then splits it into morning and evening nets.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Less than a coffee.",
+    "Free to start. Pro is £1.99 a month."
+   ],
+   {
+    "photo": "horse-portrait-n-horse-portrait-1504310977373-186d29f99322.jpg",
+    "focus": 0.5,
+    "vo": "It's free to start, and Pro's less than a coffee a month.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "Haylage or hay at your yard?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, haylage or hay at your yard? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

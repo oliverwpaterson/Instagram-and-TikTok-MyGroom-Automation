@@ -1,0 +1,81 @@
+{
+ "tag": "horse care",
+ "voice": "bf_emma",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "be honest: has",
+    "he dropped",
+    "weight this",
+    "winter?"
+   ],
+   {
+    "photo": "horse-portrait-n-horse-portrait-1460376155535-5536688fb80b.jpg",
+    "focus": 0.5,
+    "vo": "Be honest... has he dropped weight this winter?",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.4,
+   "phototip",
+   [
+    1,
+    2,
+    "Hard to tell by eye.",
+    "A thick winter coat, the mud, and you only see him properly at the weekend."
+   ],
+   {
+    "photo": "horse-snow-n-horse-snow-1513527558289-7df03fd5885e.jpg",
+    "focus": 0.5,
+    "vo": "It's hard to tell by eye. A thick winter coat, the mud... and you only see him properly at the weekend.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.5,
+   "screen",
+   [
+    "Log each weigh-in",
+    "and body condition score",
+    "weight"
+   ],
+   {
+    "vo": "In MyGroom, you log each weigh-in and body condition score, and see his weight history over time.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Less than a coffee.",
+    "Free to start. Pro is £1.99 a month."
+   ],
+   {
+    "photo": "horse-stable-n-horse-stable-1667842580940-dabf4bf3cc31.jpg",
+    "focus": 0.5,
+    "vo": "It's free to start, and Pro's less than a coffee a month.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "Weigh tape or just by eye?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, weigh tape or just by eye? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}

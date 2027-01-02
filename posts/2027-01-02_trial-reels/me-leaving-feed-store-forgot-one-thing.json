@@ -1,0 +1,84 @@
+{
+ "tag": "horse care",
+ "voice": "bf_isabella",
+ "scenes": [
+  [
+   3.4,
+   "photohook",
+   [
+    "me, leaving",
+    "the feed store",
+    "without the one",
+    "thing I came for."
+   ],
+   {
+    "photo": "horse-stable-n-horse-stable-1658935289883-614e7392e7b1.jpg",
+    "focus": 0.5,
+    "vo": "Me, leaving the feed store... without the one thing I came for.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.6,
+   "phototip",
+   [
+    1,
+    2,
+    "Twenty minutes in the shop.",
+    "A trolley full of feed on a freezing Saturday, and the one thing you needed is still on the shelf."
+   ],
+   {
+    "photo": "horse-stable-n-horse-stable-1658935289699-8b6216cc1241.jpg",
+    "focus": 0.5,
+    "vo": "Twenty minutes in the shop, a trolley full of feed on a freezing Saturday... and the one thing you needed is still on the shelf.",
+    "speed": 1.0
+   }
+  ],
+  [
+   5.2,
+   "phototip",
+   [
+    2,
+    2,
+    "A shopping list in MyGroom.",
+    "A simple list on your phone, so nothing gets left behind at the feed store. You asked, we built it."
+   ],
+   {
+    "photo": "horse-portrait-n-horse-portrait-1504020853563-338d87e28a89.jpg",
+    "focus": 0.5,
+    "vo": "So MyGroom has a simple shopping list on your phone, so nothing gets left behind at the feed store. You asked, and we built it.",
+    "speed": 1.0
+   }
+  ],
+  [
+   4.6,
+   "phototip",
+   [
+    2,
+    2,
+    "Less than a coffee.",
+    "Free to start. Pro is £1.99 a month."
+   ],
+   {
+    "photo": "horse-field-n-horse-field-1511195188569-9b97074ae1b1.jpg",
+    "focus": 0.5,
+    "vo": "It's free to start, and Pro's less than a coffee a month.",
+    "speed": 1.0
+   }
+  ],
+  [
+   6.0,
+   "cta",
+   [
+    "Your turn:",
+    "What's the thing you always forget?",
+    "Tell us in the",
+    "comments below"
+   ],
+   {
+    "vo": "So, what's the thing you always forget? Tell us in the comments. And MyGroom's free, link in bio.",
+    "speed": 1.0
+   }
+  ]
+ ]
+}
